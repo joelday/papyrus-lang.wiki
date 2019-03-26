@@ -18,10 +18,10 @@ Setting | Description | Default
 `papyrus.fallout4.installPath` | The Fallout 4 install directory to use. | C:\Program Files (x86)\Steam\steamapps\common\Fallout 4\
 `papyrus.skyrim.enabled` | Enables or disables the Skyrim Papyrus language features. | true
 `papyrus.skyrim.creationKitIniFiles` | The Creation Kit initialization files to use. | SkyrimEditor.ini
-`papyrus.skyrim.installPath` | The Fallout 4 install directory to use. | C:\Program Files (x86)\Steam\steamapps\common\Skyrim\
+`papyrus.skyrim.installPath` | The Skyrim install directory to use. | C:\Program Files (x86)\Steam\steamapps\common\Skyrim\
 `papyrus.skyrimSpecialEdition.enabled` | Enables or disables the Skyrim SE Papyrus language features. | true
 `papyrus.skyrimSpecialEdition.creationKitIniFiles` | The Creation Kit initialization files to use. | "CreationKit.ini", "CreationKitCustom.ini"
-`papyrus.skyrimSpecialEdition.installPath` | The Fallout 4 install directory to use. | C:\Program Files (x86)\Steam\steamapps\common\Skyrim Special Edition\
+`papyrus.skyrimSpecialEdition.installPath` | The Skyrim SE install directory to use. | C:\Program Files (x86)\Steam\steamapps\common\Skyrim Special Edition\
 
 ## Creation Kit
 The extension will use configurations added by CK's ini files.
