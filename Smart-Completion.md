@@ -1,7 +1,7 @@
 These features help you to learn more about the code you're using, keep track of the parameters you're typing, and add calls to properties and methods with only a few keystrokes.
-* Code Snippets
 * List Members
-* Member Info (Documentation Comments)
+* Member Info 
+* Documentation & Comment Info
 * Parameter Info
 * Word Completion
 
@@ -15,4 +15,4 @@ If you continue typing characters, the list of members (variables, methods, etc.
 Pressing `Tab` or `Enter` will insert the selected member.
 
 ## See Also
-In VS Code editor you can customize your *IntelliSense* experience with [settings and key bindings](https://code.visualstudio.com/docs/editor/intellisense#_customizing-intellisense).
+In the VS Code editor you can customize your *IntelliSense* experience with [settings and key bindings](https://code.visualstudio.com/docs/editor/intellisense#_customizing-intellisense).
