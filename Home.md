@@ -1,7 +1,7 @@
 # Welcome
 Welcome to the Papyrus Language wiki!
 
-If you have a question that is not covered here then consider visiting the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or join us on [Discord](https://discord.gg/E4dWujQ).
+If your question is not covered here then consider visiting the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or join us on [Discord](https://discord.gg/E4dWujQ).
 
 ## Quick Start
 
