@@ -34,7 +34,7 @@ Once the prerequisites are installed all configurations will attempt to setup au
 The `[Papyrus]` section of the Creation Kit `*.ini` contain some common configurations.
 
 # How do I report an issue with the Papyrus Language extension?
-If you find a problem or something is not working as expected, then file an issue on the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or let us on [Discord](https://discord.gg/E4dWujQ).
+If you find a problem or something is not working as expected, then file an issue on the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or let us know on [Discord](https://discord.gg/E4dWujQ).
 
 # How can I make a feature request or ask questions about the Papyrus Language extension?
 If you have an idea or want to know a more about how something works, then ask on the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or tell us about it on [Discord](https://discord.gg/E4dWujQ).
