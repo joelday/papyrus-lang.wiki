@@ -30,10 +30,10 @@ Yes, VS Code is free for private or commercial use. See the [product license](ht
 Once the prerequisites are installed all configurations will attempt to setup automatically.
 The `[Papyrus]` section of the Creation Kit `*.ini` contain some common configurations.
 
-# How do I report an issue with a VS Code extension?
+# How do I report an issue with this project?
 If you find a problem or something is not working as expected, then file an issue on the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or let us on [Discord](https://discord.gg/E4dWujQ).
 
-# How can I make a feature request or ask a question?
+# How can I make a feature request or ask a question about this project?
 If you have an idea or want to know a little more about how something works, then ask on the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or tell us about it on [Discord](https://discord.gg/E4dWujQ).
 
 # I already have an IDE, why should I use VS Code?
