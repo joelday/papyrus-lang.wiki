@@ -55,5 +55,5 @@ Maybe you are used to keyboard shortcuts from another editor? You can install a 
 Have a preferred color theme? Color themes let you modify the colors in Visual Studio Code's user interface to suit your preferences and work environment. Visit the [VS Code Marketplace](https://marketplace.visualstudio.com/VSCode) to see all the ways the editor may be customized. Some team favorites are `Monokai` and `Dark+`.
 
 # Does the *Papyrus Language* extension support other modern IDEs?
-If we cant sell you on VS Code then **join the developer** team to help us bring this project to more IDEs.
+If we cant sell you on VS Code then **join the developer team** to help us bring this project to more IDEs.
 The core of the *Papyrus Language* extension is a generic language server protocol (LSP) that can be implemented in most modern text editors. The default implementation only supports VS Code at this time but is not strictly limited to this IDE.
