@@ -1,15 +1,14 @@
-# Welcome
-Welcome to the Papyrus Language wiki!
+# Welcome to the Papyrus Language wiki!
+
+![Papyrus Language Icon](https://joelday.gallerycdn.vsassets.io/extensions/joelday/papyrus-lang-vscode/2.10.0/1560760738679/Microsoft.VisualStudio.Services.Icons.Default)
 
 If your question is not covered here then consider visiting the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or join us on [Discord](https://discord.gg/E4dWujQ).
 
-## Quick Start
-
+# Quick Start
 After installation, the extension will attempt to automatically detect your game installation directories by reading the windows registry.
 1. Install the Creation Kit for a supported game.
 2. Open the VS Code settings manager and ensure that the `installPath` settings are correct.
-3. Open the folder containing the project you want to work on. The language server requires a **directory workspace**.
-
+3. Open the folder containing your project. The language server requires a **directory workspace**.
 
 # Features
 These sections cover editor features for the Papyrus language.
@@ -20,10 +19,10 @@ This extension supports several advanced features that developers are accustomed
 | [[Language Definition]] | Yes    | Yes       | Yes       |
 | [[Smart Completion]]    | Yes    | Yes       | Yes       |
 | [[Static Analysis]]     | Yes    | Yes       | Yes       |
+| [[Refactoring]]         | Yes    | Yes       | Yes       |
 | [[Compiler Support]]    | No     | No        | No        |
-| [[Debugger Support]]    | No     | No        | Yes       |
+| [[Debugger]]            | No     | No        | Yes       |
 | [[Search Wiki]]         | Yes    | Yes       | Yes       |
-
 
 ## Smart Completion
 These features help you to learn more about the code you're using, keep track of the parameters you're typing, and add calls to properties and methods with only a few keystrokes.
