@@ -47,6 +47,7 @@ Read more on the [[Static Analysis]] page.
 * [[papyrus.fallout4.ignoreDebuggerVersion|Debugger Support]]
 
 # Commands
+* Focus on Project Explorer View
 * [[papyrus.searchCreationKitWiki|Static Analysis#search-creation-kit-wiki]]
 * [[papyrus.fallout4.installDebuggerSupport|Debugger Support#install-debugger-support]]
 * [[papyrus.fallout4.attachDebugger|Debugger Support#install-debugger]]
