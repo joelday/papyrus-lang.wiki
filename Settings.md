@@ -6,15 +6,18 @@ These Creation Kit ini settings will be used unless otherwise provided with a Pa
 # Skyrim
 These settings are for configuring Skyrim with *Papyrus Language*.
 
-### `papyrus.skyrim.enabled`
+***
+#### `papyrus.skyrim.enabled`
 Enables or disables the Skyrim Papyrus language features.
 * **Default:** `true`
 
-### `papyrus.skyrim.installPath`
+***
+#### `papyrus.skyrim.installPath`
 The Skyrim install directory to use.
 * **Default:** `C:\Program Files (x86)\Steam\steamapps\common\Skyrim\`
 
-### `papyrus.skyrim.creationKitIniFiles`
+***
+#### `papyrus.skyrim.creationKitIniFiles`
 The Creation Kit initialization files to use.
 * **Default:** `SkyrimEditor.ini`
 
@@ -22,19 +25,23 @@ The Creation Kit initialization files to use.
 # Skyrim SE
 These settings are for configuring Skyrim Special Edition with *Papyrus Language*.
 
-### `papyrus.skyrimSpecialEdition.enabled`
+***
+#### `papyrus.skyrimSpecialEdition.enabled`
 Enables or disables the Skyrim SE Papyrus language features.
 * **Default:** `true`
 
-### `papyrus.skyrimSpecialEdition.installPath`
+***
+#### `papyrus.skyrimSpecialEdition.installPath`
 The Skyrim SE install directory to use.
 * **Default:** `C:\Program Files (x86)\Steam\steamapps\common\Skyrim Special Edition\`
 
-### `papyrus.skyrimSpecialEdition.creationKitIniFiles`
+***
+#### `papyrus.skyrimSpecialEdition.creationKitIniFiles`
 The Creation Kit initialization files to use.
 * **Default:** `CreationKit.ini`, `CreationKitCustom.ini`
 
-### `papyrus.skyrimSpecialEdition.ignoreDebuggerVersion`
+***
+#### `papyrus.skyrimSpecialEdition.ignoreDebuggerVersion`
 Disables the debugger's xSE plugin version update prompt.
 Makes it so you don't get prompted about a new version of the debugger plugin before you attach.
 * **Default:** `false`
@@ -43,19 +50,23 @@ Makes it so you don't get prompted about a new version of the debugger plugin be
 # Fallout 4
 These settings are for configuring Fallout 4 with *Papyrus Language*.
 
-### `papyrus.fallout4.enabled`
+***
+#### `papyrus.fallout4.enabled`
 Enables or disables the Fallout 4 Papyrus language features.
 * **Default:** `true`
 
-### `papyrus.fallout4.installPath`
+***
+#### `papyrus.fallout4.installPath`
 The Fallout 4 install directory to use.
 * **Default:** `C:\Program Files (x86)\Steam\steamapps\common\Fallout 4\`
 
-### `papyrus.fallout4.creationKitIniFiles`
+***
+#### `papyrus.fallout4.creationKitIniFiles`
 The Creation Kit initialization files to use.
 * **Default:** `CreationKit.ini`, `CreationKitCustom.ini`
 
-### `papyrus.fallout4.ignoreDebuggerVersion`
+***
+#### `papyrus.fallout4.ignoreDebuggerVersion`
 Enables or disables the Fallout 4 Papyrus debugger features.
 * **Default:** `false`
 
