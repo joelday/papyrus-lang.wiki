@@ -24,5 +24,18 @@ This extension supports several advanced features that developers are accustomed
 | [[Debugger Support]]    | No     | No        | Yes       |
 | Search Wiki             | Yes    | Yes       | Yes       |
 
-## Search Creation Kit Wiki
+# Commands
+| Name | Description | Keyboard Shortcuts | Menu Contexts |
+| ----------------------- | ------ | --------- | --------- |
+| papyrus.searchCreationKitWiki | Search Creation Kit Wiki || editor/context |
+| papyrus.fallout4.installDebuggerSupport | Install Papyrus debugging support for Fallout 4 |
+| papyrus.fallout4.attachDebugger | Attach to Fallout 4 |
+
+### Search Creation Kit Wiki
 The extension will launch the online documentation for the selected Papyrus script document symbol.
+
+### Install Debugger Support
+Installs Papyrus debugging support for Fallout 4.
+
+### Attach Debugger
+Attaches the Papyrus debugger to Fallout 4.
