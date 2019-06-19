@@ -1,6 +1,6 @@
-# Welcome to the Papyrus Language wiki!
+<img align="right" width="128" height="128" src="https://joelday.gallerycdn.vsassets.io/extensions/joelday/papyrus-lang-vscode/2.10.0/1560760738679/Microsoft.VisualStudio.Services.Icons.Default">
 
-![Papyrus Language Icon](https://joelday.gallerycdn.vsassets.io/extensions/joelday/papyrus-lang-vscode/2.10.0/1560760738679/Microsoft.VisualStudio.Services.Icons.Default)
+You can now write mods for Fallout 4 and Skyrim with the aid of modern code editing features such as code completion, jump to definition, hover, symbol search and live updated diagnostics.
 
 If your question is not covered here then consider visiting the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or join us on [Discord](https://discord.gg/E4dWujQ).
 
@@ -21,7 +21,14 @@ This extension supports several advanced features that developers are accustomed
 | [[Refactoring Support]] | Yes    | Yes       | Yes       |
 | [[Compiler Support]]    | No     | No        | No        |
 | [[Debugger Support]]    | No     | No        | Yes       |
-| Search Wiki             | Yes    | Yes       | Yes       |
+
+# Views
+| Name                   | Documentation|
+| ---------------------- | -------------------- |
+| Extension Activity Bar |                      |
+| Project Explorer       | [[Settings]]         |
+| Symbol Outline         | [[Static Analysis]]  |
+| Debug View             | [[Debugger Support]] |
 
 # Settings
 * [[papyrus.skyrim.enabled|Settings#papyrusskyrimenabled]]
@@ -37,16 +44,6 @@ This extension supports several advanced features that developers are accustomed
 * [[papyrus.fallout4.ignoreDebuggerVersion|Debugger Support]]
 
 # Commands
-| Name                                        | Documentation|
-| ------------------------------------------- | -------------------- |
-| `papyrus.searchCreationKitWiki`           | [[Static Analysis]]  |
-| `papyrus.fallout4.installDebuggerSupport` | [[Debugger Support]] |
-| `papyrus.fallout4.attachDebugger`         | [[Debugger Support]] |
-
-# Views
-| Name                   | Documentation|
-| ---------------------- | -------------------- |
-| Extension Activity Bar |                      |
-| Project Explorer       | [[Settings]]         |
-| Symbol Outline         | [[Static Analysis]]  |
-| Debug View             | [[Debugger Support]] |
+* [[papyrus.searchCreationKitWiki|Static Analysis#search-creation-kit-wiki]]
+* [[papyrus.fallout4.installDebuggerSupport|Debugger Support#install-debugger-support]]
+* [[papyrus.fallout4.attachDebugger|Debugger Support#install-debugger]]
