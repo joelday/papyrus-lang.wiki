@@ -24,19 +24,17 @@ This extension supports several advanced features that developers are accustomed
 | Search Wiki             | Yes    | Yes       | Yes       |
 
 # Settings
-| Name                                               | Documentation|
-| -------------------------------------------------- | -------------------- |
-| `papyrus.skyrim.enabled`                             | [[Settings#PapyrusSkyrimEnabled]]         |
-| `papyrus.skyrim.installPath`                         | [[Settings#PapyrusSkyrimInstallPath]]         |
-| `papyrus.skyrim.creationKitIniFiles`                 | [[Settings#PapyrusSkyrimCreationKitIniFiles]]         |
-| `papyrus.skyrimSpecialEdition.enabled`               | [[Settings#PapyrusSkyrimSpecialEditionEnabled]]         |
-| `papyrus.skyrimSpecialEdition.installPath`           | [[Settings#PapyrusSkyrimSpecialEditioninstallPath]]         |
-| `papyrus.skyrimSpecialEdition.creationKitIniFiles`   | [[Settings#PapyrusSkyrimSpecialEdition]]         |
-| `papyrus.skyrimSpecialEdition.ignoreDebuggerVersion` | [[Debugger Support]] |
-| `papyrus.fallout4.enabled`                           | [[Settings#PapyrusFallout4Enabled]]         |
-| `papyrus.fallout4.installPath`                       | [[Settings#PapyrusFallout4InstallPath]]         |
-| `papyrus.fallout4.creationKitIniFiles`               | [[Settings#PapyrusFallout4CreationKitIniFiles]]         |
-| `papyrus.fallout4.ignoreDebuggerVersion`             | [[Debugger Support]] |
+* [[papyrus.skyrim.enabled|Settings#PapyrusSkyrimEnabled]]
+* [[papyrus.skyrim.installPath|Settings#PapyrusSkyrimInstallPath]]
+* [[papyrus.skyrim.creationKitIniFiles|Settings#PapyrusSkyrimCreationKitIniFiles]]
+* [[papyrus.skyrimSpecialEdition.enabled|Settings#PapyrusSkyrimSpecialEditionEnabled]]
+* [[papyrus.skyrimSpecialEdition.installPath|Settings#PapyrusSkyrimSpecialEditioninstallPath]]
+* [[papyrus.skyrimSpecialEdition.creationKitIniFiles|Settings#PapyrusSkyrimSpecialEdition]]
+* [[papyrus.skyrimSpecialEdition.ignoreDebuggerVersion|Debugger Support]]
+* [[papyrus.fallout4.enabled|Settings#PapyrusFallout4Enabled]]
+* [[papyrus.fallout4.installPath|Settings#PapyrusFallout4InstallPath]]
+* [[papyrus.fallout4.creationKitIniFiles|Settings#PapyrusFallout4CreationKitIniFiles]]
+* [[papyrus.fallout4.ignoreDebuggerVersion|Debugger Support]]
 
 # Commands
 | Name                                        | Documentation|
