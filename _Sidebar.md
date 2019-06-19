@@ -1,4 +1,5 @@
-[[Overview|Home]]
+**Extension**
+* [[Overview|Home]]
 * [[Settings]]
 * [[Questions]]
 
@@ -9,7 +10,3 @@
 * [[Refactoring Support]]
 * [[Compiler Support]]
 * [[Debugger Support]]
-
-
-
-
