@@ -24,29 +24,29 @@ This extension supports several advanced features that developers are accustomed
 | Search Wiki             | Yes    | Yes       | Yes       |
 
 # Settings
-| Name                                               | Default              |
+| Name                                               | Documentation|
 | -------------------------------------------------- | -------------------- |
-| `papyrus.skyrim.enabled`                             | [[Settings]]         |
-| `papyrus.skyrim.installPath`                         | [[Settings]]         |
-| `papyrus.skyrim.creationKitIniFiles`                 | [[Settings]]         |
-| `papyrus.skyrimSpecialEdition.enabled`               | [[Settings]]         |
-| `papyrus.skyrimSpecialEdition.installPath`           | [[Settings]]         |
-| `papyrus.skyrimSpecialEdition.creationKitIniFiles`   | [[Settings]]         |
+| `papyrus.skyrim.enabled`                             | [[Settings#PapyrusSkyrimEnabled]]         |
+| `papyrus.skyrim.installPath`                         | [[Settings#PapyrusSkyrimInstallPath]]         |
+| `papyrus.skyrim.creationKitIniFiles`                 | [[Settings#PapyrusSkyrimCreationKitIniFiles]]         |
+| `papyrus.skyrimSpecialEdition.enabled`               | [[Settings#PapyrusSkyrimSpecialEditionEnabled]]         |
+| `papyrus.skyrimSpecialEdition.installPath`           | [[Settings#PapyrusSkyrimSpecialEditioninstallPath]]         |
+| `papyrus.skyrimSpecialEdition.creationKitIniFiles`   | [[Settings#PapyrusSkyrimSpecialEdition]]         |
 | `papyrus.skyrimSpecialEdition.ignoreDebuggerVersion` | [[Debugger Support]] |
-| `papyrus.fallout4.enabled`                           | [[Settings]]         |
-| `papyrus.fallout4.installPath`                       | [[Settings]]         |
-| `papyrus.fallout4.creationKitIniFiles`               | [[Settings]]         |
+| `papyrus.fallout4.enabled`                           | [[Settings#PapyrusFallout4Enabled]]         |
+| `papyrus.fallout4.installPath`                       | [[Settings#PapyrusFallout4InstallPath]]         |
+| `papyrus.fallout4.creationKitIniFiles`               | [[Settings#PapyrusFallout4CreationKitIniFiles]]         |
 | `papyrus.fallout4.ignoreDebuggerVersion`             | [[Debugger Support]] |
 
 # Commands
-| Name                                        | Feature              |
+| Name                                        | Documentation|
 | ------------------------------------------- | -------------------- |
 | `papyrus.searchCreationKitWiki`           | [[Static Analysis]]  |
 | `papyrus.fallout4.installDebuggerSupport` | [[Debugger Support]] |
 | `papyrus.fallout4.attachDebugger`         | [[Debugger Support]] |
 
 # Views
-| Name                   | Feature              |
+| Name                   | Documentation|
 | ---------------------- | -------------------- |
 | Extension Activity Bar |                      |
 | Project Explorer       | [[Settings]]         |
