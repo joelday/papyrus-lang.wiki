@@ -25,7 +25,7 @@ This extension supports several advanced features that developers are accustomed
 [[media/statusbar.png]]
 
 ### Project Explorer
-[[media/vscode-statusbar.png]]
+[[media/project-explorer.png]]
 
 ### Symbol Outline
 Read more on the [[Static Analysis]] page.
