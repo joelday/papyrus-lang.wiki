@@ -7,11 +7,25 @@ The runtime Papyrus debugger is also capable of pausing the game's execution at 
 ## Installation
 * Press `Control` + `Shift` + `P` to bring up the command palate.
 * Begin typing `papyrus` and execute the `papyrus.fallout4.installDebuggerSupport` command".
-* This will generate a `launch.json` file within your workspace.
 
-### Usage
+# Usage
 * Launch the game.
    * (Optionally) Configure the game for windowed mode to easily change focus between desktop windows.
 * Once the game has launched, attach the VS Code debugger to the game's process. This can be done by one of the following ways.
    * Open the VS Code Debug sidebar and click `Start Debugging`.
    * Press `Control` + `Shift` + `P` to bring up the command palate and execute `papyrus.fallout4.attachDebugger`.
+
+
+# Commands
+
+### Install Debugger Support
+Installs Papyrus debugging support for Fallout 4.
+* **Command:** ``
+
+### Attach Debugger
+Attaches the Papyrus debugger to Fallout 4.
+* **Command:** ``
+
+
+# See Also
+* [VS Code - Editor Debugging](https://code.visualstudio.com/docs/editor/debugging)
