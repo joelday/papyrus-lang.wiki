@@ -21,12 +21,17 @@ This extension supports several advanced features that developers are accustomed
 | [[Debugger Support]]    | No     | No        | Yes       |
 
 # Views
-| Name                   | Documentation|
-| ---------------------- | -------------------- |
-| Extension Activity Bar |                      |
-| Project Explorer       | [[Settings]]         |
-| Symbol Outline         | [[Static Analysis]]  |
-| Debug View             | [[Debugger Support]] |
+### Extension Activity Bar
+[[media/statusbar.png]]
+
+### Project Explorer
+[[media/vscode-statusbar.png]]
+
+### Symbol Outline
+Read more on the [[Static Analysis]] page.
+
+### Debug View
+[[Debugger Support]]
 
 # Settings
 * [[papyrus.skyrim.enabled|Settings#papyrusskyrimenabled]]
