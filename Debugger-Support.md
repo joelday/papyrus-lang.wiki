@@ -28,4 +28,4 @@ Attaches the Papyrus debugger to Fallout 4.
 
 
 # See Also
-* [VS Code - Editor Debugging](https://code.visualstudio.com/docs/editor/debugging)
+* [VS Code Debugging](https://code.visualstudio.com/docs/editor/debugging)

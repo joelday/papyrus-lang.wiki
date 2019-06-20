@@ -27,9 +27,6 @@ This extension supports several advanced features that developers are accustomed
 ### Project Explorer
 [[media/project-explorer.png]]
 
-### Symbol Outline
-Read more on the [[Static Analysis]] page.
-
 ### Debug View
 [[Debugger Support]]
 

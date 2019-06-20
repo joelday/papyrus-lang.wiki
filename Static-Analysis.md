@@ -1,10 +1,12 @@
 The *Papyrus Language* extension provides features related to a static analysis of source code.
 
+#### Features
 * Linting & Corrections
 * Go To Definition
 * Peek Definition
 * Find All References
 * Peek References
+* Breadcrumbs
 * Code Outlining
 * Search Creation Kit Wiki
 
@@ -16,13 +18,17 @@ When a compilation error is encountered the invalid code will be underlined in t
 Some of the common Papyrus compiler errors for [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=Papyrus_Compiler_Errors) and [Skyrim](https://www.creationkit.com/index.php?title=Papyrus_Compiler_Errors) can be found on CreationKit.com
 
 
+# Symbol Outline
+Read more on the [[Static Analysis]] page.
+
+
 # Search Creation Kit Wiki
 The extension will search the CreationKit.com website for the current selection within a Papyrus document.
 
 There are a few ways to start searching the CreationKit.com website with VS Code.
 * First a papyrus document symbol.
 * * Right click with the mouse and select "Search Creation Kit Wiki".
-* * Open the [Command Pallet](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette) and begin typing `papyrus`. Select "Search Creation Kit Wiki".
+* * Open the [VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette) and begin typing `papyrus`. Select "Search Creation Kit Wiki".
 
 
 # See Also
