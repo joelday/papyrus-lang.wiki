@@ -205,7 +205,7 @@ EndProperty
 
 
 ---
-#### `group
+#### `group`
 Inserts a group into the script.
 Groups are only supported in Fallout 4.
 ```papyrus
@@ -216,7 +216,7 @@ EndGroup
 
 
 ---
-#### `groupCollapsed
+#### `groupCollapsed`
 Inserts a collapsed group into the script.
 Groups are only supported in Fallout 4.
 ```papyrus
