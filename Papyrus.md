@@ -137,13 +137,13 @@ Operator precedence is listed in the following table, from highest to lowest.
 | `\|\|`                       | Logical OR                                            |
 | `=` `+=` `-=` `*=` `/=` `%=` | Assignment                                            |
 
-## Parenthesis
+### Parenthesis
 ```
 ()
 ```
 Parenthesis, when surrounding an [[Expression Reference|expression]], will cause that expression to be evaluated before any operators outside of the parenthesis.
 When following a [[Function Reference|function]] name, they denote the parameter list for the function.
-#### Examples:
+##### Examples:
 ```papyrus
 ; i will get the value of 9
 i = (1 + 2) * 3
@@ -154,12 +154,12 @@ MyFunction(10)
 ```
 
 
-## Square Brackets
+### Square Brackets
 ```
 []
 ```
 Square brackets are used for [[Array Reference|arrays]]. Either for accessing a specific array element, denoting the size of an array for a new one, or for denoting that a type is an array type.
-#### Examples:
+##### Examples:
 ```papyrus
 ; i whatever is in element 0 of the array
 i = myArray[0]
@@ -170,19 +170,19 @@ int[] myArray = new int[10]
 ```
 
 
-## Comma
+### Comma
 ```
 ,
 ```
 The comma operator separates parameters in a [[Function Reference|function]] definition, or a function call.
-#### Examples:
+##### Examples:
 ```papyrus
 ; call the function MyFunction with a parameter of 10 and 20
 MyFunction(10, 20)
 ```
 
 
-## Math Operators
+### Math Operators
 ```
 + - * / %
 ```
@@ -190,7 +190,7 @@ Math operators perform some sort of operation on the two [[Expression Reference|
 Papyrus supports assignment, addition, subtraction, multiplication, division, and integer modulus.
 The minus sign is also used for negation (also known as unary minus).
 The addition operator can also be used to concatenate ('paste together') strings.
-#### Examples:
+##### Examples:
 ```papyrus
 ; i will get the value of 7
 i = 1 + 2 * 3
@@ -204,7 +204,7 @@ i = 9 % 4
 i = "Hello " + "World"
 ```
 
-### Note
+##### Note
 In the past, there was concern about the correctness of the [https://en.wikipedia.org/wiki/Modulo_operation modulo] (`%`) operator when applied to negative integers such as -2,147,483,647 (0x80000001).
 Those concerns were unfounded.
 
@@ -245,13 +245,13 @@ int Function getHighByteAsLowByte(int i)
 EndFunction
 ```
 
-## Dot
+### Dot
 ```
 .
 ```
 The dot operator goes after a variable name to let you call [[Function Reference|functions]] on it,
 or to access [[Property Reference|properties]] or [[Struct Reference#Struct Members|struct members]].
-#### Examples:
+##### Examples:
 ```papyrus
 ; Call the function on the variable
 myVariable.MyFunction()
@@ -261,24 +261,24 @@ myVariable.MyFunction()
 myVariable.MyProperty = 10
 ```
 
-## Double Quotes
+### Double Quotes
 ```
 ""
 ```
 Double quotes surround a [[Literals Reference#String Literals|string literal]].
-#### Examples:
+##### Examples:
 ```papyrus
 ; A basic hello world string
 hello = "Hello World!"
 ```
 
-## Logical Operators
+### Logical Operators
  ! || &&
 Logical operators evaluate to true or false values, based on their [[Expression Reference|expressions]].
 * The NOT operator (!) will be true if its single expression (to the left of the operator) is false, and false if it is true.
 * The OR operator (||) will be true if one of the expressions to its left and right are true, and will short-circuit if the left expression is true (it will not evaluate the right expression at all).
 * The AND operator (&&) will be true if both of the expressions to its left and right are true, and will short-circuit if the left expression is false (it will not evaluate the right expression at all).
-#### Examples:
+##### Examples:
 ```papyrus
 ; i gets true if both a and b are true
 i = a && b
@@ -288,7 +288,7 @@ i = a && b
 i = !a
 ```
 
-## Comparison Operators
+### Comparison Operators
 ```
 == != < > <= >=
 ```
@@ -301,7 +301,7 @@ If string variables are being compared, the comparison is case-insensitive.
 * Greater-than (>) returns true if the right expression's value is larger then the left expression's value.
 * Less-than or equal to (<=) returns true if the right expression's value is smaller than or equal to the left expression's value.
 * Greater-than or equal to (>=) returns true if the right expression's value is larger than or equal to the left expression's value.
-#### Examples:
+##### Examples:
 ```papyrus
 ; i will get true if a is greater then b
 i = a > b
@@ -311,14 +311,14 @@ i = a > b
 i = a == b
 ```
 
-## Assignment Operators
+### Assignment Operators
 ```
 = += -= *= /= %=
 ```
 Assignment operators assign the value from the right [[Expression Reference|expression]] to the [[Variable Reference|variable]] (or [[Property Reference|property]]) from the left expression.
 If the equal sign starts with one of the math operators, then the right expression's value will be added to the current value of the left expression, and then assigned to the left expression.
 Note that if the left expression is a property, then both the property's get and set functions will be called.
-#### Examples:
+##### Examples:
 ```papyrus
 ; assign 10 to i
 i = 10
@@ -328,18 +328,18 @@ i = 10
 i += 1
 ```
 
-## Cast
+### Cast
 ```
 as
 ```
 The [[Cast Reference|cast]] operator attempts to cast the value from the left [[Expression Reference|expression]] to the type to the right of it, and returns the resulting value.
-#### Examples:
+##### Examples:
 ```papyrus
 ; cast a to a float and assign it to i
 i = a as float
 ```
 
-## Type Check
+### Type Check
 ```
 is
 ```
@@ -347,7 +347,7 @@ The [[Cast Reference|type check]] operator checks to see if the value from the l
 If the type is a base type, like int, bool, or float, the check is strict and will only return true if the type exactly matches (a float is not an int, for example).
 If the type is an object type, then the check is loose and will return true if the object would be successfully cast to the type (an ObjectReference is a Form).
 
-#### Examples:
+##### Examples:
 ```papyrus
 ; check to see if myObject is an ObjectReference
 if myObject is ObjectReference
@@ -356,13 +356,12 @@ endIf
 ```
 
 
-# Statement Reference
-* https://www.creationkit.com/fallout4/index.php?title=Statement_Reference
 
+# Statement Reference
 A statement is an arrangement of [[Expression Reference|expressions]] used to perform work (and may just be a simple expression).
 There are also some more complicated statements like "if" and "while".
 
-## Define Statement
+### Define Statement
 ```
 <define statement> ::= <type> <identifier> ['=' <expression>]
 ```
@@ -372,7 +371,7 @@ If a value is not given to it, it starts with the standard [[Default Value Refer
 A variable defined inside a function does not conflict with a variable defined in another function.
 A variable defined in an if or while block will not conflict with a variable defined in another if or while block that is not a child or a parent of the block that defined it.
 
-### Examples
+##### Examples
 ```papyrus
 ; Create an integer variable named var that starts with the default value of 0
 int var
@@ -382,7 +381,7 @@ int var
 float seconds = CurrentTimeInMinutes() * 60.0f
 ```
 
-## Assign Statement
+### Assign Statement
 ```
 <assign statement> ::= (<l-value> '=' <expression>) |
                        (<l-value> '+=' <expression>) |
@@ -396,7 +395,7 @@ float seconds = CurrentTimeInMinutes() * 60.0f
 An assignment statement calculates the results of the expression to the left of the assignment operator, and variable referred to by the l-value,
 and either assigns the result to the l-value, or modifies the l-value by the result.
 
-### Examples
+##### Examples
 ```papyrus
 ; Assign 5 to x
 x = 5
@@ -406,7 +405,7 @@ x = 5
 MyObject.MyProperty += CoolFunction() * 10
 ```
 
-## Return Statement
+### Return Statement
 ```
 'Return' [<expression>]
 ```
@@ -416,7 +415,7 @@ If the function has no return type, then just use a return statement with no exp
 If a function with a return type exits without a return statement, then None will be return
 (and a warning printed by the game if None is not allowed to be assigned to the return type)
 
-### Examples
+##### Examples
 ```papyrus
 ; Assuming the return type is int, return the value to the caller
 Return 5
@@ -427,7 +426,7 @@ Return
 x = 5 ; This never runs, because execution has exited this function
 ```
 
-## If Statement
+### If Statement
 ```
 <if statement> ::= 'if' <expression>
                      <statement>*
@@ -443,7 +442,7 @@ an "elseif", "else", or "endif". If the expression's result is false, then it ju
 it hits an "else" (which then runs its statements) or an "endif". At each "elseif" encountered, it will check the expression and, if true,
 run the statements under it and if false, will jump to the next "elseif", "else", or "endIf".
 
-### Examples
+##### Examples
 ```papyrus
 ; If value is true, will set x to 1, otherwise it will do nothing
 if value
@@ -469,7 +468,7 @@ else
 endIf
 ```
 
-## While Statement
+### While Statement
 ```
 'while' <expression>
   <statement>*
@@ -477,7 +476,7 @@ endIf
 ```
 The while statement is a loop and will repeatedly execute the statements inside it until the expression is false.
 
-### Examples
+##### Examples
 ```papyrus
 ; Loop until x is 10
 x = 0
@@ -489,14 +488,7 @@ endWhile
 
 
 
-
-
-
-
-
-
 # Expression Reference
-* https://www.creationkit.com/fallout4/index.php?title=Expression_Reference
 ```
 <expression>       ::= <and expression> ('||' <and expression>)*
 <and expression>   ::= <bool expression> ('&&' <bool expression>)*
@@ -514,7 +506,7 @@ endWhile
 The basic expression is an arrangement of [[Operator Reference|operators]], [[Function Reference|function calls]], and [[Variable Reference|variables]] chained together in such a way to do some work.
 These operations follow the [[Operator Reference#Operator Precedence|rules of precedence]] to determine which gets executed first.
 
-=== Examples ===
+#### Examples
 ```papyrus
 ; Add 2 to the value of 4 times 10 (result is 42)
 2 + 4 * 10
@@ -534,79 +526,7 @@ MyFunction().MyProperty
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Namespaces
-* https://www.creationkit.com/fallout4/index.php?title=Differences_from_Skyrim_to_Fallout_4#Namespaces
-
 A script can now be put into a "namespace" which lets you organize scripts into subfolders.
 Namespaces are designated by separating a series of identifiers with ':' characters.
 The namespace must match the path to the script file, relative to the root script folder.
@@ -619,6 +539,3 @@ If the identifier refers to a script, it may have namespaces, separated by colon
 The last identifier specifies the name of the script, and the identifiers in front of it are the namespaces.
 The namespaces are the folders that the script will be found in.
 For example, if you have a script in `MyCoolStuff\Quests\MyQuest.psc` the name of the script will be `MyCoolStuff:Quests:MyQuest`.
-
-
-
