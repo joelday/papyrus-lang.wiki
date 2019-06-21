@@ -38,9 +38,9 @@ However some conventions are used more than others.
 * `r` --> reference (carryover from internal code, inconsistency, should not be used)
 
 #### Example
+In this case the notation `ak` from `akActionRef` indicates the variable is a "Function Argument Object".
 ```papyrus
- Function MyFunction(int myNum, akActionRef)
- ak = Function Argument Object.
+ Function MyFunction(int myNum, Form akActionRef)
 ```
 
 #### Casing
