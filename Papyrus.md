@@ -221,11 +221,11 @@ in those cases. In order to meet that goal, negative values must be handled spec
 int Function getLow3Bytes(int i)
 {Set the high 8 bits of i to zero, and return the low 24 bits intact.
  Equivalent to "i & 0x00FFFFFF" in C, Java, etc.}
-		if i < 0
-				; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
-				i += 0x80000000
-		endIf
-		return i % 0x01000000
+    if i < 0
+        ; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
+        i += 0x80000000
+    endIf
+    return i % 0x01000000
 EndFunction
 ```
 
@@ -235,13 +235,13 @@ Such emulation of bit-wise operations using mathematical operations is a little 
 int Function getHighByteAsLowByte(int i)
 {Return the high byte of i as a value between 0 and 255 (0x00-0xFF), inclusive.
  Equivalent to "i >> 24 & 0xFF" in C, Java, etc.}
-		if i < 0
-				; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
-				; Then divide by 0x01000000 (16,777,216), which is now equivalent to a right shift of 24 bits.
-				; Finally, restore the value of the high bit we cleared, now that it is bit 8 and cannot affect the sign.
-				return (i + 0x80000000) / 0x01000000 + 0x80
-		endIf
-		return i / 0x01000000
+    if i < 0
+        ; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
+        ; Then divide by 0x01000000 (16,777,216), which is now equivalent to a right shift of 24 bits.
+        ; Finally, restore the value of the high bit we cleared, now that it is bit 8 and cannot affect the sign.
+        return (i + 0x80000000) / 0x01000000 + 0x80
+    endIf
+    return i / 0x01000000
 EndFunction
 ```
 
@@ -351,7 +351,7 @@ If the type is an object type, then the check is loose and will return true if t
 ```papyrus
 ; check to see if myObject is an ObjectReference
 if myObject is ObjectReference
-	Debug.Trace("I got an object reference!")
+  Debug.Trace("I got an object reference!")
 endIf
 ```
 
@@ -385,13 +385,13 @@ float seconds = CurrentTimeInMinutes() * 60.0f
 ## Assign Statement
 ```
 <assign statement> ::= (<l-value> '=' <expression>) |
-											 (<l-value> '+=' <expression>) |
-											 (<l-value> '-=' <expression>) |
-											 (<l-value> '*=' <expression>) |
-											 (<l-value> '/=' <expression>) |
-											 (<l-value> '%=' <expression>)
+                       (<l-value> '+=' <expression>) |
+                       (<l-value> '-=' <expression>) |
+                       (<l-value> '*=' <expression>) |
+                       (<l-value> '/=' <expression>) |
+                       (<l-value> '%=' <expression>)
 <l-value>          ::= ([<expression> '.'] <identifier>)
-											 (<expression> '[' <expression> ']')
+                       (<expression> '[' <expression> ']')
 ```
 An assignment statement calculates the results of the expression to the left of the assignment operator, and variable referred to by the l-value,
 and either assigns the result to the l-value, or modifies the l-value by the result.
@@ -430,12 +430,12 @@ x = 5 ; This never runs, because execution has exited this function
 ## If Statement
 ```
 <if statement> ::= 'if' <expression>
-										 <statement>*
-									 ['elseif' <expression>
-										 <statement>*]*
-									 ['else'
-										 <statement>*]
-									 'endIf'
+                     <statement>*
+                   ['elseif' <expression>
+                     <statement>*]*
+                   ['else'
+                     <statement>*]
+                   'endIf'
 ```
 
 The if statement calculates its expression and, if the result is true, runs the statements underneath it until it runs into
@@ -447,32 +447,32 @@ run the statements under it and if false, will jump to the next "elseif", "else"
 ```papyrus
 ; If value is true, will set x to 1, otherwise it will do nothing
 if value
-	x = 1
+  x = 1
 endIf
 ```
 ```papyrus
 ; If myCoolValue is 20, will set x to 5, otherwise it will set it to 10
 if myCoolValue == 20
-	x = 5
+  x = 5
 else
-	x = 10
+  x = 10
 endIf
 ```
 ```papyrus
 ; If the value is above 10 it will set x to 1, if it is below 10 it will set x to -1, otherwise it will set x to 0
 if value > 10
-	x = 1
+  x = 1
 elseif value < 10
-	x = -1
+  x = -1
 else
-	x = 0
+  x = 0
 endIf
 ```
 
 ## While Statement
 ```
 'while' <expression>
-	<statement>*
+  <statement>*
 'endWhile'
 ```
 The while statement is a loop and will repeatedly execute the statements inside it until the expression is false.
@@ -482,8 +482,8 @@ The while statement is a loop and will repeatedly execute the statements inside 
 ; Loop until x is 10
 x = 0
 while x < 10
-	DoCoolStuff()
-	x += 1
+  DoCoolStuff()
+  x += 1
 endWhile
 ```
 
