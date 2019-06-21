@@ -7,38 +7,60 @@ The Papyrus syntax highlighting supports [VS Code Color Themes](https://code.vis
 A color theme lets you modify the colors in Visual Studio Code's user interface to suit your preferences and work environment.
 
 # Snippets & Bracket Completion
-The extension will suggest a variety of snippets for common boiler-plate and Papyrus language constructs. 
+The extension will suggest a variety of snippets for common boiler-plate and Papyrus language constructs.
 The bracket completion will automatically insert closing symbols for appropriate language constructs.
 
-This greatly increases a developers speed and productivity. 
-To get started with snippets simply start typing its name. 
+This greatly increases a developers speed and productivity.
+To get started with snippets simply start typing its name.
 
 The following snippets are provided.
 
-## script
-Inserts a script header into the script.
-* `Namespace`: Namespaces are only supported in Fallout 4.
-* `Script`: The file name of this script.
+---
+#### `script`
+Inserts a script [[Header Line|Papyrus-Scripts#header-line]].
+* `scriptname`: The file name of this script.
 * `ScriptObject`: The extending script.
 ```papyrus
-Scriptname Namespace:Script extends ScriptObject
+Scriptname <scriptname> extends <ScriptObject>
 {The documentation string.}
+
+; code
 ```
 
-## import
+
+---
+#### `script namespace`
+Inserts a script Inserts a script [[Header Line|Papyrus-Scripts#header-line]] with [[namespace|Papyrus#namespaces]]. **Only supported by Fallout 4.**
+* `namespace`: The [[namespace|Papyrus#namespaces]] to use.
+* `scriptname`: The file name of this script.
+* `ScriptObject`: The extending script.
+```papyrus
+Scriptname <namespace>:<scriptname> extends <ScriptObject>
+{The documentation string.}
+
+; code
+```
+
+
+---
+#### `import`
 Inserts an import into the script.
 ```papyrus
 import scriptname
 ```
 
-## comment region
+
+---
+#### `comment region`
 Inserts a comment region into the script.
 ```papyrus
 ; Region
 ;---------------------------------------------
 ```
 
-## func
+
+---
+#### `func`
 Inserts a function into the script.
 ```papyrus
 Function Foo()
@@ -46,7 +68,9 @@ Function Foo()
 EndFunction
 ```
 
-## funcGet
+
+---
+#### `funcGet`
 Inserts a getter function into the script.
 ```papyrus
 var Function GetFoo()
@@ -56,7 +80,9 @@ var Function GetFoo()
 EndFunction
 ```
 
-## funcSet
+
+---
+#### `funcSet`
 Inserts a setter function into the script.
 ```papyrus
 Function SetFoo(var argument)
@@ -64,7 +90,9 @@ Function SetFoo(var argument)
 EndFunction
 ```
 
-## funcFull
+
+---
+#### `funcFull`
 Inserts a full function into the script.
 ```papyrus
 var Function Foobar(var argument)
@@ -73,7 +101,9 @@ var Function Foobar(var argument)
 EndFunction
 ```
 
-## if
+
+---
+#### `if`
 Inserts an if statement into the script.
 ```papyrus
 If ()
@@ -81,7 +111,9 @@ If ()
 EndIf
 ```
 
-## while
+
+---
+#### `while`
 Inserts a while statement into the script.
 ```papyrus
 While ()
@@ -89,7 +121,9 @@ While ()
 EndWhile
 ```
 
-## for
+
+---
+#### `for`
 Inserts a "for loop" into the script.
 ```papyrus
 int index = 0
@@ -99,7 +133,9 @@ While (index < size)
 EndWhile
 ```
 
-## for each
+
+---
+#### `for each`
 Inserts a "for each in loop" into the script.
 ```papyrus
 int index = 0
@@ -111,7 +147,9 @@ While (index < array.Length)
 EndWhile
 ```
 
-## state
+
+---
+#### `state`
 Inserts a state into the script.
 ```papyrus
 State state
@@ -119,7 +157,9 @@ State state
 EndState
 ```
 
-## stateAuto
+
+---
+#### `stateAuto`
 Inserts an auto state into the script.
 ```papyrus
 Auto State state
@@ -127,7 +167,9 @@ Auto State state
 EndState
 ```
 
-## struct
+
+---
+#### `struct`
 Inserts a structure into the script.
 Structures are only supported in Fallout 4.
 ```papyrus
@@ -136,14 +178,18 @@ Struct StructureName
 EndStruct
 ```
 
-## prop
+
+---
+#### `prop`
 Inserts an auto property into the script.
 The `Mandatory` is only supported in Fallout 4.
 ```papyrus
 type Property PropertyName Auto Const Mandatory
 ```
 
-## propFull
+
+---
+#### `propFull`
 Inserts a full property into the script.
 ```papyrus
 type PropertyName_var
@@ -157,7 +203,9 @@ type Property PropertyName Hidden
 EndProperty
 ```
 
-## group
+
+---
+#### `group
 Inserts a group into the script.
 Groups are only supported in Fallout 4.
 ```papyrus
@@ -166,7 +214,9 @@ Group GroupName
 EndGroup
 ```
 
-## groupCollapsed
+
+---
+#### `groupCollapsed
 Inserts a collapsed group into the script.
 Groups are only supported in Fallout 4.
 ```papyrus
