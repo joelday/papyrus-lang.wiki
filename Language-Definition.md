@@ -30,7 +30,7 @@ Scriptname <scriptname> extends <ScriptObject>
 
 ---
 #### `script namespace`
-Inserts a script Inserts a script [[Header Line|Papyrus-Scripts#header-line]] with [[namespace|Papyrus#namespaces]]. **Only supported by Fallout 4.**
+Inserts a script [[Header Line|Papyrus-Scripts#header-line]] with [[namespace|Papyrus#namespaces]]. **Only supported by Fallout 4.**
 * `namespace`: The [[namespace|Papyrus#namespaces]] to use.
 * `scriptname`: The file name of this script.
 * `ScriptObject`: The extending script.
@@ -44,9 +44,10 @@ Scriptname <namespace>:<scriptname> extends <ScriptObject>
 
 ---
 #### `import`
+* `scriptname`: The script or namespace to import.
 Inserts an import into the script.
 ```papyrus
-import scriptname
+import <scriptname>
 ```
 
 
