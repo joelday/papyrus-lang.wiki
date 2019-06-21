@@ -12,13 +12,13 @@ While the game is paused you may inspect loaded scripts, navigate the call stack
 
 
 #### Table of Contents
-* [[Installation|Debugger#installation]]
-* * [[Updating|Debugger#updating]]
-* [[Usage|Debugger#usage]]
-* * [[Breakpoint|Debugger#updating]]
-* [[Debug View|Debugger#debug-view]]
-* [[Commands|Debugger#commands]]
-* [[See Also|Debugger#see-also]]
+* [[Installation|Debugging#installation]]
+* * [[Updating|Debugging#updating]]
+* [[Usage|Debugging#usage]]
+* * [[Breakpoint|Debugging#updating]]
+* [[Debug View|Debugging#debug-view]]
+* [[Commands|Debugging#commands]]
+* [[See Also|Debugging#see-also]]
 
 # Installation
 * Press `Control` + `Shift` + `P` to bring up the command palate.
