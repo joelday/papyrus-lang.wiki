@@ -1,6 +1,7 @@
 {
 	"editor.wordWrap": "off",
 	"cSpell.ignoreWords": [
-		"steamapps"
+		"steamapps",
+		"struct"
 	]
 }

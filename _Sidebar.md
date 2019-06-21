@@ -14,6 +14,6 @@
 * [[Debugger Support]]
 
 **Language**
-* [[Language Reference]]
+* [[Papyrus]]
 * [[Papyrus Compiler]]
 * [[Papyrus Project]]
