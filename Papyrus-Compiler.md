@@ -1,10 +1,10 @@
 #### Table of Contents
-* [Overview|Papyrus-Compiler#overview]
-* [Compatibility|Papyrus-Compiler#compatibility]
-* [Usage|Papyrus-Compiler#usage]
-* [Command Line|Papyrus-Compiler#]command-line
-* [Papyrus Projects|Papyrus-Compiler#papyrus-project]
-* [Errors|Papyrus-Compiler#errors]
+* [[Overview|Papyrus-Compiler#overview]]
+* [[Compatibility|Papyrus-Compiler#compatibility]]
+* [[Usage|Papyrus-Compiler#usage]]
+* [[Command Line|Papyrus-Compiler#command-line]]
+* [[Papyrus Projects|Papyrus-Compiler#papyrus-project]]
+* [[Errors|Papyrus-Compiler#errors]]
 
 # Overview
 The Papyrus Compiler is a command line utility used to compile [Script Files](https://www.creationkit.com/fallout4/index.php?title=Script_File).
