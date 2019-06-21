@@ -18,9 +18,9 @@
 * [[Smart Completion]]
 * [[Refactoring Support]]
 * [[Compilation]]
-* [[Debugger]]
-* * [[Usage|Debugger#usage]]
-* * [[Debug View|Debugger#debug-view]]
+* [[Debugging]]
+* * [[Usage|Debugging#usage]]
+* * [[Debug View|Debugging#debug-view]]
 
 
 **Language**
