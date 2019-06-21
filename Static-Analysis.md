@@ -4,7 +4,7 @@ The *Papyrus Language* extension provides features related to a static analysis 
 * [[Project Explorer|Static Analysis#project-explorer]]
 * [[Code Navigation|Static Analysis#code-navigation]]
 * [[Linting & Corrections|Static Analysis#linting--corrections]]
-* [[Symbol Outline|Static Analysis#symbol-outline]]
+* [[Symbol Outlining|Static Analysis#symbol-outlining]]
 * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
 * [[See Also|Static Analysis#see-also]]
 
