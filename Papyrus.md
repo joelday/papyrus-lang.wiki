@@ -1,46 +1,41 @@
-##### Conventions
-* Language Reference Notation
-* Papyrus Naming Conventions
-
-##### Reference
-* Identifier Reference
-* Operator Reference
-* Keyword Reference
-* Statement Reference
-* Expression Reference
+##### Table of Contents
+* [[Language Reference Notation|Papyrus#language-reference-notation]]
+* [[Naming Conventions|Papyrus#naming-conventions]]
+* [[Keywords|Papyrus#keywords]]
+* [[Identifiers|Papyrus#identifiers]]
+* [[Operators|Papyrus#operators]]
+* [[Statements|Papyrus#statements]]
+* [[Expressions|Papyrus#expressions]]
+* [[Namespaces|Papyrus#namespaces]]
 
 
 # Language Reference Notation
-* https://www.creationkit.com/fallout4/index.php?title=Language_Reference_Notation
-
 For simplicity's sake, the pages uses a very simple set of notations to help denote what is a valid Papyrus script. These notations are listed here:
 
 | Notation | Meaning                                                                                                                                                 |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 'text'   | Denotes text that should exist exactly in the definition, like a keyword or operator.                                                                   |
-| <text>   | Denotes some element for which there is another reference page. For example, "<identifier>" would indicate any valid Papyrus identifier could go there. |
-| [ ]      | Surrounds an optional element. It can exist, or not exist, but not more then one of them.                                                               |
-| ( )      | Groups items together, just like in mathematics.                                                                                                        |
-| +        | Means that there needs to be one or more of the preceding item                                                                                          |
-| *        | Denotes that there should be zero or more of the preceding item                                                                                         |
-| ::=      | Separates the name of the rule on the left with the rule's definition on the right                                                                      |
+| `'text'` | Denotes text that should exist exactly in the definition, like a keyword or operator.                                                                   |
+| `<text>` | Denotes some element for which there is another reference page. For example, "<identifier>" would indicate any valid Papyrus identifier could go there. |
+| `[ ]`    | Surrounds an optional element. It can exist, or not exist, but not more then one of them.                                                               |
+| `( )`    | Groups items together, just like in mathematics.                                                                                                        |
+| `+`      | Means that there needs to be one or more of the preceding item                                                                                          |
+| `*`      | Denotes that there should be zero or more of the preceding item                                                                                         |
+| `::=`    | Separates the name of the rule on the left with the rule's definition on the right                                                                      |
 
 
-# Papyrus Naming Conventions
-* https://www.creationkit.com/fallout4/index.php?title=Papyrus_Naming_Conventions
-
+# Naming Conventions
 There doesn't appear to be any conformity to conventions with regard to local and script variables.
 However some conventions are used more than others.
 
 ## Hungarian Notation:
-* a --> function argument
-* k --> object
-* b --> boolean
-* i --> integer
-* f --> float
-* s --> string
-* p --> pointer (carryover from internal code, inconsistency, should not be used)
-* r --> reference (carryover from internal code, inconsistency, should not be used)
+* `a` --> function argument
+* `k` --> object
+* `b` --> boolean
+* `i` --> integer
+* `f` --> float
+* `s` --> string
+* `p` --> pointer (carryover from internal code, inconsistency, should not be used)
+* `r` --> reference (carryover from internal code, inconsistency, should not be used)
 
 #### Example
 ```papyrus
@@ -56,140 +51,26 @@ However some conventions are used more than others.
 * Read-only properties are usually ALL_CAPS_WITH_UNDERSCORE.
 
 
+# Keywords
+The following words are Papyrus keywords.
+Keywords are *case-insensitive*, and you may not have an [[Identifier Reference|identifier]] that matches them.
 
-# Statement Reference
-* https://www.creationkit.com/fallout4/index.php?title=Statement_Reference
-
-A statement is an arrangement of [[Expression Reference|expressions]] used to perform work (and may just be a simple expression).
-There are also some more complicated statements like "if" and "while".
-
-## Define Statement
-```
-<define statement> ::= <type> <identifier> ['=' <expression>]
-```
-
-A define statement defines a single [[Variable Reference|variable]] and, optionally, initializes it to a value.
-If a value is not given to it, it starts with the standard [[Default Value Reference|default value]].
-A variable defined inside a function does not conflict with a variable defined in another function.
-A variable defined in an if or while block will not conflict with a variable defined in another if or while block that is not a child or a parent of the block that defined it.
-
-### Examples
-```papyrus
-; Create an integer variable named var that starts with the default value of 0
-int var
-```
-```papyrus
-; Create a float variable name seconds that starts with a default value
-float seconds = CurrentTimeInMinutes() * 60.0f
-```
-
-## Assign Statement
-```
-<assign statement> ::= (<l-value> '=' <expression>) |
-                       (<l-value> '+=' <expression>) |
-                       (<l-value> '-=' <expression>) |
-                       (<l-value> '*=' <expression>) |
-                       (<l-value> '/=' <expression>) |
-                       (<l-value> '%=' <expression>)
-<l-value>          ::= ([<expression> '.'] <identifier>)
-                       (<expression> '[' <expression> ']')
-```
-An assignment statement calculates the results of the expression to the left of the assignment operator, and variable referred to by the l-value,
-and either assigns the result to the l-value, or modifies the l-value by the result.
-
-### Examples
-```papyrus
-; Assign 5 to x
-x = 5
-```
-```papyrus
-; Increment the property by the calculated value
-MyObject.MyProperty += CoolFunction() * 10
-```
-
-## Return Statement
-```
-'Return' [<expression>]
-```
-The return statement immediately stops running the function, calculates the result of the expression (if it exists), and returns it to the caller.
-The type the expression resolves to must match the return type of the function.
-If the function has no return type, then just use a return statement with no expression.
-If a function with a return type exits without a return statement, then None will be return (and a warning printed by the game if None is not allowed to be assigned to the return type)
-
-### Examples
-```papyrus
-; Assuming the return type is int, return the value to the caller
-Return 5
-```
-```papyrus
-; Return immediately, returning nothing
-Return
-x = 5 ; This never runs, because execution has exited this function
-```
-
-## If Statement
-```
-<if statement> ::= 'if' <expression>
-                     <statement>*
-                   ['elseif' <expression>
-                     <statement>*]*
-                   ['else'
-                     <statement>*]
-                   'endIf'
-```
-
-The if statement calculates its expression and, if the result is true, runs the statements underneath it until it runs into
-an "elseif", "else", or "endif". If the expression's result is false, then it jumps down the if, checking each "elseif" as well until
-it hits an "else" (which then runs its statements) or an "endif". At each "elseif" encountered, it will check the expression and, if true,
-run the statements under it and if false, will jump to the next "elseif", "else", or "endIf".
-
-### Examples
-```papyrus
-; If value is true, will set x to 1, otherwise it will do nothing
-if value
-  x = 1
-endIf
-```
-```papyrus
-; If myCoolValue is 20, will set x to 5, otherwise it will set it to 10
-if myCoolValue == 20
-  x = 5
-else
-  x = 10
-endIf
-```
-```papyrus
-; If the value is above 10 it will set x to 1, if it is below 10 it will set x to -1, otherwise it will set x to 0
-if value > 10
-  x = 1
-elseif value < 10
-  x = -1
-else
-  x = 0
-endIf
-```
-
-## While Statement
-```
-'while' <expression>
-	<statement>*
-'endWhile'
-```
-The while statement is a loop and will repeatedly execute the statements inside it until the expression is false.
-
-### Examples
-```papyrus
-; Loop until x is 10
-x = 0
-while x < 10
-	DoCoolStuff()
-	x += 1
-endWhile
-```
+| Keywords      |                 |                   |             |            |
+| ------------- | --------------- | ----------------- | ----------- | ---------- |
+| `As`          | `Auto`          | `AutoReadOnly`    | `BetaOnly`  | `Bool`     |
+| `Const`       | `CustomEvent`   | `CustomEventName` | `DebugOnly` | `Else`     |
+| `ElseIf`      | `EndEvent`      | `EndFunction`     | `EndGroup`  | `EndIf`    |
+| `EndProperty` | `EndState`      | `EndStruct`       | `EndWhile`  | `Event`    |
+| `Extends`     | `False`         | `Float`           | `Function`  | `Global`   |
+| `Group`       | `If`            | `Import`          | `Is`        | `Int`      |
+| `Length`      | `Native`        | `New`             | `None`      | `Property` |
+| `Return`      | `ScriptName`    | `ScriptEventName` | `State`     | `String`   |
+| `Struct`      | `StructVarName` | `True`            | `Var`       | `While`    |
 
 
-# Identifier Reference
-* https://www.creationkit.com/fallout4/index.php?title=Identifier_Reference
+
+
+# Identifiers
 ```
 <identifier> ::= (<letter> | '_') (<letter> | <digit> | '_')*
 ```
@@ -197,7 +78,7 @@ An identifier is simply a name in Papyrus that refers to a [[Variable Reference|
 [[Script File Structure|script]], or [[Property Reference|property]].
 A valid identifier consists of a letter or underscore, optionally followed by several other letters, digits, or underscores.
 
-### Examples
+#### Examples
 ```papyrus
 ; Valid identifiers
 HelloWorld
@@ -213,7 +94,7 @@ i
 BFargle%
 ```
 
-## Namespaces
+### Namespaces
 If the identifier refers to a script, it may have namespaces, separated by colons as follows:
 ```
 <full script name> ::= <identifier> (':' <identifier>)*
@@ -221,7 +102,7 @@ If the identifier refers to a script, it may have namespaces, separated by colon
 The last identifier specifies the name of the script, and the identifiers in front of it are the namespaces.
 The namespaces are the folders that the script will be found in.
 For example, if you have a script in `MyCoolStuff\Quests\MyQuest.psc` the name of the script will be `MyCoolStuff:Quests:MyQuest`.
-#### Examples
+##### Examples
 ```papyrus
 MyQuestScript
 CivilWar:MainQuestScript
@@ -229,76 +110,8 @@ Traps:Triggers:TripWire
 ```
 
 
-# Namespaces
-* https://www.creationkit.com/fallout4/index.php?title=Differences_from_Skyrim_to_Fallout_4#Namespaces
 
-A script can now be put into a "namespace" which lets you organize scripts into subfolders.
-Namespaces are designated by separating a series of identifiers with ':' characters.
-The namespace must match the path to the script file, relative to the root script folder.
-
-For example, the script `Scripts/Traps/Triggers/Tripwire.psc` would be named `Traps:Triggers:Tripwire`.
-If the identifier refers to a script, it may have namespaces, separated by colons as follows:
-```
-<full script name> ::= <identifier> (':' <identifier>)*
-```
-The last identifier specifies the name of the script, and the identifiers in front of it are the namespaces.
-The namespaces are the folders that the script will be found in.
-For example, if you have a script in `MyCoolStuff\Quests\MyQuest.psc` the name of the script will be `MyCoolStuff:Quests:MyQuest`.
-
-
-# Keyword Reference
-* https://www.creationkit.com/fallout4/index.php?title=Keyword_Reference
-The following words are Papyrus keywords.
-Keywords are *case-insensitive*, and you may not have an [[Identifier Reference|identifier]] that matches them.
-* As
-* Auto
-* AutoReadOnly
-* BetaOnly
-* Bool
-* Const
-* CustomEvent
-* CustomEventName
-* DebugOnly
-* Else
-* ElseIf
-* EndEvent
-* EndFunction
-* EndGroup
-* EndIf
-* EndProperty
-* EndState
-* EndStruct
-* EndWhile
-* Event
-* Extends
-* False
-* Float
-* Function
-* Global
-* Group
-* If
-* Import
-* Is
-* Int
-* Length
-* Native
-* New
-* None
-* Property
-* Return
-* ScriptName
-* ScriptEventName
-* State
-* String
-* Struct
-* StructVarName
-* True
-* Var
-* While
-
-
-# Operator Reference
-* https://www.creationkit.com/fallout4/index.php?title=Operator_Reference
+# Operators
 The following are valid operators in the Papyrus language:
 ```papyrus
  () [] ,  =  +  -
@@ -307,6 +120,22 @@ The following are valid operators in the Papyrus language:
  || && += -= *= /=
  %= as is
 ```
+
+##### Operator Precedence
+Operator precedence is listed in the following table, from highest to lowest.
+
+| Operator                     |                                                       |
+| ---------------------------- | ----------------------------------------------------- |
+| `()`                         | Mathematical parenthesis                              |
+| `.`                          | Dot operator (for accessing functions and properties) |
+| `as` `is`                    | Cast operators                                        |
+| `-` `!`                      | Unary minus and logical NOT                           |
+| `*` `/` `%`                  | Multiplication, division, and modulus                 |
+| `+` `-`                      | Addition and subtraction                              |
+| `==` `!=` `>` `<` `>=` `<=`  | Comparison operators                                  |
+| `&&`                         | Logical AND                                           |
+| `\|\|`                       | Logical OR                                            |
+| `=` `+=` `-=` `*=` `/=` `%=` | Assignment                                            |
 
 ## Parenthesis
 ```
@@ -392,11 +221,11 @@ in those cases. In order to meet that goal, negative values must be handled spec
 int Function getLow3Bytes(int i)
 {Set the high 8 bits of i to zero, and return the low 24 bits intact.
  Equivalent to "i & 0x00FFFFFF" in C, Java, etc.}
-    if i < 0
-        ; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
-        i += 0x80000000
-    endIf
-    return i % 0x01000000
+		if i < 0
+				; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
+				i += 0x80000000
+		endIf
+		return i % 0x01000000
 EndFunction
 ```
 
@@ -406,13 +235,13 @@ Such emulation of bit-wise operations using mathematical operations is a little 
 int Function getHighByteAsLowByte(int i)
 {Return the high byte of i as a value between 0 and 255 (0x00-0xFF), inclusive.
  Equivalent to "i >> 24 & 0xFF" in C, Java, etc.}
-    if i < 0
-        ; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
-        ; Then divide by 0x01000000 (16,777,216), which is now equivalent to a right shift of 24 bits.
-        ; Finally, restore the value of the high bit we cleared, now that it is bit 8 and cannot affect the sign.
-        return (i + 0x80000000) / 0x01000000 + 0x80
-    endIf
-    return i / 0x01000000
+		if i < 0
+				; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
+				; Then divide by 0x01000000 (16,777,216), which is now equivalent to a right shift of 24 bits.
+				; Finally, restore the value of the high bit we cleared, now that it is bit 8 and cannot affect the sign.
+				return (i + 0x80000000) / 0x01000000 + 0x80
+		endIf
+		return i / 0x01000000
 EndFunction
 ```
 
@@ -527,21 +356,137 @@ endIf
 ```
 
 
-## Operator Precedence
-Operator precedence is listed in the following table, from highest to lowest.
+# Statement Reference
+* https://www.creationkit.com/fallout4/index.php?title=Statement_Reference
 
-| Operator                     |                                                       |
-| ---------------------------- | ----------------------------------------------------- |
-| `()`                         | Mathematical parenthesis                              |
-| `.`                          | Dot operator (for accessing functions and properties) |
-| `as` `is`                    | Cast operators                                        |
-| `-` `!`                      | Unary minus and logical NOT                           |
-| `*` `/` `%`                  | Multiplication, division, and modulus                 |
-| `+` `-`                      | Addition and subtraction                              |
-| `==` `!=` `>` `<` `>=` `<=`  | Comparison operators                                  |
-| `&&`                         | Logical AND                                           |
-| `\|\|`                       | Logical OR                                            |
-| `=` `+=` `-=` `*=` `/=` `%=` | Assignment                                            |
+A statement is an arrangement of [[Expression Reference|expressions]] used to perform work (and may just be a simple expression).
+There are also some more complicated statements like "if" and "while".
+
+## Define Statement
+```
+<define statement> ::= <type> <identifier> ['=' <expression>]
+```
+
+A define statement defines a single [[Variable Reference|variable]] and, optionally, initializes it to a value.
+If a value is not given to it, it starts with the standard [[Default Value Reference|default value]].
+A variable defined inside a function does not conflict with a variable defined in another function.
+A variable defined in an if or while block will not conflict with a variable defined in another if or while block that is not a child or a parent of the block that defined it.
+
+### Examples
+```papyrus
+; Create an integer variable named var that starts with the default value of 0
+int var
+```
+```papyrus
+; Create a float variable name seconds that starts with a default value
+float seconds = CurrentTimeInMinutes() * 60.0f
+```
+
+## Assign Statement
+```
+<assign statement> ::= (<l-value> '=' <expression>) |
+											 (<l-value> '+=' <expression>) |
+											 (<l-value> '-=' <expression>) |
+											 (<l-value> '*=' <expression>) |
+											 (<l-value> '/=' <expression>) |
+											 (<l-value> '%=' <expression>)
+<l-value>          ::= ([<expression> '.'] <identifier>)
+											 (<expression> '[' <expression> ']')
+```
+An assignment statement calculates the results of the expression to the left of the assignment operator, and variable referred to by the l-value,
+and either assigns the result to the l-value, or modifies the l-value by the result.
+
+### Examples
+```papyrus
+; Assign 5 to x
+x = 5
+```
+```papyrus
+; Increment the property by the calculated value
+MyObject.MyProperty += CoolFunction() * 10
+```
+
+## Return Statement
+```
+'Return' [<expression>]
+```
+The return statement immediately stops running the function, calculates the result of the expression (if it exists), and returns it to the caller.
+The type the expression resolves to must match the return type of the function.
+If the function has no return type, then just use a return statement with no expression.
+If a function with a return type exits without a return statement, then None will be return
+(and a warning printed by the game if None is not allowed to be assigned to the return type)
+
+### Examples
+```papyrus
+; Assuming the return type is int, return the value to the caller
+Return 5
+```
+```papyrus
+; Return immediately, returning nothing
+Return
+x = 5 ; This never runs, because execution has exited this function
+```
+
+## If Statement
+```
+<if statement> ::= 'if' <expression>
+										 <statement>*
+									 ['elseif' <expression>
+										 <statement>*]*
+									 ['else'
+										 <statement>*]
+									 'endIf'
+```
+
+The if statement calculates its expression and, if the result is true, runs the statements underneath it until it runs into
+an "elseif", "else", or "endif". If the expression's result is false, then it jumps down the if, checking each "elseif" as well until
+it hits an "else" (which then runs its statements) or an "endif". At each "elseif" encountered, it will check the expression and, if true,
+run the statements under it and if false, will jump to the next "elseif", "else", or "endIf".
+
+### Examples
+```papyrus
+; If value is true, will set x to 1, otherwise it will do nothing
+if value
+	x = 1
+endIf
+```
+```papyrus
+; If myCoolValue is 20, will set x to 5, otherwise it will set it to 10
+if myCoolValue == 20
+	x = 5
+else
+	x = 10
+endIf
+```
+```papyrus
+; If the value is above 10 it will set x to 1, if it is below 10 it will set x to -1, otherwise it will set x to 0
+if value > 10
+	x = 1
+elseif value < 10
+	x = -1
+else
+	x = 0
+endIf
+```
+
+## While Statement
+```
+'while' <expression>
+	<statement>*
+'endWhile'
+```
+The while statement is a loop and will repeatedly execute the statements inside it until the expression is false.
+
+### Examples
+```papyrus
+; Loop until x is 10
+x = 0
+while x < 10
+	DoCoolStuff()
+	x += 1
+endWhile
+```
+
 
 
 
@@ -586,3 +531,94 @@ MyFunction().MyProperty
 ; Get the first element in the array returned by the function after a cast
 (MyVariable as MyObject).MyFunction()[0]
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Namespaces
+* https://www.creationkit.com/fallout4/index.php?title=Differences_from_Skyrim_to_Fallout_4#Namespaces
+
+A script can now be put into a "namespace" which lets you organize scripts into subfolders.
+Namespaces are designated by separating a series of identifiers with ':' characters.
+The namespace must match the path to the script file, relative to the root script folder.
+
+For example, the script `Scripts/Traps/Triggers/Tripwire.psc` would be named `Traps:Triggers:Tripwire`.
+If the identifier refers to a script, it may have namespaces, separated by colons as follows:
+```
+<full script name> ::= <identifier> (':' <identifier>)*
+```
+The last identifier specifies the name of the script, and the identifiers in front of it are the namespaces.
+The namespaces are the folders that the script will be found in.
+For example, if you have a script in `MyCoolStuff\Quests\MyQuest.psc` the name of the script will be `MyCoolStuff:Quests:MyQuest`.
+
+
+
