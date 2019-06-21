@@ -12,3 +12,7 @@
 * [[Refactoring Support]]
 * [[Compiler Support]]
 * [[Debugger Support]]
+
+**Language**
+* [[Papyrus Compiler]]
+* [[Papyrus Project]]
