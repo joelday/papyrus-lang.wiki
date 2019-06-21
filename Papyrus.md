@@ -357,7 +357,7 @@ endIf
 
 
 
-# Statement Reference
+# Statements
 A statement is an arrangement of [[Expression Reference|expressions]] used to perform work (and may just be a simple expression).
 There are also some more complicated statements like "if" and "while".
 
@@ -488,7 +488,7 @@ endWhile
 
 
 
-# Expression Reference
+# Expressions
 ```
 <expression>       ::= <and expression> ('||' <and expression>)*
 <and expression>   ::= <bool expression> ('&&' <bool expression>)*
