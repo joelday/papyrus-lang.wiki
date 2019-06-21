@@ -16,9 +16,9 @@ This extension supports several advanced features that developers are accustomed
 | [[Language Definition]] | Yes    | Yes       | Yes       |
 | [[Static Analysis]]     | Yes    | Yes       | Yes       |
 | [[Smart Completion]]    | Yes    | Yes       | Yes       |
-| [[Refactoring Support]] | Yes    | Yes       | Yes       |
+| [[Refactoring]] | Yes    | Yes       | Yes       |
 | [[Compilation]]         | No     | No        | No        |
-| [[Debugger Support]]    | No     | No        | Yes       |
+| [[Debugger]]    | No     | No        | Yes       |
 
 # Settings
 * [[papyrus.skyrim.enabled|Settings#papyrusskyrimenabled]]
@@ -27,17 +27,17 @@ This extension supports several advanced features that developers are accustomed
 * [[papyrus.skyrimSpecialEdition.enabled|Settings#papyrusskyrimspecialeditionenabled]]
 * [[papyrus.skyrimSpecialEdition.installPath|Settings#papyrusskyrimspecialeditioninstallpath]]
 * [[papyrus.skyrimSpecialEdition.creationKitIniFiles|Settings#papyrusskyrimspecialedition]]
-* [[papyrus.skyrimSpecialEdition.ignoreDebuggerVersion|Debugger Support]]
+* [[papyrus.skyrimSpecialEdition.ignoreDebuggerVersion|Debugger]]
 * [[papyrus.fallout4.enabled|Settings#papyrusfallout4enabled]]
 * [[papyrus.fallout4.installPath|Settings#papyrusfallout4installpath]]
 * [[papyrus.fallout4.creationKitIniFiles|Settings#papyrusfallout4creationkitinifiles]]
-* [[papyrus.fallout4.ignoreDebuggerVersion|Debugger Support]]
+* [[papyrus.fallout4.ignoreDebuggerVersion|Debugger]]
 
 # Commands
 * Focus on Project Explorer View
 * [[papyrus.searchCreationKitWiki|Static Analysis#search-creation-kit-wiki]]
-* [[papyrus.fallout4.installDebuggerSupport|Debugger Support#install-debugger-support]]
-* [[papyrus.fallout4.attachDebugger|Debugger Support#install-debugger]]
+* [[papyrus.fallout4.installDebuggerSupport|Debugger#install-debugger-support]]
+* [[papyrus.fallout4.attachDebugger|Debugger#attach-debugger]]
 
 # Extension Activity Bar
 [[media/statusbar.png]]
