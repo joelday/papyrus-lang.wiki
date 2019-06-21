@@ -16,7 +16,7 @@
 * * [[Symbol Outlining|Static Analysis#symbol-outlining]]
 * * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
 * [[Smart Completion]]
-* [[Refactoring Support]]
+* [[Refactoring]]
 * [[Compilation]]
 * [[Debugging]]
 * * [[Usage|Debugging#usage]]
