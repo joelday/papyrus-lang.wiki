@@ -11,6 +11,7 @@
 * * [[Snippets & Brackets|Language Definition#snippets--bracket-completion]]
 * [[Static Analysis]]
 * * [[Project Explorer|Static Analysis#project-explorer]]
+* * [[Code Navigation|Static Analysis#code-navigation]]
 * * [[Linting & Corrections|Static Analysis#linting--corrections]]
 * * [[Symbol Outline|Static Analysis#symbol-outline]]
 * * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
