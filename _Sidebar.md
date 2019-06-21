@@ -17,6 +17,8 @@
 * * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
 * [[Smart Completion]]
 * [[Refactoring]]
+* * [[Rename Symbol|Refactoring#rename-symbol]]
+* * [[Change All Occurrences|Refactoring#change-all-occurrences]]
 * [[Compilation]]
 * [[Debugging]]
 * * [[Usage|Debugging#usage]]
