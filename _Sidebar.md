@@ -17,7 +17,7 @@
 * * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
 * [[Smart Completion]]
 * [[Refactoring Support]]
-* [[Compiler Support]]
+* [[Compilation]]
 * [[Debugger Support]]
 * * [[Usage|Debugger-Support#usage]]
 * * [[Debug View|Debugger-Support#debug-view]]
