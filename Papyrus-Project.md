@@ -18,7 +18,7 @@ Any of which can be omitted if not necessary.
 Please note that XML elements are case-sensitive, though the paths and filenames they refer to are not.
 Also, relative paths in the project file are relative to the project file itself, not the directory where you ran the compiler from.
 
-
+---
 #### `<PapyrusProject>` Element
 This is the root element of the project file and will also usually contain the XML namespace attribute, set to "PapyrusProject.xsd" (case-sensitive). Other possible attributes are as follows (all optional):
 * **Output:** The folder to output all compile results to
@@ -41,6 +41,7 @@ This is the root element of the project file and will also usually contain the X
 The project element then may contain a `<Imports>` element, a `<Folders>` element, and a `<Scripts>` element, in that order.
 At least one folder or one script must be specified.
 
+---
 #### `<Imports>` Element
 The imports element, if it exists, must be the first in the `<PapyrusRoot>` element.
 It consists of several `<Import>` elements which specify the folders the compiler should use for importing, paths relative to the project file (not the current working directory).
@@ -49,17 +50,20 @@ Neither `<Imports>` nor `<Import>` have any attributes.
 Files in import folders listed first will override matching files in import folders listed last.
 This is useful if, for example, your mod is dependent on a DLC or another mod with scripts, so you'll want to list the root folder for the item you're dependent on before the base script folder.
 
+---
 #### `<Folders>` Element
 The folders element, if it exists, must be after the `<Imports>` element in the `<PapyrusRoot>` element.
 
 It consists of several `<Folder>` elements which specify the folders containing scripts the compiler should compile (path relative to the project file).
 
+---
 #### `<Folder>` Element
 The folder element exists in the `<Folders>` element and gives a single folder the compiler should build (path relative to the project file).
 
 It contains only one optional attribute: `NoRecurse`, which is an XML boolean that prohibits the compiler from recursing into child folders when building.
 (Defaults to false)
 
+---
 #### `<Scripts>` Element
 The scripts element, if it exists, must be the last in the `<PapyrusRoot>` element.
 
