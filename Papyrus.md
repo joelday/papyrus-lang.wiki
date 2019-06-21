@@ -10,7 +10,8 @@
 
 
 # Reference Notation
-For simplicity's sake, the pages uses a very simple set of notations to help denote what is a valid Papyrus script. These notations are listed here:
+For simplicity's sake, these pages use a very simple set of notations to help denote what is a valid Papyrus script. 
+These notations are listed here:
 
 | Notation | Meaning                                                                                                                                                 |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
