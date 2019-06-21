@@ -209,18 +209,19 @@ i = "Hello " + "World"
 ```
 
 ##### Note
-In the past, there was concern about the correctness of the [https://en.wikipedia.org/wiki/Modulo_operation modulo] (`%`) operator when applied to negative integers such as -2,147,483,647 (0x80000001).
+In the past, there was concern about the correctness of the [modulo](https://en.wikipedia.org/wiki/Modulo_operation) (`%`) operator when applied to negative integers such as -2,147,483,647 (0x80000001).
 Those concerns were unfounded.
 
 ''The modulo operator produces correct results in all cases'', but it must be understood that the result will have the sign of
 the dividend in Papyrus (as in Java and many other languages), therefore `3 % 2 == 1` and `-3 % 2 == -1`.
 
 A specific case of concern was the calculation necessary to isolate the low-order 3 bytes (6 nibbles, or 24 bits) of an integer,
-which requires a modulo operation with a divisor of 2^24 (AKA 0x01000000 or 16,777,216). When that modulo operation is applied to dividends in
-the range -2,147,483,647 (0x80000001) to -1 (0xFFFFFFFF), inclusive, the results correctly range from -16,777,215 (0xFF000001) to -1 (0xFFFFFFFF).
-However, the goal of isolating the low-order 3 bytes of the integer (performing an operation equivalent to a bit-wise AND with 0x00FFFFFF) is ''not'' met
-in those cases. In order to meet that goal, negative values must be handled specially. For example:
+which requires a modulo operation with a divisor of 2^24 (AKA `0x01000000` or 16,777,216). When that modulo operation is applied to dividends in
+the range -2,147,483,647 (`0x80000001`) to -1 (`0xFFFFFFFF`), inclusive, the results correctly range from -16,777,215 (`0xFF000001`) to -1 (`0xFFFFFFFF`).
+However, the goal of isolating the low-order 3 bytes of the integer (performing an operation equivalent to a bit-wise AND with `0x00FFFFFF`) is ''not'' met
+in those cases. In order to meet that goal, negative values must be handled specially.
 
+**Example**
 ```papyrus
 int Function getLow3Bytes(int i)
 {Set the high 8 bits of i to zero, and return the low 24 bits intact.
