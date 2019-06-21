@@ -10,7 +10,7 @@
 
 
 # Reference Notation
-For simplicity's sake, these pages use a very simple set of notations to help denote what is a valid Papyrus script. 
+For simplicity's sake, these pages use a very simple set of notations to help denote what is a valid Papyrus script.
 These notations are listed here:
 
 | Notation | Meaning                                                                                                                                                 |
@@ -94,7 +94,7 @@ i
 BFargle%
 ```
 
-### Namespaces
+### Namespace Identifier
 If the identifier refers to a script, it may have namespaces, separated by colons as follows:
 ```
 <full script name> ::= <identifier> (':' <identifier>)*
