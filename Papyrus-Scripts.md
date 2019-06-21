@@ -1,12 +1,12 @@
 ##### Table of Contents
-* Script File Structure
-* Flag Reference
-* Function Reference
-* Events Reference
-* State Reference
+* [[File|Papyrus-Scripts#file]]
+* [[Flags|Papyrus-Scripts#flags]]
+* [[Functions|Papyrus-Scripts#functions]]
+* [[Events|Papyrus-Scripts#events]]
+* [[States|Papyrus-Scripts#states]]
 
 
-# Script File Structure
+# File
 ```
 <header line>
 (<import>|<variable definition>|<struct definition>|<custom event definition>|<
@@ -187,7 +187,7 @@ int Property MyProperty Auto
 ```
 
 
-# Flag Reference
+# Flags
 Flags are words that can be applied to a [[Script File Structure|script]] itself, [[Property Reference|properties]], [[Variable Reference|variables]], or [[Function Reference|functions]].
 The flags may change how something compiles and provide additional information to the game or Creation Kit.
 ## Script Flags
@@ -217,7 +217,7 @@ The flags may change how something compiles and provide additional information t
 
 
 
-# Function Reference
+# Functions
 Functions are units of work that are larger then a single expression, and may take various parameters and return a value to their caller.
 
 ## Function Definition
@@ -348,7 +348,7 @@ MyMod:Utility.MyGlobal()
 ```
 
 
-# Events Reference
+# Events
 Events are special [[Function Reference|functions]] that the game will call when something happens.
 Note that simply defining an event won't make the game call it, you must follow the name and argument list of an event that the game [[Category:Events|already sends you]]
 
@@ -431,7 +431,7 @@ Remote and custom events may not be directly called. Directly calling an event w
 
 
 
-# State Reference
+# States
 A "state" is a mode that a script can be put in which will cause different versions of [[Function Reference|functions]] or [[Events Reference|events]] to be called.
 
 ## State Definition

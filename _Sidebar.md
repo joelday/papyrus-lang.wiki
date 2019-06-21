@@ -16,6 +16,11 @@
 **Language**
 * [[Papyrus]]
 * [[Papyrus Scripts]]
+* * [[File|Papyrus-Scripts#file]]
+* * [[Flags|Papyrus-Scripts#flags]]
+* * [[Functions|Papyrus-Scripts#functions]]
+* * [[Events|Papyrus-Scripts#events]]
+* * [[States|Papyrus-Scripts#states]]
 * [[Papyrus Types]]
 * * [[Literals|Papyrus-Types#literals]]
 * * [[Default Values|Papyrus-Types#default-values]]
