@@ -1,12 +1,33 @@
-At this time only Fallout 4 is supported.
+*At this time, only Fallout 4 is supported.*
+The *Papyrus Language* extension provides a runtime debugger which will display live diagnostics on executing scripts and some game information.
 
-The runtime debugger will display live diagnostics on executing scripts and some game information. Once the debugger is attached to the game's process you will immediately be able to view any loaded scripts and all currently executing stacks.
+The runtime Papyrus debugger is capable of pausing the game's execution at user defined **breakpoints** within papyrus source code.
 
-The runtime Papyrus debugger is also capable of pausing the game's execution at user defined "breakpoints" within papyrus source code. These breakpoints are represented as a solid red dots in VS Code source files. When a breakpoint pauses the game, VS Code will display a script's properties, fields, and local variables.
+Within VS Code, these breakpoints are represented as solid red dots that are visible next to lines in source code.
+Breakpoints can be placed in bugged source code to pause the game at a given point.
 
-## Installation
+As the game is running, you may run the `attachDebugger` command to begin debugging.
+When a breakpoint is reached the game will pause and begin to communicate with VS Code.
+While the game is paused you may inspect loaded scripts, navigate the call stack, and view a script's properties & variables.
+
+
+#### Table of Contents
+* [[Installation|Debugger-Support#installation]]
+* * [[Updating|Debugger-Support#updating]]
+* [[Usage|Debugger-Support#usage]]
+* * [[Breakpoint|Debugger-Support#updating]]
+* [[Debug View|Debugger-Support#debug-view]]
+* [[Commands|Debugger-Support#commands]]
+* [[See Also|Debugger-Support#see-also]]
+
+# Installation
 * Press `Control` + `Shift` + `P` to bring up the command palate.
 * Begin typing `papyrus` and execute the `papyrus.fallout4.installDebuggerSupport` command".
+
+### Updating
+Before the `attachDebugger` command is run, the *Papyrus Language* extension will prompt to automatically update the xSE plugin if necessary.
+Optionally you may run the `installDebuggerSupport` command to replace the xSE plugin files at any time.
+
 
 # Usage
 * Launch the game.
@@ -15,17 +36,28 @@ The runtime Papyrus debugger is also capable of pausing the game's execution at 
    * Open the VS Code Debug sidebar and click `Start Debugging`.
    * Press `Control` + `Shift` + `P` to bring up the command palate and execute `papyrus.fallout4.attachDebugger`.
 
+### Breakpoint
+Once the debugger is attached to the game's process you will immediately be able to view any loaded scripts and all currently executing stacks.
+
+
+# Debug View
+[[Debugger Support]]
+
 
 # Commands
+The *Papyrus Language* extension provides some commands for debugger support.
 
 ### Install Debugger Support
 Installs Papyrus debugging support for Fallout 4.
-* **Command:** ``
+* **Command:** `papyrus.fallout4.installDebuggerSupport`
 
 ### Attach Debugger
 Attaches the Papyrus debugger to Fallout 4.
-* **Command:** ``
+* **Command:** `papyrus.fallout4.attachDebugger`
 
 
 # See Also
+* [VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette)
 * [VS Code Debugging](https://code.visualstudio.com/docs/editor/debugging)
+* [Skyrim Script Extender (SKSE)](https://skse.silverlock.org/)
+* [Fallout 4 Script Extender (F4SE)](https://f4se.silverlock.org/)

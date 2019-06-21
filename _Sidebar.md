@@ -10,6 +10,7 @@
 * * [[Syntax Highlighting|Language Definition#syntax-highlighting]]
 * * [[Snippets & Brackets|Language Definition#snippets--bracket-completion]]
 * [[Static Analysis]]
+* * [[Project Explorer|Static Analysis#project-explorer]]
 * * [[Linting & Corrections|Static Analysis#linting--corrections]]
 * * [[Symbol Outline|Static Analysis#symbol-outline]]
 * * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
@@ -17,6 +18,9 @@
 * [[Refactoring Support]]
 * [[Compiler Support]]
 * [[Debugger Support]]
+* * [[Usage|Debugger-Support#usage]]
+* * [[Debug View|Debugger-Support#debug-view]]
+
 
 **Language**
 * [[Papyrus]]
@@ -42,4 +46,8 @@
 * * [[Arrays|Papyrus-Types#arrays]]
 * * [[Casting|Papyrus-Types#casting]]
 * [[Papyrus Compiler]]
+* * [[Command Line|Papyrus-Compiler#command-line]]
+* * [[Errors|Papyrus-Compiler#errors]]
 * [[Papyrus Project]]
+* * [[Specification|Papyrus-Project#specification]]
+* * [[Examples|Papyrus-Project#examples]]

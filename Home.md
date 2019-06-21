@@ -20,16 +20,6 @@ This extension supports several advanced features that developers are accustomed
 | [[Compiler Support]]    | No     | No        | No        |
 | [[Debugger Support]]    | No     | No        | Yes       |
 
-# Views
-### Extension Activity Bar
-[[media/statusbar.png]]
-
-### Project Explorer
-[[media/project-explorer.png]]
-
-### Debug View
-[[Debugger Support]]
-
 # Settings
 * [[papyrus.skyrim.enabled|Settings#papyrusskyrimenabled]]
 * [[papyrus.skyrim.installPath|Settings#papyrusskyriminstallpath]]
@@ -48,3 +38,7 @@ This extension supports several advanced features that developers are accustomed
 * [[papyrus.searchCreationKitWiki|Static Analysis#search-creation-kit-wiki]]
 * [[papyrus.fallout4.installDebuggerSupport|Debugger Support#install-debugger-support]]
 * [[papyrus.fallout4.attachDebugger|Debugger Support#install-debugger]]
+
+# Extension Activity Bar
+[[media/statusbar.png]]
+

@@ -1,25 +1,35 @@
 The *Papyrus Language* extension provides features related to a static analysis of source code.
 
-#### Features
-* Linting & Corrections
+#### Table of Contents
+* [[Project Explorer|Static Analysis#project-explorer]]
+* [[Code Navigation|Static Analysis#code-navigation]]
+* [[Linting & Corrections|Static Analysis#linting--corrections]]
+* [[Symbol Outline|Static Analysis#symbol-outline]]
+* [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
+* [[See Also|Static Analysis#see-also]]
+
+
+# Project Explorer
+[[media/project-explorer.png]]
+
+
+# Code Navigation
 * Go To Definition
 * Peek Definition
 * Find All References
 * Peek References
-* Breadcrumbs
-* Code Outlining
-* Search Creation Kit Wiki
 
 
 # Linting & Corrections
 The extension will validate source code with the Papyrus Compiler and report any problems as you type.
 When a compilation error is encountered the invalid code will be underlined in the editor and appear as an entry in the VS Code Problems view.
 
-Some of the common Papyrus compiler errors for [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=Papyrus_Compiler_Errors) and [Skyrim](https://www.creationkit.com/index.php?title=Papyrus_Compiler_Errors) can be found on CreationKit.com
+Some of the common [[Papyrus Compiler Errors|Papyrus-Compiler#errors]] here.
 
 
-# Symbol Outline
-Read more on the [[Static Analysis]] page.
+# Symbol Outlining
+* Symbol Explorer
+* Breadcrumbs
 
 
 # Search Creation Kit Wiki
@@ -32,5 +42,4 @@ There are a few ways to start searching the CreationKit.com website with VS Code
 
 
 # See Also
-* Read more about the Papyrus Compiler for [Skyrim](https://www.creationkit.com/index.php?title=Papyrus_Compiler_Reference) & [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=Papyrus_Compiler).
-* Read more about common Papyrus errors for [Skyrim](https://www.creationkit.com/index.php?title=Papyrus_Compiler_Errors) & [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=Papyrus_Compiler_Errors).
+* Read more about the [[Papyrus Compiler]] and common errors.
