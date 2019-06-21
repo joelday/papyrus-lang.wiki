@@ -1,4 +1,4 @@
-*At this time, only Fallout 4 is supported.*
+**At this time, only Fallout 4 is supported.**
 The *Papyrus Language* extension provides a runtime debugger which will display live diagnostics on executing scripts and some game information.
 
 The runtime Papyrus debugger is capable of pausing the game's execution at user defined **breakpoints** within papyrus source code.
