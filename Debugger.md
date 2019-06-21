@@ -12,13 +12,13 @@ While the game is paused you may inspect loaded scripts, navigate the call stack
 
 
 #### Table of Contents
-* [[Installation|Debugger-Support#installation]]
-* * [[Updating|Debugger-Support#updating]]
-* [[Usage|Debugger-Support#usage]]
-* * [[Breakpoint|Debugger-Support#updating]]
-* [[Debug View|Debugger-Support#debug-view]]
-* [[Commands|Debugger-Support#commands]]
-* [[See Also|Debugger-Support#see-also]]
+* [[Installation|Debugger#installation]]
+* * [[Updating|Debugger#updating]]
+* [[Usage|Debugger#usage]]
+* * [[Breakpoint|Debugger#updating]]
+* [[Debug View|Debugger#debug-view]]
+* [[Commands|Debugger#commands]]
+* [[See Also|Debugger#see-also]]
 
 # Installation
 * Press `Control` + `Shift` + `P` to bring up the command palate.
@@ -39,10 +39,7 @@ Optionally you may run the `installDebuggerSupport` command to replace the xSE p
 ### Breakpoint
 Once the debugger is attached to the game's process you will immediately be able to view any loaded scripts and all currently executing stacks.
 
-
 # Debug View
-[[Debugger Support]]
-
 
 # Commands
 The *Papyrus Language* extension provides some commands for debugger support.
