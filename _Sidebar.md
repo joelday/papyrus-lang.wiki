@@ -15,8 +15,6 @@
 
 **Language**
 * [[Papyrus]]
-* * [[Language Reference Notation|Papyrus#language-reference-notation]]
-* * [[Naming Conventions|Papyrus#naming-conventions]]
 * * [[Keywords|Papyrus#keywords]]
 * * [[Identifiers|Papyrus#identifiers]]
 * * [[Operators|Papyrus#operators]]
