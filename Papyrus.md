@@ -209,7 +209,7 @@ i = "Hello " + "World"
 ```
 
 ##### Note
-In the past, there was concern about the correctness of the [modulo](https://en.wikipedia.org/wiki/Modulo_operation) (`%`) operator when applied to negative integers such as -2,147,483,647 (0x80000001).
+In the past, there was concern about the correctness of the [modulo](https://en.wikipedia.org/wiki/Modulo_operation) (`%`) operator when applied to negative integers such as -2,147,483,647 (`0x80000001`).
 Those concerns were unfounded.
 
 ''The modulo operator produces correct results in all cases'', but it must be understood that the result will have the sign of
@@ -289,7 +289,7 @@ hello = "Hello World!"
 ```
 Logical operators evaluate to true or false values, based on their [[Expression Reference|expressions]].
 * The NOT operator (`!`) will be true if its single expression (to the left of the operator) is false, and false if it is true.
-* The OR operator (|`|`) will be true if one of the expressions to its left and right are true, and will short-circuit if the left expression is true (it will not evaluate the right expression at all).
+* The OR operator (`||`) will be true if one of the expressions to its left and right are true, and will short-circuit if the left expression is true (it will not evaluate the right expression at all).
 * The AND operator (`&&`) will be true if both of the expressions to its left and right are true, and will short-circuit if the left expression is false (it will not evaluate the right expression at all).
 ##### Examples:
 ```papyrus
