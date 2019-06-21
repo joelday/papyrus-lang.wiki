@@ -69,7 +69,6 @@ Keywords are *case-insensitive*, and you may not have an [[Identifier Reference|
 
 
 
-
 # Identifiers
 ```
 <identifier> ::= (<letter> | '_') (<letter> | <digit> | '_')*
@@ -137,6 +136,8 @@ Operator precedence is listed in the following table, from highest to lowest.
 | `\|\|`                       | Logical OR                                            |
 | `=` `+=` `-=` `*=` `/=` `%=` | Assignment                                            |
 
+---
+
 ### Parenthesis
 ```
 ()
@@ -153,6 +154,7 @@ i = (1 + 2) * 3
 MyFunction(10)
 ```
 
+---
 
 ### Square Brackets
 ```
@@ -169,6 +171,7 @@ i = myArray[0]
 int[] myArray = new int[10]
 ```
 
+---
 
 ### Comma
 ```
@@ -181,6 +184,7 @@ The comma operator separates parameters in a [[Function Reference|function]] def
 MyFunction(10, 20)
 ```
 
+---
 
 ### Math Operators
 ```
@@ -245,6 +249,8 @@ int Function getHighByteAsLowByte(int i)
 EndFunction
 ```
 
+---
+
 ### Dot
 ```
 .
@@ -261,6 +267,8 @@ myVariable.MyFunction()
 myVariable.MyProperty = 10
 ```
 
+---
+
 ### Double Quotes
 ```
 ""
@@ -271,6 +279,8 @@ Double quotes surround a [[Literals Reference#String Literals|string literal]].
 ; A basic hello world string
 hello = "Hello World!"
 ```
+
+---
 
 ### Logical Operators
  ! || &&
@@ -287,6 +297,8 @@ i = a && b
 ; i gets true if a is false
 i = !a
 ```
+
+---
 
 ### Comparison Operators
 ```
@@ -311,6 +323,8 @@ i = a > b
 i = a == b
 ```
 
+---
+
 ### Assignment Operators
 ```
 = += -= *= /= %=
@@ -328,6 +342,8 @@ i = 10
 i += 1
 ```
 
+---
+
 ### Cast
 ```
 as
@@ -338,6 +354,8 @@ The [[Cast Reference|cast]] operator attempts to cast the value from the left [[
 ; cast a to a float and assign it to i
 i = a as float
 ```
+
+---
 
 ### Type Check
 ```
