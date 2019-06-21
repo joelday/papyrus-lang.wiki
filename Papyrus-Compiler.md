@@ -3,7 +3,6 @@
 * [[Compatibility|Papyrus-Compiler#compatibility]]
 * [[Usage|Papyrus-Compiler#usage]]
 * [[Command Line|Papyrus-Compiler#command-line]]
-* [[Papyrus Projects|Papyrus-Compiler#papyrus-project]]
 * [[Errors|Papyrus-Compiler#errors]]
 
 # Overview
