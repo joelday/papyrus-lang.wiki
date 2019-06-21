@@ -36,8 +36,8 @@ Some of the common [[Papyrus Compiler Errors|Papyrus-Compiler#errors]] here.
 The extension will search the CreationKit.com website for the current selection within a Papyrus document.
 
 There are a few ways to start searching the CreationKit.com website with VS Code.
-* First a papyrus document symbol.
-* * Right click with the mouse and select "Search Creation Kit Wiki".
+* Select a papyrus document symbol.
+* * Right click with the mouse and choose "Search Creation Kit Wiki".
 * * Open the [VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette) and begin typing `papyrus`. Select "Search Creation Kit Wiki".
 
 
