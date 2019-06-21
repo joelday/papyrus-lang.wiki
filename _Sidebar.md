@@ -15,6 +15,14 @@
 
 **Language**
 * [[Papyrus]]
+* * [[Language Reference Notation|Papyrus#language-reference-notation]]
+* * [[Naming Conventions|Papyrus#naming-conventions]]
+* * [[Keywords|Papyrus#keywords]]
+* * [[Identifiers|Papyrus#identifiers]]
+* * [[Operators|Papyrus#operators]]
+* * [[Statements|Papyrus#statements]]
+* * [[Expressions|Papyrus#expressions]]
+* * [[Namespaces|Papyrus#namespaces]]
 * [[Papyrus Scripts]]
 * * [[File|Papyrus-Scripts#file]]
 * * [[Flags|Papyrus-Scripts#flags]]
