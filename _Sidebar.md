@@ -7,6 +7,8 @@
 
 **Features**
 * [[Language Definition]]
+* * [[Syntax Highlighting|Language Definition#syntax-highlighting]]
+* * [[Snippets & Bracket Completion|Language Definition#snippets--bracket-completion]]
 * [[Static Analysis]]
 * [[Smart Completion]]
 * [[Refactoring Support]]
