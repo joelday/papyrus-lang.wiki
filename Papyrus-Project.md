@@ -1,3 +1,8 @@
+#### Table of Contents
+* [[Overview|Papyrus-Project#overview]]
+* [[Specification|Papyrus-Project#specification]]
+* [[Examples|Papyrus-Project#examples]]
+
 # Overview
 The Papyrus compiler now supports project files in Fallout 4.
 A Papyrus Project is an XML format with a (.ppj) extension.
@@ -9,6 +14,8 @@ Papyrus projects allow you to specify several script files to compile at once wi
 This not only makes the command line a little cleaner, but also can speed up compilation of several files at once, as the compiler can use multiple threads and re-use compilation results.
 Command line options given to the compiler override any conflicting settings in a project file.
 
+
+# Specification
 Papyrus projects are XML files with the (.ppj) extension.
 A `PapyrusProject.xsd` file has been provided in the compiler's folder for use with a text editor to provide validation and auto-completion (depending on your editor).
 
@@ -72,7 +79,7 @@ Namespaces may be specified using path separators or colons.
 File extension is optional.
 
 
-# Project Examples
+# Examples
 Here are some examples of a Papyrus Project configuration.
 
 #### Example 1
