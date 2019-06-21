@@ -15,5 +15,7 @@
 
 **Language**
 * [[Papyrus]]
+* [[Papyrus Scripts]]
+* [[Papyrus Types]]
 * [[Papyrus Compiler]]
 * [[Papyrus Project]]
