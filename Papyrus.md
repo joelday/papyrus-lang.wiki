@@ -283,11 +283,13 @@ hello = "Hello World!"
 ---
 
 ### Logical Operators
- ! || &&
+```
+! || &&
+```
 Logical operators evaluate to true or false values, based on their [[Expression Reference|expressions]].
-* The NOT operator (!) will be true if its single expression (to the left of the operator) is false, and false if it is true.
-* The OR operator (||) will be true if one of the expressions to its left and right are true, and will short-circuit if the left expression is true (it will not evaluate the right expression at all).
-* The AND operator (&&) will be true if both of the expressions to its left and right are true, and will short-circuit if the left expression is false (it will not evaluate the right expression at all).
+* The NOT operator (`!`) will be true if its single expression (to the left of the operator) is false, and false if it is true.
+* The OR operator (|`|`) will be true if one of the expressions to its left and right are true, and will short-circuit if the left expression is true (it will not evaluate the right expression at all).
+* The AND operator (`&&`) will be true if both of the expressions to its left and right are true, and will short-circuit if the left expression is false (it will not evaluate the right expression at all).
 ##### Examples:
 ```papyrus
 ; i gets true if both a and b are true
@@ -305,14 +307,14 @@ i = !a
 == != < > <= >=
 ```
 The comparison operators compare both [[Expression Reference|expressions]] to their left and right, and return a boolean value based on the operator used.
-If floating-point values are being compared, a tiny epsilon value is accounted for to conteract floating-point error.
+If floating-point values are being compared, a tiny epsilon value is accounted for to counteract floating-point error.
 If string variables are being compared, the comparison is case-insensitive.
-* Equality (==) returns true if both expressions have equal values.
-* Inequality (!=) returns true if both expressions have inequal values.
-* Less-than (<) returns true if the right expression's value is smaller then the left expression's value.
-* Greater-than (>) returns true if the right expression's value is larger then the left expression's value.
-* Less-than or equal to (<=) returns true if the right expression's value is smaller than or equal to the left expression's value.
-* Greater-than or equal to (>=) returns true if the right expression's value is larger than or equal to the left expression's value.
+* Equality (`==`) returns true if both expressions have equal values.
+* Inequality (`!=`) returns true if both expressions have unequal values.
+* Less-than (`<`) returns true if the right expression's value is smaller then the left expression's value.
+* Greater-than (`>`) returns true if the right expression's value is larger then the left expression's value.
+* Less-than or equal to (`<=`) returns true if the right expression's value is smaller than or equal to the left expression's value.
+* Greater-than or equal to (`>=`) returns true if the right expression's value is larger than or equal to the left expression's value.
 ##### Examples:
 ```papyrus
 ; i will get true if a is greater then b
