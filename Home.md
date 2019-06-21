@@ -17,7 +17,7 @@ This extension supports several advanced features that developers are accustomed
 | [[Static Analysis]]     | Yes    | Yes       | Yes       |
 | [[Smart Completion]]    | Yes    | Yes       | Yes       |
 | [[Refactoring Support]] | Yes    | Yes       | Yes       |
-| [[Compiler Support]]    | No     | No        | No        |
+| [[Compilation]]         | No     | No        | No        |
 | [[Debugger Support]]    | No     | No        | Yes       |
 
 # Settings
@@ -41,4 +41,3 @@ This extension supports several advanced features that developers are accustomed
 
 # Extension Activity Bar
 [[media/statusbar.png]]
-
