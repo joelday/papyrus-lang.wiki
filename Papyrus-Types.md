@@ -80,10 +80,12 @@ EndIf
 String literals are simply text surrounded by double quotes.
 Newlines, line feeds, quotes, and back slashes are not allowed in the string.
 If you want one of these special characters, or a tab, then you can use the following escape codes below.
+
 ##### Specification
 ```
 <string> ::= '"' <anything but another ", \, newline, or linefeed> '"'
 ```
+
 ##### Escape Codes
 | Escape Code |              |
 | ----------- | ------------ |
@@ -91,6 +93,7 @@ If you want one of these special characters, or a tab, then you can use the foll
 | `\t`        | Tab          |
 | `\\`        | Backslash    |
 | `\"`        | Double quote |
+
 ##### Usage
 ```papyrus
 string myText = "Hello World."
@@ -104,6 +107,29 @@ Debug.Trace(myText)
 "" ; Empty string
 "\\\n" ; a string with a backslash followed by a new line
 ```
+
+##### String Case-Sensitivity
+In practice, Papyrus strings are *case-insensitive* due to the way the game engine's string pool operates for efficiency reasons.
+Most strings in the engine come from this same *case-insensitive* string pool, with a few exceptions.
+The pool works by caching a unique occurrence of a string whenever one is encountered by the game engine for the first time.
+The pool will reuse the cached version of a string for any following occurrences.
+This means the distinction between uppercase and lowercase may not exist.
+
+For example, the strings "`MyString`" and "`mYsTrInG`" are technically equivalent.
+Which string is used depends on which version of the string is encountered by the game engine first.
+The game's load order has an influence on this, among other things.
+Following the example, if "`mYsTrInG`" is cached first then any following occurrence of "`mystring`" will always be "`mYsTrInG`".
+
+This is potentially a problem for some [Game Systems](https://www.creationkit.com/fallout4/index.php?title=Game_Systems) which require a **case-sensitive** string.
+
+In general the workaround to creating a string with any preferred casing would be to use a pseudo uniqueness. For example the string "raider" is cached but you want "Raider". You can use a pseudo uniqueness by prefixing or suffixing the string with a space character (" "). Sticking with the example, the user would be none the wiser if you used "Raider " for UI purposes. This is not a suitable workaround for all cases. For other cases you should make your strings more unique if possible.
+
+###### Notes
+* The game engine internally uses a data structure called <code>BSFixedString</code> for handling string data.
+* Localized strings, internally <code>BGSLocalizedString</code>, are also vulnerable to string pool limitations.
+* [UI Script](https://www.creationkit.com/fallout4/index.php?title=UI_Script) function calls to Scaleform are affected by this string casing limitation.
+* [Initialization File](https://www.creationkit.com/fallout4/index.php?title=Initialization_File) related function calls are affected by this string casing limitation.
+
 
 ## None Literal
 The `none` literal simply represents 'nothing' for object types.
@@ -119,8 +145,6 @@ If (myValue == none)
 	; The value is none.
 EndIf
 ```
-
-
 
 # Default Values
 Every variable in Papyrus starts with a default value, based on its type.
