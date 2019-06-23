@@ -68,7 +68,7 @@ The CLI for Papyrus Project compilation is **only supported in Fallout 4**.
 
 # Using VS Code Tasks
 A [VS Code Task](https://code.visualstudio.com/docs/editor/tasks) is a special workspace file `...\MyWorkSpace\.vscode\tasks.json`.
-A task may be used to execute the compiler, call a batch file, or any other process.
+A task may be used to execute the compiler, call a batch file, or start any other process.
 
 
 ### Compile File Task
