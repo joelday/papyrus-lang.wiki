@@ -20,10 +20,12 @@
 * * [[Rename Symbol|Refactoring#rename-symbol]]
 * * [[Change All Occurrences|Refactoring#change-all-occurrences]]
 * [[Compilation]]
+* * [[Using the Project Explorer|Compilation#using-the-project-explorer]]
+* * [[Using the VS Code Integrated Terminal|Compilation#using-the-vs-code-integrated-terminal]]
+* * [[Using the VS Code Tasks|Compilation#using-vs-code-tasks]]
 * [[Debugging]]
 * * [[Usage|Debugging#usage]]
 * * [[Debug View|Debugging#debug-view]]
-
 
 **Language**
 * [[Papyrus]]
