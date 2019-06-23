@@ -18,7 +18,7 @@ Read more about the [[Project Explorer|Static-Analysis#project-explorer]].
 
 # Using the VS Code Integrated Terminal
 The [VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal) provides a *command line interface (CLI)* inside the editor.
-The compiler may be executed using tasks in several ways.
+The compiler may be executed using the CLI in many ways.
 
 ###### CLI a File
 ```
