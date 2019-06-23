@@ -53,8 +53,6 @@ A task may be used to execute the compiler, call a batch file, or any other proc
 For simple builds the compiler can be called directly with arguments from a task.
 ```json
 {
-    // See https://go.microsoft.com/fwlink/?LinkId=733558
-    // for the documentation about the tasks.json format
     "version": "2.0.0",
     "tasks": [
         {
@@ -97,8 +95,6 @@ For simple builds the compiler can be called directly with arguments from a task
 This is a [VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks) example for calling a batch file with arguments.
 ```json
 {
-    // See https://go.microsoft.com/fwlink/?LinkId=733558
-    // for the documentation about the tasks.json format
     "version": "2.0.0",
     "tasks": [
         {
