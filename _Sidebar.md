@@ -49,6 +49,12 @@
 
 **Tools**
 * [[Creation Kit]]
+* [[Papyrus Compiler]]
+* * [[Command Line|Papyrus-Compiler#command-line]]
+* * [[Errors|Papyrus-Compiler#errors]]
+* [[Papyrus Project]]
+* * [[Specification|Papyrus-Project#specification]]
+* * [[Examples|Papyrus-Project#examples]]
 
 **Language**
 * [[Papyrus]]
@@ -73,9 +79,3 @@
 * * [[Structures|Papyrus-Types#structures]]
 * * [[Arrays|Papyrus-Types#arrays]]
 * * [[Casting|Papyrus-Types#casting]]
-* [[Papyrus Compiler]]
-* * [[Command Line|Papyrus-Compiler#command-line]]
-* * [[Errors|Papyrus-Compiler#errors]]
-* [[Papyrus Project]]
-* * [[Specification|Papyrus-Project#specification]]
-* * [[Examples|Papyrus-Project#examples]]
