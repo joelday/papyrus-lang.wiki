@@ -95,3 +95,13 @@ Visit [CreationKit.com](https://www.creationkit.com) for specific usage document
 * Uses NVIDIA GameWorks (TM) Technology provided under license from NVIDIA Corporation. Copyright ©2002-2016 NVIDIA Corporation. All Rights Reserved.
 * Uses the Sentry Spelling-Checker Engine. Copyright ©1994-2003 Wintertree Software Inc.
 * Uses ANTLR 3. Copyright ©2010 Terence Parr. All Rights Reserved.
+
+# Application Settings
+##### Skyrim Settings
+##### Skyrim SE Settings
+##### Fallout 4 Settings
+
+# Directories
+##### Skyrim Directories
+##### Skyrim SE Directories
+##### Fallout 4 Directories
