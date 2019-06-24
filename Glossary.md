@@ -8,7 +8,7 @@ An *integrated development environment (IDE)* is a software application that pro
 The *user folder* is the default import for user created scripts.
 
 #### **Import Folder**
-An *import folder* is a collection of Papyrus source files and namespaces.
+An *import folder* is a directory of Papyrus source files and namespaces.
 
 #### **Import Root**
 The *import root* is the directory where namespaces will resolve their paths.
