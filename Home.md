@@ -8,6 +8,16 @@ If your question is not covered here then consider visiting the [Issue Tracker](
 3. Open the folder containing your project. Note that the extension requires a **directory workspace**.
 4. Optionally, configure any [[Settings]] for the *Papyrus Language* extension.
 
+
+# Requirements
+The *Papyrus Language* extension has flexible requirements.
+See also the [[Questions|Questions#what-do-i-need-to-have-in-order-to-use-this]] page.
+1. Have a supported game installed.
+2. Have the Creation Kit installed and `Base` scripts extracted.
+3. Have VS Code and the *Papyrus Language* extension installed.
+4. **Optionally** have xSE installed for debugger support.
+
+
 # Features
 This extension supports several advanced features that developers are accustomed to in other language IDEs.
 
@@ -34,6 +44,7 @@ Read more about using [VS Code Settings](https://code.visualstudio.com/docs/gets
 * [[papyrus.fallout4.installPath|Settings#papyrusfallout4installpath]]
 * [[papyrus.fallout4.creationKitIniFiles|Settings#papyrusfallout4creationkitinifiles]]
 * [[papyrus.fallout4.ignoreDebuggerVersion|Debugging]]
+
 
 # Commands
 These are all the commands provided by the *Papyrus Language* extension.

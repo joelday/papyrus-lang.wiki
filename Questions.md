@@ -63,8 +63,12 @@ While most scenarios work "out of the box" with no configuration, VS Code offers
 
 
 # I already have an IDE, why should I use VS Code with the Papyrus Language extension?
-Besides an unmatched feature set offered by the *Papyrus Language* extension, VS Code makes migration easy.
+Besides an unmatched feature set offered by the *Papyrus Language* extension, VS Code is the ultimate lightweight, yet powerful source code editor.
+
+**VS Code makes migration easy.**
+Have a favorite color theme or prefer the keyboard shortcuts from another editor?
 See [[what VS Code has to offer|Questions#what-does-vs-code-offer-out-of-the-box]].
+
 
 # What do I need to have in order to use this?
 1. Have a supported game installed.
