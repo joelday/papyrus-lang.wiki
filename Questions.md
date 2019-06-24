@@ -91,8 +91,8 @@ If you find a problem or something is not working as expected, then file an issu
 If you have an idea or want to know a more about how something works, then ask on the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or tell us about it on [Discord](https://discord.gg/E4dWujQ).
 
 
-
 # Does the *Papyrus Language* extension support other modern IDEs?
-If we cant sell you on VS Code then **join the developer team** to help us bring this project to more IDEs.
+If we cant sell you on VS Code then **join the developer team** to help us bring this project to more [[IDEs|Glossary#integrated-development-environment-ide]].
 
-The core of the *Papyrus Language* extension is a generic language server protocol (LSP) that can be implemented in most modern text editors. The default implementation only supports VS Code at this time but is not strictly limited to this IDE.
+The core of the *Papyrus Language* extension is a generic [[Language Server Protocol (LSP)|Glossary#language-server-protocol-lsp]] that can be implemented in most modern text editors.
+The default implementation only supports VS Code at this time but is not strictly limited to this IDE.

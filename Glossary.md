@@ -9,6 +9,9 @@ Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Command-
 The primary tool for editing the game's data files.
 Read more about the *Creation Kit* for [Skyrim](https://www.creationkit.com/index.php?title=Main_Page) and [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=Creation_Kit).
 
+### Language Server Protocol (LSP)
+
+
 ### **Integrated Development Environment (IDE)**
 An *integrated development environment (IDE)* is a software application that provides comprehensive facilities to computer programmers for software development.
 An IDE normally consists of at least a source code editor, build automation tools, and a debugger.
