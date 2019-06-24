@@ -31,6 +31,14 @@ A *package* refers to all the files included with a project including non-source
 ### **Project**
 A *project* refers to the modification your working on.
 
+### **Script Extender (xSE, SKSE, F4SE)**
+The *Script Extender* family of projects have existed for many years with support for titles reaching back to Morrowind and beyond.
+Because of this, each *Script Extender* has adopted a naming scheme of the game's prefix followed by `SE`.
+For example, the *Script Extender* project for Skyrim is called `SKSE`, Fallout 4 is called `F4SE`, or just `xSE` to refer to the project in general.
+
+Although some elements of the *Script Extender* source code has been carried from one game to another, each is essentially a standalone project.
+The *Script Extender* project is graciously hosted by SilverLock, visit the official websites for [SKSE](https://skse.silverlock.org/) and [F4SE](https://f4se.silverlock.org/).
+
 
 # VS Code
 Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.
