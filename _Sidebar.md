@@ -6,6 +6,11 @@
 * * [[Features|Overview#features]]
 * * [[Settings|Overview#settings]]
 * * [[Commands|Overview#commands]]
+* [[Questions]]
+* * [[Reporting Issues?|Questions#how-do-i-report-an-issue-with-the-papyrus-language-extension]]
+* * [[Requesting Features?|Questions#how-can-i-make-a-feature-request-or-ask-questions-about-the-papyrus-language-extension]]
+* * [[New to VS Code?|Questions#i-already-have-an-ide-why-should-i-use-vs-code-with-the-papyrus-language-extension]]
+* * [[Other Editors?|Questions#does-the-papyrus-language-extension-support-other-modern-ides]]
 * [[Workspace]]
 * * [[Activity Bar|Workspace#activity-bar]]
 * * [[Project Explorer|Workspace#project-explorer]]
@@ -15,9 +20,6 @@
 * * [[Skyrim SE|Configurations#skyrim-se]]
 * * [[Fallout 4|Configurations#fallout-4]]
 * [[Glossary]]
-* [[Questions]]
-* * [[Migration|Questions#i-already-have-an-ide-why-should-i-use-vs-code-with-the-papyrus-language-extension]]
-* * [[Other Editors|Questions#does-the-papyrus-language-extension-support-other-modern-ides]]
 
 **Features**
 * [[Language Definition]]
