@@ -4,8 +4,6 @@
 #### Four
 ##### Five
 ###### Six
-####### Seven
-######## Eight
 
 `Inline code block with no highlighting.`
 
@@ -15,7 +13,7 @@ A code block with no highlighting.
 
 ```papyrus
 Scriptname Example extends Form
-
+{A code block with Papyrus highlighting.}
 bool Function Foobar(int argument)
 	; Hello World!
 	return true
