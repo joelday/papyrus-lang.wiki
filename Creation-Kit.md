@@ -48,14 +48,50 @@ See the [developer post](https://bethesda.net/community/topic/151/uploading-mods
 These documents will not cover the **Creation Kit** in depth.
 Visit [CreationKit.com](https://www.creationkit.com) for specific usage documentation.
 
+> © 2016 Bethesda Softworks LLC, a ZeniMax Media company.
+> ZeniMax,
+> Bethesda,
+> Bethesda Softworks,
+> Bethesda Game Studios,
+> The Creation Kit,
+> The Creation Engine,
+> The Elder Scrolls,
+> Skyrim,
+> Fallout,
+> Pip-Boy,
+> Vault-Tec,
+> Vault Boy,
+> and related logos are trademarks or registered trademarks of Bethesda Softworks LLC in the U.S. and/or other countries.
+>
+> ZeniMax and related logos are registered trademarks or trademarks of ZeniMax Media Inc. in the U.S. and/or other countries.
+> All Rights Reserved.
+
 <img src="media/creation-kit-editor-fo4.png" height="400"  align="center">
 
-##### Technologies
+##### Skyrim Technologies
+* Uses Havok™. © Copyright 1999-2011. Havok.com Inc. (or its licensors). All Rights Reserved. See www.havok.com for details.
+* Uses Scaleform GFx ©2009 Scaleform Corporation. All rights reserved.
+* Uses Bink Video. Copyright © 1997-2011 by RAD Game Tools, Inc.
+* Uses FaceGen from Singular Inversions Inc.
+* Uses FaceFX Software used for facial animation. © 2002-2006, OC3 Entertainment, Inc. and its licensors. All rights reserved.
+* Uses the Sentry Spelling-Checker Engine. Copyright © 1994-2003 Wintertree Software Inc.
+* Uses ANTLR 3. Copyright © 2010 Terence Parr. All Rights Reserved.
+
+##### Skyrim SE Technologies
+* Uses Havok(TM). © Copyright 1999-2011. Havok.com Inc. (or its licensors). All Rights Reserved. See www.havok.com for details.
+* Uses Scaleform GFx ©2009 Scaleform Corporation. All rights reserved.
+* Uses Bink Video. Copyright ©1997-2016 by RAD Game Tools, Inc.
+* Uses FaceGen from Singular Inversions Inc.
+* Uses FaceFX Software used for facial animation. ©2002-2006, OC3 Entertainment, Inc. and its licensors. All rights reserved.
+* Uses the Sentry Spelling-Checker Engine. Copyright ©1994-2003 Wintertree Software Inc.
+* Uses ANTLR 3. Copyright ©2010 Terence Parr. All Rights Reserved.
+
+##### Fallout 4 Technologies
 * Uses Havok (TM): ©1999-2016. Havok.com, Inc. (and its Licensors). All Rights Reserved. See www.havok.com for details. All rights reserved
 * Uses Bink Video. Copyright 2007-2016 by RAD Game Tools, Inc.
-* Uses Autodesk® Scaleform® copyright ©2011, Autodesk, Inc.  All rights reserved.
-* FaceFX software used for facial animation. ©2002-2016, OC3 Entertainment, Inc. and its licensors. All rights reserved.
+* Uses Autodesk® Scaleform® copyright ©2011, Autodesk, Inc. All rights reserved.
+* Uses FaceFX software used for facial animation. ©2002-2016, OC3 Entertainment, Inc. and its licensors. All rights reserved.
 * Uses Umbra 3 Visibility Solution. ©2016 by Umbra Software Ltd. www.umbrasoftware.com.
-* NVIDIA GameWorks (TM) Technology provided under license from NVIDIA Corporation. Copyright ©2002-2016 NVIDIA Corporation. All Rights Reserved.
-* Uses the Sentry Spelling-Checker Engine.  Copyright ©1994-2003 Wintertree Software Inc.
+* Uses NVIDIA GameWorks (TM) Technology provided under license from NVIDIA Corporation. Copyright ©2002-2016 NVIDIA Corporation. All Rights Reserved.
+* Uses the Sentry Spelling-Checker Engine. Copyright ©1994-2003 Wintertree Software Inc.
 * Uses ANTLR 3. Copyright ©2010 Terence Parr. All Rights Reserved.
