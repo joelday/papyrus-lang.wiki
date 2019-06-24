@@ -46,6 +46,8 @@ For example, the *Script Extender* project for Skyrim is called `SKSE`, Fallout 
 Although some elements of the *Script Extender* source code has been carried from one game to another, each is essentially a standalone project.
 The *Script Extender* project is graciously hosted by SilverLock, visit the official websites for [SKSE](https://skse.silverlock.org/) and [F4SE](https://f4se.silverlock.org/).
 
+An visit this [page](https://www.creationkit.com/fallout4/index.php?title=Category:F4SE) for an overview of F4SE features.
+
 
 # VS Code
 Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.

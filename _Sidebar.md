@@ -47,6 +47,9 @@
 * [[Glossary]]
 * * [[VS Code|Glossary#vs-code]]
 
+**Tools**
+* [[Creation Kit]]
+
 **Language**
 * [[Papyrus]]
 * * [[Keywords|Papyrus#keywords]]
