@@ -38,6 +38,7 @@ First and foremost, it is an editor that gets out of your way.
 The delightfully frictionless edit-build-debug cycle means less time fiddling with your environment, and more time executing on your ideas.
 
 It comes with built-in support for many languages and has a rich ecosystem of extensions to extend the editor to any preference.
+Check out the [[Glossary for VS Code|Glossary#vs-code]].
 
 Below are some popular features.
 
