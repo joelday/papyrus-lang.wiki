@@ -33,7 +33,6 @@
 * * [[Using VS Code Terminal|Compilation#using-the-vs-code-integrated-terminal]]
 * * [[Using VS Code Tasks|Compilation#using-vs-code-tasks]]
 * [[Debugging]]
-* * [[Usage|Debugging#usage]]
 * * [[Debug View|Debugging#debug-view]]
 * * [[Logging]]
 * * [[Assembly View]]
