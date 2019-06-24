@@ -1,11 +1,3 @@
-#### Table of Contents
-* [[Overview|Papyrus-Compiler#overview]]
-* [[Compatibility|Papyrus-Compiler#compatibility]]
-* [[Usage|Papyrus-Compiler#usage]]
-* [[Command Line|Papyrus-Compiler#command-line]]
-* [[Errors|Papyrus-Compiler#errors]]
-
-# Overview
 The Papyrus Compiler is a command line utility used to compile [Script Files](https://www.creationkit.com/fallout4/index.php?title=Script_File).
 The program will take source `*.psc` files and convert them into executable `*.pex` files, a format that Fallout 4 can understand.
 
@@ -14,6 +6,12 @@ During this process it will check your scripts for a [wide range of errors](http
 All Papyrus scripts must be compiled before they can be used in the game.
 The [[Creation Kit|Glossary#creation-kit]] uses this utility to compile scripts inside the editor as well.
 This utility is included with the [[Creation Kit|Glossary#creation-kit]] and can be found `...\Steam\SteamApps\common\Fallout 4\Papyrus Compiler\PapyrusCompiler.exe`.
+
+#### Table of Contents
+* [[Compatibility|Papyrus-Compiler#compatibility]]
+* [[Usage|Papyrus-Compiler#usage]]
+* [[Command Line|Papyrus-Compiler#command-line]]
+* [[Errors|Papyrus-Compiler#errors]]
 
 
 # Compatibility
