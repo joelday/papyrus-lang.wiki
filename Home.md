@@ -15,10 +15,10 @@ This extension supports several advanced features that developers are accustomed
 | ----------------------- | ------ | --------- | --------- |
 | [[Language Definition]] | Yes    | Yes       | Yes       |
 | [[Static Analysis]]     | Yes    | Yes       | Yes       |
-| [[Smart Completion]]    | Yes    | Yes       | Yes       |
-| [[Refactoring]] | Yes    | Yes       | Yes       |
+| [[Intellisense]]        | Yes    | Yes       | Yes       |
+| [[Refactoring]]         | Yes    | Yes       | Yes       |
 | [[Compilation]]         | No     | No        | No        |
-| [[Debugging]]    | No     | No        | Yes       |
+| [[Debugging]]           | No     | No        | Yes       |
 
 # Settings
 * [[papyrus.skyrim.enabled|Settings#papyrusskyrimenabled]]

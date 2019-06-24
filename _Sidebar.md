@@ -15,7 +15,7 @@
 * * [[Linting & Corrections|Static Analysis#linting--corrections]]
 * * [[Symbol Outlining|Static Analysis#symbol-outlining]]
 * * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
-* [[Smart Completion]]
+* [[Intellisense]]
 * [[Refactoring]]
 * * [[Rename Symbol|Refactoring#rename-symbol]]
 * * [[Change All Occurrences|Refactoring#change-all-occurrences]]
