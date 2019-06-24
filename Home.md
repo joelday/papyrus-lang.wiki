@@ -6,7 +6,7 @@ If your question is not covered here then consider visiting the [Issue Tracker](
 1. Install the Creation Kit for a supported game.
 2. After installation, the extension will automatically detect your game installation directories by reading the windows registry.
 3. Open the folder containing your project. Note that the extension requires a **directory workspace**.
-4. Optionally, configure any [[Settings]] for the *Papyrus Language* extension.
+4. Optionally, customize the [[Configuration]]s for the *Papyrus Language* extension.
 
 
 # Requirements
@@ -30,27 +30,28 @@ This extension supports several advanced features that developers are accustomed
 | [[Compilation]]         | No     | No        | No        |
 | [[Debugging]]           | No     | No        | Yes       |
 
+
 # Settings
 These are all the settings provided by the *Papyrus Language* extension.
 Read more about using [VS Code Settings](https://code.visualstudio.com/docs/getstarted/settings).
-* [[papyrus.skyrim.enabled|Settings#papyrusskyrimenabled]]
-* [[papyrus.skyrim.installPath|Settings#papyrusskyriminstallpath]]
-* [[papyrus.skyrim.creationKitIniFiles|Settings#papyrusskyrimcreationkitinifiles]]
-* [[papyrus.skyrimSpecialEdition.enabled|Settings#papyrusskyrimspecialeditionenabled]]
-* [[papyrus.skyrimSpecialEdition.installPath|Settings#papyrusskyrimspecialeditioninstallpath]]
-* [[papyrus.skyrimSpecialEdition.creationKitIniFiles|Settings#papyrusskyrimspecialedition]]
+* [[papyrus.skyrim.enabled|Configuration#papyrusskyrimenabled]]
+* [[papyrus.skyrim.installPath|Configuration#papyrusskyriminstallpath]]
+* [[papyrus.skyrim.creationKitIniFiles|Configuration#papyrusskyrimcreationkitinifiles]]
+* [[papyrus.skyrimSpecialEdition.enabled|Configuration#papyrusskyrimspecialeditionenabled]]
+* [[papyrus.skyrimSpecialEdition.installPath|Configuration#papyrusskyrimspecialeditioninstallpath]]
+* [[papyrus.skyrimSpecialEdition.creationKitIniFiles|Configuration#papyrusskyrimspecialedition]]
 * [[papyrus.skyrimSpecialEdition.ignoreDebuggerVersion|Debugging]]
-* [[papyrus.fallout4.enabled|Settings#papyrusfallout4enabled]]
-* [[papyrus.fallout4.installPath|Settings#papyrusfallout4installpath]]
-* [[papyrus.fallout4.creationKitIniFiles|Settings#papyrusfallout4creationkitinifiles]]
+* [[papyrus.fallout4.enabled|Configuration#papyrusfallout4enabled]]
+* [[papyrus.fallout4.installPath|Configuration#papyrusfallout4installpath]]
+* [[papyrus.fallout4.creationKitIniFiles|Configuration#papyrusfallout4creationkitinifiles]]
 * [[papyrus.fallout4.ignoreDebuggerVersion|Debugging]]
 
 
 # Commands
 These are all the commands provided by the *Papyrus Language* extension.
 Read more about using commands with the [VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).
-* View Papyrus Assembly
-* Focus on Project Explorer View
+* [[View Papyrus Assembly|Debugging#]]
+* [[Focus on Project Explorer View|Workspace#]]
 * [[papyrus.searchCreationKitWiki|Static Analysis#search-creation-kit-wiki]]
 * [[papyrus.fallout4.installDebuggerSupport|Debugging#install-debugger-support]]
 * [[papyrus.fallout4.attachDebugger|Debugging#attach-debugger]]

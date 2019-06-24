@@ -21,9 +21,14 @@ A code block with no highlighting.
 ```papyrus
 Scriptname Example extends Form
 {A code block with Papyrus highlighting.}
-bool Function Foobar(int argument)
-	; Hello World!
-	return true
+
+string Function Hello(string argument)
+	{A function documentation string.}
+	; A papyrus comment.
+	If (!argument)
+		argument = Hello World!
+	EndIf
+	return argument
 EndFunction
 ```
 

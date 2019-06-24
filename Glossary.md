@@ -34,17 +34,17 @@ A *project* refers to the modification your working on.
 
 # VS Code
 Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.
-###### [Basic Editing](https://code.visualstudio.com/docs/editor/codebasics)
-###### [Setting up Visual Studio Code](https://code.visualstudio.com/docs/setup/setup-overview)
+###### [VS Code Basic Editing](https://code.visualstudio.com/docs/editor/codebasics)
+###### [VS Code Setup](https://code.visualstudio.com/docs/setup/setup-overview)
+###### [VS Code on Windows](https://code.visualstudio.com/docs/setup/windows)
+###### [VS Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
+###### [VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)
 ###### [VS Code Settings](https://code.visualstudio.com/docs/getstarted/settings)
 ###### [VS Code Configuration](https://code.visualstudio.com/docs/getstarted/userinterface#_configuring-the-editor)
 ###### [VS Code Keybindings](https://code.visualstudio.com/docs/getstarted/keybindings)
 ###### [VS Code Themes](https://code.visualstudio.com/docs/getstarted/themes)
-###### [VS Code on Windows](https://code.visualstudio.com/docs/setup/windows)
 ###### [VS Code Multi-root Workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces)
 ###### [VS Code Creating Snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
-###### [VS Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
-###### [VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)
 ###### [VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette)
 ###### [VS Code Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-gallery)
 ###### [VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks)
