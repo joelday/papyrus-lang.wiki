@@ -34,16 +34,16 @@ This extension supports several advanced features that developers are accustomed
 # Settings
 These are all the settings provided by the *Papyrus Language* extension.
 Read more about using [VS Code Settings](https://code.visualstudio.com/docs/getstarted/settings).
-* [[papyrus.skyrim.enabled|Configuration#papyrusskyrimenabled]]
-* [[papyrus.skyrim.installPath|Configuration#papyrusskyriminstallpath]]
-* [[papyrus.skyrim.creationKitIniFiles|Configuration#papyrusskyrimcreationkitinifiles]]
-* [[papyrus.skyrimSpecialEdition.enabled|Configuration#papyrusskyrimspecialeditionenabled]]
-* [[papyrus.skyrimSpecialEdition.installPath|Configuration#papyrusskyrimspecialeditioninstallpath]]
-* [[papyrus.skyrimSpecialEdition.creationKitIniFiles|Configuration#papyrusskyrimspecialedition]]
+* [[papyrus.skyrim.enabled|Configurations#papyrusskyrimenabled]]
+* [[papyrus.skyrim.installPath|Configurations#papyrusskyriminstallpath]]
+* [[papyrus.skyrim.creationKitIniFiles|Configurations#papyrusskyrimcreationkitinifiles]]
+* [[papyrus.skyrimSpecialEdition.enabled|Configurations#papyrusskyrimspecialeditionenabled]]
+* [[papyrus.skyrimSpecialEdition.installPath|Configurations#papyrusskyrimspecialeditioninstallpath]]
+* [[papyrus.skyrimSpecialEdition.creationKitIniFiles|Configurations#papyrusskyrimspecialedition]]
 * [[papyrus.skyrimSpecialEdition.ignoreDebuggerVersion|Debugging]]
-* [[papyrus.fallout4.enabled|Configuration#papyrusfallout4enabled]]
-* [[papyrus.fallout4.installPath|Configuration#papyrusfallout4installpath]]
-* [[papyrus.fallout4.creationKitIniFiles|Configuration#papyrusfallout4creationkitinifiles]]
+* [[papyrus.fallout4.enabled|Configurations#papyrusfallout4enabled]]
+* [[papyrus.fallout4.installPath|Configurations#papyrusfallout4installpath]]
+* [[papyrus.fallout4.creationKitIniFiles|Configurations#papyrusfallout4creationkitinifiles]]
 * [[papyrus.fallout4.ignoreDebuggerVersion|Debugging]]
 
 
