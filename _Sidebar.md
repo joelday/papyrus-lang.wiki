@@ -35,6 +35,8 @@
 * [[Debugging]]
 * * [[Usage|Debugging#usage]]
 * * [[Debug View|Debugging#debug-view]]
+* * [[Logging]]
+* * [[Assembly View]]
 
 **Help**
 * [[Questions]]
