@@ -108,7 +108,7 @@ Debug.Trace(myText)
 "\\\n" ; a string with a backslash followed by a new line
 ```
 
-##### String Case-Sensitivity
+##### Character Casing
 In practice, Papyrus strings are *case-insensitive* due to the way the game engine's string pool operates for efficiency reasons.
 Most strings in the engine come from this same *case-insensitive* string pool, with a few exceptions.
 The pool works by caching a unique occurrence of a string whenever one is encountered by the game engine for the first time.
