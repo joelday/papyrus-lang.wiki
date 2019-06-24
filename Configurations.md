@@ -1,10 +1,10 @@
 The extension will attempt to automatically detect your game installation directories by reading the windows registry.
 This may also be changed with the `installPath` setting.
 
-By default, the global Papyrus configurations will be read from the Creation Kit's initialization file (ini).
-These Creation Kit ini settings will be used unless otherwise provided with a Papyrus Project file (ppj).
+By default, the global Papyrus configurations will be read from the [[Creation Kit|Glossary#creation-kit]]'s initialization file (ini).
+These [[Creation Kit|Glossary#creation-kit]] ini settings will be used unless otherwise provided with a Papyrus Project file (ppj).
 
-The extension will use Papyrus configurations added to the Creation Kit's ini files.
+The extension will use Papyrus configurations added to the [[Creation Kit|Glossary#creation-kit]]'s ini files.
 Read more about the Papyrus ini settings for [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=INI_Settings_(Papyrus)) and [Skyrim](https://www.creationkit.com/index.php?title=INI_Settings_(Papyrus)) on the Creation Kit website.
 
 The following settings and configurations are supported for each game.
@@ -40,7 +40,7 @@ The Skyrim install directory to use.
 
 ***
 #### `papyrus.skyrim.creationKitIniFiles`
-The Creation Kit initialization files to use.
+The [[Creation Kit|Glossary#creation-kit]] initialization files to use.
 * **Default:** `SkyrimEditor.ini`
 
 
@@ -71,7 +71,7 @@ The Skyrim SE install directory to use.
 
 ***
 #### `papyrus.skyrimSpecialEdition.creationKitIniFiles`
-The Creation Kit initialization files to use.
+The [[Creation Kit|Glossary#creation-kit]] initialization files to use.
 * **Default:** `CreationKit.ini`, `CreationKitCustom.ini`
 
 ***
@@ -86,7 +86,11 @@ Makes it so you don't get prompted about a new version of the debugger plugin be
 # Fallout 4
 These settings apply to Fallout 4. Each game has similar settings with slight variations.
 
-##### **CreationKit.ini**
+### Papyrus Projects
+A Papyrus Project file (ppj) can be used to specify compiler configurations for individual projects.
+Read more about [Papyrus Projects](https://www.creationkit.com/fallout4/index.php?title=Papyrus_Project) on the Creation Kit website.
+
+### **CreationKit.ini**
 * **sScriptSourceFolder:** The current project's papyrus import folder. These scripts will be compiled.
 * **sAdditionalImports:** A semicolon delimited list of additional papyrus import folders.
 * **sCompilerFolder:** The directory path to the Papyrus compiler. There is almost no reason to change this as the compiler installs to this folder by default.
@@ -99,33 +103,28 @@ sCompilerFolder =
 sScriptCompiledFolder =
 ```
 
-## **Settings**
+### **Settings**
 These settings are for configuring Fallout 4 with the *Papyrus Language* extension.
 
 ***
-#### `papyrus.fallout4.enabled`
+###### `papyrus.fallout4.enabled`
 Enables or disables the Fallout 4 Papyrus language features.
 * **Default:** `true`
 
 ***
-#### `papyrus.fallout4.installPath`
+###### `papyrus.fallout4.installPath`
 The Fallout 4 install directory to use.
 * **Default:** `C:\Program Files (x86)\Steam\steamapps\common\Fallout 4\`
 
 ***
-#### `papyrus.fallout4.creationKitIniFiles`
-The Creation Kit initialization files to use.
+###### `papyrus.fallout4.creationKitIniFiles`
+The [[Creation Kit|Glossary#creation-kit]] initialization files to use.
 * **Default:** `CreationKit.ini`, `CreationKitCustom.ini`
 
 ***
-#### `papyrus.fallout4.ignoreDebuggerVersion`
+###### `papyrus.fallout4.ignoreDebuggerVersion`
 Enables or disables the Fallout 4 Papyrus debugger features.
 * **Default:** `false`
-
-
-# Papyrus Projects
-A Papyrus Project file (ppj) can be used to specify compiler configurations for individual projects.
-Read more about [Papyrus Projects](https://www.creationkit.com/fallout4/index.php?title=Papyrus_Project) on the Creation Kit website.
 
 
 # VS Code

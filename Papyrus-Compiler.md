@@ -12,8 +12,8 @@ The program will take source `*.psc` files and convert them into executable `*.p
 During this process it will check your scripts for a [wide range of errors](https://www.creationkit.com/fallout4/index.php?title=Papyrus_Compiler_Errors), and report them to you.
 
 All Papyrus scripts must be compiled before they can be used in the game.
-The Creation Kit uses this utility to compile scripts inside the editor as well.
-This utility is included with the Creation Kit and can be found `...\Steam\SteamApps\common\Fallout 4\Papyrus Compiler\PapyrusCompiler.exe`.
+The [[Creation Kit|Glossary#creation-kit]] uses this utility to compile scripts inside the editor as well.
+This utility is included with the [[Creation Kit|Glossary#creation-kit]] and can be found `...\Steam\SteamApps\common\Fallout 4\Papyrus Compiler\PapyrusCompiler.exe`.
 
 
 # Compatibility
@@ -35,17 +35,17 @@ If you see `Papyrus Compiler 2.X.X.X for Fallout 4` then you're running the Fall
 There are a few main ways to compile scripts. Inside the Creation Kit, on the command-line, or other external tool.
 
 ### Compiling in the Creation Kit
-The traditional way to run the compiler is to have the [Creation Kit](https://www.creationkit.com/fallout4/index.php?title=Creation_Kit) do the compilation for you through the [Papyrus Manager Window](https://www.creationkit.com/fallout4/index.php?title=Papyrus_Manager_Window).
+The traditional way to run the compiler is to have the [[Creation Kit|Glossary#creation-kit]] do the compilation for you through the *Creation Kit Papyrus Manager Window*.
 
-The [Creation Kit](https://www.creationkit.com/fallout4/index.php?title=Creation_Kit) uses a project with the equivalent of the following command line to build scripts. See below:
+The [[Creation Kit|Glossary#creation-kit]] uses a project with the equivalent of the following command line to build scripts. See below:
 ```
 PapyrusCompiler <file> -i="<scripts folder>" -o="Data\Scripts" -f="Institute_Papyrus_Flags.flg"
 ```
-You can tell the [Creation Kit](https://www.creationkit.com/fallout4/index.php?title=Creation_Kit) to build in release or release final mode as well via the Creation Kit's preferences page.
+You can tell the [[Creation Kit|Glossary#creation-kit]] to build in release or release final mode as well via the Creation Kit's preferences page.
 Release adds the `-r` and `-op` flags to the command, and release final uses the release flags plus the `-final` option.
 
 ### Conditionally Compiled Script Functions (FO4)
-The Creation Kit now supports setting what mode the compiler should run in, being debug (the default),
+The [[Creation Kit|Glossary#creation-kit]] now supports setting what mode the compiler should run in, being debug (the default),
 release (optimizations turned on, `DebugOnly` functions removed), and release final (`Release` + `BetaOnly` functions removed).
 
 There are two new flags that can be applied to functions and scripts - `DebugOnly` and `BetaOnly`.
