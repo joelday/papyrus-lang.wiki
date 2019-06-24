@@ -16,7 +16,7 @@ See also the [[Questions|Questions#what-do-i-need-to-have-in-order-to-use-this]]
 ##### Installation
 The *Papyrus Language* extension installs with ease.
 1. Meet the [[requirements|Home#requirements]] for this extension.
-2. Install the *Papyrus Language* extension through the [VS Code Extensions View](https://code.visualstudio.com/docs/editor/extension-gallery) by searching for Joel Day's "Papyrus".
+2. Install the *Papyrus Language* extension through the [VS Code Extensions View](https://code.visualstudio.com/docs/editor/extension-gallery) by searching for **Joel Day's** "Papyrus".
 3. Open your Papyrus source files and begin coding.
 4. Optionally, customize [[Configurations]] for the *Papyrus Language* extension. After installation, the extension will automatically detect your game directories by reading the windows registry.
 
