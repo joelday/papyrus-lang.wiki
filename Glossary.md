@@ -37,6 +37,7 @@ This is a part of your script's "type".
 
 ### **Package**
 A *package* refers to all the files included with a project including non-source.
+This is typically in the context of a [[Mod Manager|Glossary#mod-manager]].
 
 ### **Project**
 A *project* refers to the modification your working on.
