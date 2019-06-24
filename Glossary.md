@@ -32,6 +32,8 @@ The *import root* is the directory where namespaces will resolve their paths.
 ### **Installation**
 The *installation* refers to where the game is installed.
 
+### **Mod Manager**
+
 ### **Namespace**
 This is a part of your script's "type".
 
