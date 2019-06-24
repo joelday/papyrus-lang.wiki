@@ -29,11 +29,22 @@ Yes, the *Papyrus Language* extension is free for private or commercial use. See
 * Insights
 
 
-# I already have an IDE, why should I use VS Code with the Papyrus Language extension?
-Besides an unmatched feature set offered by the *Papyrus Language* extension, VS Code makes migration easy.
+# What does VS Code offer out of the box?
+Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.
+
+Visual Studio Code combines the simplicity of a source code editor with powerful developer tooling, like IntelliSense code completion and debugging.
+
+First and foremost, it is an editor that gets out of your way.
+The delightfully frictionless edit-build-debug cycle means less time fiddling with your environment, and more time executing on your ideas.
+
+It comes with built-in support for many languages and has a rich ecosystem of extensions to extend the editor to any preference.
+
+Below are some popular features.
 
 ##### Keyboard Shortcuts
-Maybe you are used to keyboard shortcuts from another editor? You can install a Keymap extension that brings the keyboard shortcuts from your favorite editor to VS Code. Go to **Preferences** > **Keymap Extensions** to see the current list on the [Marketplace](https://marketplace.visualstudio.com/search?target=VSCode&category=Keymaps&sortBy=Downloads). Some of the more popular ones:
+Maybe you are used to keyboard shortcuts from another editor?
+You can install a Keymap extension that brings the keyboard shortcuts from your favorite editor to VS Code.
+Go to **Preferences** > **Keymap Extensions** to see the current list on the [Marketplace](https://marketplace.visualstudio.com/search?target=VSCode&category=Keymaps&sortBy=Downloads). Some of the more popular ones:
 * [Notepad++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.notepadplusplus-keybindings)
 * [Atom Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.atom-keybindings)
 * [Sublime Text Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings)
@@ -42,8 +53,18 @@ Maybe you are used to keyboard shortcuts from another editor? You can install a 
 * [Eclipse Keymap](https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings)
 
 ##### Color Themes
-Have a preferred color theme? Color themes let you modify the colors in Visual Studio Code's user interface to suit your preferences and work environment. Visit the [VS Code Marketplace](https://marketplace.visualstudio.com/VSCode) to see all the ways the editor may be customized. Some team favorites are `Monokai` and `Dark+`.
+Have a preferred color theme? Color themes let you modify the colors in Visual Studio Code's user interface to suit your preferences and work environment.
+Visit the [VS Code Marketplace](https://marketplace.visualstudio.com/VSCode) to see all the ways the editor may be customized.
+Some team favorites are the `Monokai` and `Dark+` themes.
 
+##### Make it your own
+Customize every feature to your liking and install any number of third-party extensions.
+While most scenarios work "out of the box" with no configuration, VS Code offers many ways to optimize an experience to suit your unique needs.
+
+
+# I already have an IDE, why should I use VS Code with the Papyrus Language extension?
+Besides an unmatched feature set offered by the *Papyrus Language* extension, VS Code makes migration easy.
+See [[what VS Code has to offer|Questions#what-does-vs-code-offer-out-of-the-box]].
 
 # What do I need to have in order to use this?
 1. Have a supported game installed.
