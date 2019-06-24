@@ -1,33 +1,53 @@
-## Glossary
 A glossary of terms used in these documents.
 
-#### **Command Line Interface (CLI)**
+### **Command Line Interface (CLI)**
 A *command line interface (CLI)* is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines).
 Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common CLI.
 Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Command-line_interface).
 
-#### **Integrated Development Environment (IDE)**
+### **Integrated Development Environment (IDE)**
 An *integrated development environment (IDE)* is a software application that provides comprehensive facilities to computer programmers for software development.
 An IDE normally consists of at least a source code editor, build automation tools, and a debugger.
 Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Integrated_development_environment).
 
-#### **User Folder**
+### **User Folder**
 The *user folder* is the default import for user created scripts.
 
-#### **Import Folder**
+### **Import Folder**
 An *import folder* is a directory of Papyrus source files and namespaces.
 
-#### **Import Root**
+### **Import Root**
 The *import root* is the directory where namespaces will resolve their paths.
 
-#### **Installation**
+### **Installation**
 The *installation* refers to where the game is installed.
 
-#### **Namespace**
+### **Namespace**
 This is a part of your script's "type".
 
-#### **Package**
+### **Package**
 A *package* refers to all the files included with a project including non-source.
 
-#### **Project**
+### **Project**
 A *project* refers to the modification your working on.
+
+
+# VS Code
+Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.
+###### [Basic Editing](https://code.visualstudio.com/docs/editor/codebasics)
+###### [Setting up Visual Studio Code](https://code.visualstudio.com/docs/setup/setup-overview)
+###### [VS Code Settings](https://code.visualstudio.com/docs/getstarted/settings)
+###### [VS Code Configuration](https://code.visualstudio.com/docs/getstarted/userinterface#_configuring-the-editor)
+###### [VS Code Keybindings](https://code.visualstudio.com/docs/getstarted/keybindings)
+###### [VS Code Themes](https://code.visualstudio.com/docs/getstarted/themes)
+###### [VS Code on Windows](https://code.visualstudio.com/docs/setup/windows)
+###### [VS Code Multi-root Workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces)
+###### [VS Code Creating Snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
+###### [VS Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
+###### [VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)
+###### [VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette)
+###### [VS Code Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-gallery)
+###### [VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks)
+###### [VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal)
+###### [VS Code Debugging](https://code.visualstudio.com/docs/editor/debugging)
+###### [VS Code Version Control](https://code.visualstudio.com/docs/editor/versioncontrol)

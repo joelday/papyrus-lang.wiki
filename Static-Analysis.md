@@ -8,15 +8,12 @@ The *Papyrus Language* extension provides features related to a static analysis 
 * [[See Also|Static Analysis#see-also]]
 
 
-
-
-
 # Code Navigation
 * Go To Definition
 * Peek Definition
 * Find All References
 * Peek References
-
+*
 
 # Linting & Corrections
 The extension will validate source code with the Papyrus Compiler and report any problems as you type.
