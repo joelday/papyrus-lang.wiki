@@ -2,20 +2,25 @@ You can now write mods for Fallout 4 and Skyrim with the aid of modern code edit
 
 If your question is not covered here then consider visiting the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or join us on [Discord](https://discord.gg/E4dWujQ).
 
+
 # Quick Start
-1. Install the Creation Kit for a supported game.
-2. After installation, the extension will automatically detect your game installation directories by reading the windows registry.
-3. Open the folder containing your project. Note that the extension requires a **directory workspace**.
-4. Optionally, customize [[Configurations]] for the *Papyrus Language* extension.
+A quick start for the *Papyrus Language* extension covering requirements, installation, and [[configuration|Configurations]].
 
-
-# Requirements
+##### Requirements
 The *Papyrus Language* extension has flexible requirements.
 See also the [[Questions|Questions#what-do-i-need-to-have-in-order-to-use-this]] page.
 1. Have a supported game installed.
 2. Have the Creation Kit installed and `Base` scripts extracted.
 3. Have VS Code and the *Papyrus Language* extension installed.
-4. **Optionally** have xSE installed for debugger support.
+4. **Optionally** have [[xSE|Glossary#script-extender-xse-skse-f4se]] installed for debugger support.
+
+##### Installation
+The *Papyrus Language* extension installs with ease.
+1. Meet the [[requirements|Home#requirements]] for this extension.
+2. Install the *Papyrus Language* extension through the [VS Code Extensions View](https://code.visualstudio.com/docs/editor/extension-gallery) by searching for "Papyrus" by "Joel Day".
+3. After installation, the extension will automatically detect your game installation directories by reading the windows registry.
+4. Open your project's Papyrus source files and begin coding.
+5. Optionally, customize [[Configurations]] for the *Papyrus Language* extension.
 
 
 # Features

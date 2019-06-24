@@ -54,7 +54,7 @@ Visual Studio Code is a lightweight but powerful source code editor which runs o
 ###### [VS Code Multi-root Workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces)
 ###### [VS Code Creating Snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
 ###### [VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette)
-###### [VS Code Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-gallery)
+###### [VS Code Extensions](https://code.visualstudio.com/docs/editor/extension-gallery)
 ###### [VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks)
 ###### [VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal)
 ###### [VS Code Debugging](https://code.visualstudio.com/docs/editor/debugging)
