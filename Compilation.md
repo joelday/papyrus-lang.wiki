@@ -18,9 +18,8 @@ The [[Project Explorer|Static-Analysis#project-explorer]] for Papyrus provides c
 Read more about the [[Project Explorer|Static-Analysis#project-explorer]].
 
 
-
 # Using the VS Code Integrated Terminal
-The [VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal) provides a *command line interface (CLI)* inside the editor.
+The [VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal) provides a *[[Command Line Interface (CLI)|Glossary#command-line-interface-cli]]* inside the editor.
 
 When an integrated terminal is opened, it will initially start with a current working directory at the root of your workspace.
 This can be convenient as you don't have to switch windows or alter the state of an existing terminal to perform a quick command-line task.
@@ -35,7 +34,7 @@ Some examples are single files, directories, and [[Papyrus Projects]].
 Read more about the [[Papyrus Compiler]] and its arguments.
 
 ### CLI for Single Files
-The CLI for single file compilation.
+The [[CLI|Glossary#command-line-interface-cli]] commands for single file compilation.
 
 ###### Fallout 4
 ```
@@ -44,7 +43,7 @@ The CLI for single file compilation.
 
 
 ### CLI for a Directory
-The CLI for directory compilation.
+The [[CLI|Glossary#command-line-interface-cli]] commands for directory compilation.
 
 ###### Skyrim
 ```
@@ -53,7 +52,7 @@ The CLI for directory compilation.
 
 
 ### CLI with a Papyrus Project
-The CLI for Papyrus Project compilation is **only supported in Fallout 4**.
+The [[CLI|Glossary#command-line-interface-cli]] commands for Papyrus Project compilation is **only supported in Fallout 4**.
 ```
 <PapyrusCompiler.exe> <ppj>"
 ```
@@ -155,38 +154,6 @@ For directory builds the compiler can be called directly with arguments from a t
             "problemMatcher": []
         }
 
-    ]
-}
-```
-
-
-
-
-#### Batch Compile Task
-This is a [VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks) example for calling a batch file with arguments.
-
-**tasks.json**
-```json
-{
-    "version": "2.0.0",
-    "tasks": [
-        {
-            "label": "Papyrus Compile Custom (Skyrim SE)",
-            "group": "build",
-            "type": "shell",
-            "command": "the\\path\\to\\your\\compile.bat",
-            "args": [
-                {
-                    "value": "${config:papyrus.skyrimSpecialEdition.installPath}",
-                    "quoting": "strong"
-                },
-                {
-                    "value": "path\\to\\directory\\for\\compilation",
-                    "quoting": "strong"
-                }
-            ],
-            "problemMatcher": []
-        }
     ]
 }
 ```

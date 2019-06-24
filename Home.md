@@ -22,7 +22,7 @@ The *Papyrus Language* extension installs with ease.
 
 
 # Features
-This extension supports several advanced features that developers are accustomed to in other language IDEs.
+This extension supports several advanced features that developers are accustomed to in other language [[IDEs|Glossary#integrated-development-environment-ide]].
 
 | Feature                 | Skyrim | Skyrim SE | Fallout 4 |
 | ----------------------- | ------ | --------- | --------- |
