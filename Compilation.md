@@ -21,7 +21,7 @@ Read more about the [[Project Explorer|Static-Analysis#project-explorer]].
 # Using the VS Code Integrated Terminal
 The [VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal) provides a *[[Command Line Interface (CLI)|Glossary#command-line-interface-cli]]* inside the editor.
 
-When an integrated terminal is opened, it will initially start with a current working directory at the root of your [[Workspace]].
+When an integrated terminal is opened, it will initially start with a current working directory at the root of your [VS Code Workspace](https://code.visualstudio.com/docs/editor/multi-root-workspaces).
 This can be convenient as you don't have to switch windows or alter the state of an existing terminal to perform a quick command-line task.
 
 To open the terminal:
