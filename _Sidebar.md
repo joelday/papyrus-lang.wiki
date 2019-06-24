@@ -1,4 +1,4 @@
-<img align="center" width="128" height="128" src="https://joelday.gallerycdn.vsassets.io/extensions/joelday/papyrus-lang-vscode/2.10.0/1560760738679/Microsoft.VisualStudio.Services.Icons.Default">
+<img src="https://joelday.gallerycdn.vsassets.io/extensions/joelday/papyrus-lang-vscode/2.10.0/1560760738679/Microsoft.VisualStudio.Services.Icons.Default" height="128" align="center">
 
 **Extension**
 * [[Overview|Home]]
@@ -37,16 +37,6 @@
 * * [[Logging]]
 * * [[Assembly View]]
 
-**Help**
-* [[Questions]]
-* * [[New to VS Code?|Questions#what-does-vs-code-offer-out-of-the-box]]
-* * [[Already have an IDE?|Questions#i-already-have-an-ide-why-should-i-use-vs-code-with-the-papyrus-language-extension]]
-* * [[Reporting Issues?|Questions#how-do-i-report-an-issue-with-the-papyrus-language-extension]]
-* * [[Requesting Features?|Questions#how-can-i-make-a-feature-request-or-ask-questions-about-the-papyrus-language-extension]]
-* * [[Other Editors?|Questions#does-the-papyrus-language-extension-support-other-modern-ides]]
-* [[Glossary]]
-* * [[VS Code|Glossary#vs-code]]
-
 **Tools**
 * [[Creation Kit]]
 * [[Papyrus Compiler]]
@@ -79,3 +69,13 @@
 * [[Papyrus Project]]
 * * [[Specification|Papyrus-Project#specification]]
 * * [[Examples|Papyrus-Project#examples]]
+
+**Help**
+* [[Questions]]
+* * [[New to VS Code?|Questions#what-does-vs-code-offer-out-of-the-box]]
+* * [[Already have an IDE?|Questions#i-already-have-an-ide-why-should-i-use-vs-code-with-the-papyrus-language-extension]]
+* * [[Reporting Issues?|Questions#how-do-i-report-an-issue-with-the-papyrus-language-extension]]
+* * [[Requesting Features?|Questions#how-can-i-make-a-feature-request-or-ask-questions-about-the-papyrus-language-extension]]
+* * [[Other Editors?|Questions#does-the-papyrus-language-extension-support-other-modern-ides]]
+* [[Glossary]]
+* * [[VS Code|Glossary#vs-code]]
