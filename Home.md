@@ -1,4 +1,4 @@
-You can now write mods for Fallout 4 and Skyrim with the aid of modern code editing features such as intellisense, jump to definition, symbol search, and live updated diagnostics.
+You can now write mods for Skyrim and Fallout 4 with the aid of modern code editing features such as intellisense, jump to definition, symbol search, and live updated diagnostics.
 
 If your question is not covered here then consider visiting the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or join us on [Discord](https://discord.gg/E4dWujQ).
 
