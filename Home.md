@@ -1,4 +1,4 @@
-You can now write mods for Fallout 4 and Skyrim with the aid of modern code editing features such as code completion, jump to definition, hover, symbol search and live updated diagnostics.
+You can now write mods for Fallout 4 and Skyrim with the aid of modern code editing features such as intellisense, jump to definition, symbol search, and live updated diagnostics.
 
 If your question is not covered here then consider visiting the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or join us on [Discord](https://discord.gg/E4dWujQ).
 
@@ -21,6 +21,8 @@ This extension supports several advanced features that developers are accustomed
 | [[Debugging]]           | No     | No        | Yes       |
 
 # Settings
+These are all the settings provided by the *Papyrus Language* extension.
+Read more about using [VS Code Settings](https://code.visualstudio.com/docs/getstarted/settings).
 * [[papyrus.skyrim.enabled|Settings#papyrusskyrimenabled]]
 * [[papyrus.skyrim.installPath|Settings#papyrusskyriminstallpath]]
 * [[papyrus.skyrim.creationKitIniFiles|Settings#papyrusskyrimcreationkitinifiles]]
@@ -34,10 +36,10 @@ This extension supports several advanced features that developers are accustomed
 * [[papyrus.fallout4.ignoreDebuggerVersion|Debugging]]
 
 # Commands
+These are all the commands provided by the *Papyrus Language* extension.
+Read more about using commands with the [VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).
+* View Papyrus Assembly
 * Focus on Project Explorer View
 * [[papyrus.searchCreationKitWiki|Static Analysis#search-creation-kit-wiki]]
 * [[papyrus.fallout4.installDebuggerSupport|Debugging#install-debugger-support]]
 * [[papyrus.fallout4.attachDebugger|Debugging#attach-debugger]]
-
-# Extension Activity Bar
-[[media/statusbar.png]]

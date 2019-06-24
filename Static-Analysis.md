@@ -1,7 +1,6 @@
 The *Papyrus Language* extension provides features related to a static analysis of source code.
 
 #### Table of Contents
-* [[Project Explorer|Static Analysis#project-explorer]]
 * [[Code Navigation|Static Analysis#code-navigation]]
 * [[Linting & Corrections|Static Analysis#linting--corrections]]
 * [[Symbol Outlining|Static Analysis#symbol-outlining]]
@@ -9,8 +8,7 @@ The *Papyrus Language* extension provides features related to a static analysis 
 * [[See Also|Static Analysis#see-also]]
 
 
-# Project Explorer
-[[media/project-explorer.png]]
+
 
 
 # Code Navigation

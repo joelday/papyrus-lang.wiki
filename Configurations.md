@@ -11,7 +11,8 @@ The following settings and configurations are supported for each game.
 
 
 # Skyrim
-These settings apply to Skyrim. Each game has similar settings with slight variations.
+These settings apply to Skyrim.
+Each game has similar settings with slight variations.
 
 ### **SkyrimEditor.ini**
 * **sScriptSourceFolder:** The papyrus source file directory. These scripts will be compiled.
