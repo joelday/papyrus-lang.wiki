@@ -1,6 +1,11 @@
 ## Glossary
 A glossary of terms used in these documents.
 
+#### **Command Line Interface (CLI)**
+A *command line interface* is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines).
+Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common CLI.
+Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Command-line_interface).
+
 #### **Integrated Development Environment (IDE)**
 An *integrated development environment (IDE)* is a software application that provides comprehensive facilities to computer programmers for software development. An IDE normally consists of at least a source code editor, build automation tools, and a debugger. Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Integrated_development_environment).
 
