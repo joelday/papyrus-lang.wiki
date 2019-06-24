@@ -18,7 +18,7 @@ An IDE normally consists of at least a source code editor, build automation tool
 Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Integrated_development_environment).
 
 ### Base Script
-A *base script* or *base import* refers the scripts included with the [[Creation Kit]].
+A *base script* or *base import* refers to scripts included with the [[Creation Kit]].
 
 ### **User Folder**
 The *user folder* is the default import for user created scripts.
