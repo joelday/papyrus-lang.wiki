@@ -11,7 +11,7 @@ The *Papyrus Language* extension has flexible requirements.
 If you have ever modded the game before then you likely already meet these requirements.
 See also the [[Questions|Questions#what-do-i-need-to-have-in-order-to-use-this]] page.
 1. Have a supported game installed such as Skyrim or Fallout 4.
-2. Have the [[Creation Kit|Glossary#creation-kit]] installed and included `Base` scripts extracted. The [[Creation Kit|Glossary#creation-kit]] requires a supported game to also be installed.
+2. Have the [[Creation Kit|Glossary#creation-kit]] installed and included `Base` scripts extracted. The *Creation Kit* requires a supported game to also be installed.
 3. **Optionally** have [[xSE|Glossary#script-extender-xse-skse-f4se]] installed for debugger support.
 
 #### Installation
