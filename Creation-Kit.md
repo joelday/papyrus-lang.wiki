@@ -33,23 +33,24 @@ You can download the ''Bethesda.net Launcher'' from the official [Bethesda.net](
 * Step 2: Choose the **Creation Kit** for the intended game.
 * Step 3: Select the **Install** button.
 
-### Setup
+#### Setup
 For the most part, the Creation Kit is ready to use after installation.
 Though depending on the type of mod project, some settings and configurations may need to be changed.
 For the smoothest experience, consider some configurations such as [[Enable Loose Files]] and [[Enable Debug Logging]].
 [[Sharing Mods]] on Xbox and Playstation will require [[Bethesda Login Window|signing into your Bethesda.net account]] with the Creation Kit.
 
-### Notes
+#### Notes
 Uploading mods to Bethesda.net requires a *Steam-linked* Bethesda.net account.
 See the [developer post](https://bethesda.net/community/topic/151/uploading-mods-to-bethesda-net-requires-steam-linked-bethesda-net-account) for more details.
 
 
 # About
-Visit the [[Editor Reference]] for specific usage documentation and get familiar with the [[Editor Interface]].
+These documents will not cover the **Creation Kit** in depth.
+Visit [CreationKit.com](https://www.creationkit.com) for specific usage documentation.
 
 <img src="media/creation-kit-editor-fo4.png" height="400"  align="center">
 
-### Technologies
+##### Technologies
 * Uses Havok (TM): ©1999-2016. Havok.com, Inc. (and its Licensors). All Rights Reserved. See www.havok.com for details. All rights reserved
 * Uses Bink Video. Copyright 2007-2016 by RAD Game Tools, Inc.
 * Uses Autodesk® Scaleform® copyright ©2011, Autodesk, Inc.  All rights reserved.
