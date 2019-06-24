@@ -7,7 +7,7 @@ Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Command-
 
 ### Creation Kit
 The primary tool for editing the game's data files.
-Read more about the [[Creation Kit|Glossary#creation-kit]] for [Skyrim](https://www.creationkit.com/index.php?title=Main_Page) and [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=Creation_Kit).
+Read more about the *Creation Kit* for [Skyrim](https://www.creationkit.com/index.php?title=Main_Page) and [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=Creation_Kit).
 
 ### **Integrated Development Environment (IDE)**
 An *integrated development environment (IDE)* is a software application that provides comprehensive facilities to computer programmers for software development.
