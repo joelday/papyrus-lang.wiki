@@ -2,10 +2,10 @@
 
 **Extension**
 * [[Overview|Home]]
-* * [[Quick Start|wiki#quick-start]]
-* * [[Features|wiki#features]]
-* * [[Settings|wiki#settings]]
-* * [[Commands|wiki#commands]]
+* * [[Quick Start|Overview#quick-start]]
+* * [[Features|Overview#features]]
+* * [[Settings|Overview#settings]]
+* * [[Commands|Overview#commands]]
 * [[Workspace]]
 * * [[Activity Bar|Workspace#activity-bar]]
 * * [[Project Explorer|Workspace#project-explorer]]
