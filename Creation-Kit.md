@@ -5,6 +5,7 @@ This editor was the same tool used by Bethesda Game Studios to create Fallout 4 
 
 Due to the Creation Engine's modular nature, mod authors may take advantage to create their own content.
 Such content as new [[Quest]]s, [[Actor]]s, [[Weapon]]s, [[Armor]]s, and everything else a [[Data File]] contains.
+
 The Creation Kit is free to anyone with a PC copy of Fallout 4 and a [Bethesda.net](https://bethesda.net) account.
 
 #### Table of Contents
