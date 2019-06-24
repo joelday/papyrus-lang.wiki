@@ -1,4 +1,4 @@
-<img src="media/creation-kit-logo.png" height="200" align="left">
+<img src="media/creation-kit-logo.png" height="150" align="left">
 
 The Creation Kit is the official tooling by Bethesda Game Studios for working with [[Data File]]s.
 This editor was the same tool used by Bethesda Game Studios to create Fallout 4 and its DLC.
