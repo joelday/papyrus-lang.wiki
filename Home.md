@@ -6,7 +6,7 @@ If your question is not covered here then consider visiting the [Issue Tracker](
 # Quick Start
 A quick start for the *Papyrus Language* extension covering requirements, installation, and [[configuration|Configurations]].
 
-##### Requirements
+#### Requirements
 The *Papyrus Language* extension has flexible requirements.
 If you have ever modded the game before then you likely already meet these requirements.
 See also the [[Questions|Questions#what-do-i-need-to-have-in-order-to-use-this]] page.
@@ -14,7 +14,7 @@ See also the [[Questions|Questions#what-do-i-need-to-have-in-order-to-use-this]]
 2. Have the [[Creation Kit|Glossary#creation-kit]] installed and included `Base` scripts extracted. The [[Creation Kit|Glossary#creation-kit]] requires a supported game to also be installed.
 3. **Optionally** have [[xSE|Glossary#script-extender-xse-skse-f4se]] installed for debugger support.
 
-##### Installation
+#### Installation
 The *Papyrus Language* extension installs with ease.
 1. Meet the [[requirements|Home#requirements]] for this extension.
 2. Install the *Papyrus Language* extension through the [VS Code Extensions View](https://code.visualstudio.com/docs/editor/extension-gallery) by searching for **Joel Day's** "Papyrus".
