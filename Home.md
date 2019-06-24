@@ -6,7 +6,7 @@ If your question is not covered here then consider visiting the [Issue Tracker](
 1. Install the Creation Kit for a supported game.
 2. After installation, the extension will automatically detect your game installation directories by reading the windows registry.
 3. Open the folder containing your project. Note that the extension requires a **directory workspace**.
-4. Optionally, customize the [[Configurations]] for the *Papyrus Language* extension.
+4. Optionally, customize [[Configurations]] for the *Papyrus Language* extension.
 
 
 # Requirements
