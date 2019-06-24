@@ -6,8 +6,8 @@ Most people will recognize the [Windows Command Prompt](https://docs.microsoft.c
 Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Command-line_interface).
 
 ### Creation Kit
-The primary tool for editing the game's data files.
-Read more about the *Creation Kit* for [Skyrim](https://www.creationkit.com/index.php?title=Main_Page) and [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=Creation_Kit).
+*TODO: Remove uses of this anchor link in favor of the new [[Creation Kit]] page.*
+
 
 ### Language Server Protocol (LSP)
 
