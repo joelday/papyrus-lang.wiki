@@ -4,44 +4,15 @@ The Creation Kit is the official tooling by Bethesda Game Studios for working wi
 This editor was the same tool used by Bethesda Game Studios to create Skyrim, Fallout 4, and their respective downloadable content.
 
 Due to the Creation Engine's modular nature, mod authors may take advantage to create their own content.
-Such content as new [[Quest]]s, [[Actor]]s, [[Weapon]]s, [[Armor]]s, and everything else a [[Data File]] contains.
+Such content as new [[Quests|Glossary#actor]], [[Actors|Glossary#actor]], [[Weapons|Glossary#actor]], [[Armors|Glossary#actor]], and everything else a [[Data File]] contains.
 
 The Creation Kit is free to anyone with a PC copy of Fallout 4 and a [Bethesda.net](https://bethesda.net) account.
 
 #### Table of Contents
-* [[Installation|Creation-Kit#installation]]
 * [[About|Creation Kit#about]]
-
-
-# Installation
-The Creation Kit is acquired through the *Bethesda.net Launcher*.
-You can download the ''Bethesda.net Launcher'' from the official [Bethesda.net](https://bethesda.net) website.
-
-> [Direct Download](http://download.cdp.bethesda.net/BethesdaNetLauncher_Setup.exe)
->
-> [End User License Agreement](https://bethesda.net/en/eulas/bethesdalauncher)
-
-1. To begin the download, locate the launcher download option at the bottom of the website or use the direct link above.
-2. Once downloaded, locate the file called "BethesdaNetLauncher_Setup" to begin the installation, follow the instructions to install the application.
-3. Create a [Bethesda.net account](https://account.bethesda.net/en/login) and log into the launcher.
-4. Once logged in to the Bethesda Launcher, click on the arrows circled in red. This will expand a list to containing the Creation Kit for Fallout 4. See image below.
-5. Install the **Creation Kit** from the launcher.
-
-<img src="media/creation-kit-launcher-fo4.png" height="400"  align="center">
-
-* Step 1: Click on the game list expander.
-* Step 2: Choose the **Creation Kit** for the intended game.
-* Step 3: Select the **Install** button.
-
-#### Setup
-For the most part, the Creation Kit is ready to use after installation.
-Though depending on the type of mod project, some settings and configurations may need to be changed.
-For the smoothest experience, consider some configurations such as [[Enable Loose Files]] and [[Enable Debug Logging]].
-[[Sharing Mods]] on Xbox and Playstation will require [[Bethesda Login Window|signing into your Bethesda.net account]] with the Creation Kit.
-
-#### Notes
-Uploading mods to Bethesda.net requires a *Steam-linked* Bethesda.net account.
-See the [developer post](https://bethesda.net/community/topic/151/uploading-mods-to-bethesda-net-requires-steam-linked-bethesda-net-account) for more details.
+* [[Installation|Creation-Kit#installation]]
+* [[Settings|Creation Kit#settings]]
+* [[Directories|Creation Kit#directories]]
 
 
 # About
@@ -96,10 +67,43 @@ Visit [CreationKit.com](https://www.creationkit.com) for specific usage document
 * Uses the Sentry Spelling-Checker Engine. Copyright ©1994-2003 Wintertree Software Inc.
 * Uses ANTLR 3. Copyright ©2010 Terence Parr. All Rights Reserved.
 
-# Application Settings
+
+# Installation
+The Creation Kit is acquired through the *Bethesda.net Launcher*.
+The *Bethesda.net Launcher* may be downloaded from the official [Bethesda.net](https://bethesda.net) website.
+
+> [Direct Download](http://download.cdp.bethesda.net/BethesdaNetLauncher_Setup.exe)
+>
+> [End User License Agreement](https://bethesda.net/en/eulas/bethesdalauncher)
+
+1. To begin the download, locate the launcher download option at the bottom of the website or use the direct link above.
+2. Once downloaded, locate the file called "BethesdaNetLauncher_Setup" to begin the installation, follow the instructions to install the application.
+3. Create a [Bethesda.net account](https://account.bethesda.net/en/login) and log into the launcher.
+4. Once logged in to the Bethesda Launcher, click on the arrows circled in red. This will expand a list to containing the Creation Kit for Fallout 4. See image below.
+5. Install the **Creation Kit** from the launcher.
+
+<img src="media/creation-kit-launcher-fo4.png" height="400"  align="center">
+
+* Step 1: Click on the game list expander.
+* Step 2: Choose the **Creation Kit** for the intended game.
+* Step 3: Select the **Install** button.
+
+#### Setup
+For the most part, the Creation Kit is ready to use after installation.
+Though depending on the type of mod project, some settings and configurations may need to be changed.
+For the smoothest experience, consider some configurations such as [[Enable Loose Files]] and [[Enable Debug Logging]].
+[[Sharing Mods]] on Xbox and Playstation will require [[Bethesda Login Window|signing into your Bethesda.net account]] with the Creation Kit.
+
+#### Notes
+Uploading mods to Bethesda.net requires a *Steam-linked* Bethesda.net account.
+See the [developer post](https://bethesda.net/community/topic/151/uploading-mods-to-bethesda-net-requires-steam-linked-bethesda-net-account) for more details.
+
+
+# Settings
 ##### Skyrim Settings
 ##### Skyrim SE Settings
 ##### Fallout 4 Settings
+
 
 # Directories
 ##### Skyrim Directories
