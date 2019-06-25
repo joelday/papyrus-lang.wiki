@@ -4,7 +4,7 @@ The Creation Kit is the official tooling by Bethesda Game Studios for working wi
 This editor was the same tool used by Bethesda Game Studios to create Skyrim, Fallout 4, and their respective downloadable content.
 
 Due to the Creation Engine's modular nature, mod authors may take advantage to create their own content.
-Such content as new [[Quests|Glossary#actor]], [[Actors|Glossary#actor]], [[Weapons|Glossary#actor]], [[Armors|Glossary#actor]], and everything else a [[Data File]] contains.
+Such content as new [[Quests|Glossary#quest]], [[Actors|Glossary#actor]], [[Weapons|Glossary#weapon]], [[Armors|Glossary#armor]], and everything else a [[Data File]] contains.
 
 The Creation Kit is free to anyone with a PC copy of Fallout 4 and a [Bethesda.net](https://bethesda.net) account.
 
