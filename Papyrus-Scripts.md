@@ -313,7 +313,7 @@ Parent.DoStuff()
 Calling a function simply involves using the function's [[Identifier|Papyrus#identifiers]], followed by parenthesis, and any parameters that the function takes.
 The return value of the function is the result of the function call and can be assigned to a variable, or used to call another function or property.
 
-If you are calling a global function and the function's owning script isn't the current script or isn't [[Script File Structure#Imports|imported]],
+If you are calling a global function and the function's owning script isn't the current script or isn't [[imported|Papyrus-Scripts#imports]],
 then you must prefix it with the name of the script the function resides in.
 
 If you are calling a non-global function and it isn't on yourself, then you must prefix it with the object you want to call it on.

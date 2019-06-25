@@ -164,10 +164,11 @@ The default values for each type are listed below:
 
 
 # Variables
-A variable is storage for a single value in Papyrus. Depending on its type, it may be a value or a reference to a value.
-Variables may be defined in the [[Script File Structure|script]], or inside a specific [[Function Reference|function]] or block.
+A variable is storage for a single value in Papyrus.
+Depending on its type, it may be a value or a reference to a value.
+Variables may be defined in the [[Script|Papyrus-Scripts#specification]], or inside a specific [[Function|Papyrus-Scripts#functions]] or block.
 
-## Defining Variables
+### Defining Variables
 * In script: `<variable definition> ::= <type> <identifier> ['=' <constant>] (<flags>)*`
 * In struct: `<variable definition> ::= <type> <identifier> ['=' <constant>] (<flags>)* (<terminator> <docstring>)?`
 * In function: `<variable definition> ::= <type> <identifier> ['=' <expression>]`
@@ -175,21 +176,20 @@ Variables may be defined in the [[Script File Structure|script]], or inside a sp
 Variables are defined simply by writing the type, followed by the [[Identifier|Papyrus#identifiers]] to use for the variable.
 
 You may optionally follow the variable with an equals sign and an expression (in a function) or value (in a script) to initialize the variable with that value on the same line.
-If you do not give it an initial value, then it will start with a [[Default Value Reference|default value]].
+If you do not give it an initial value, then it will start with a [[Default Value|Papyrus-Types#default-values]].
 
-Variables in scripts do not have to be defined before use, but variables inside functions do. Variables defined in scripts may have [[Flag Reference|flags]].
+Variables in scripts do not have to be defined before use, but variables inside functions do.
+Variables defined in scripts may have [[Flags|Papyrus-Scripts#flags]].
 
 The identifier must be unique within the block it is defined.
-In other words, if your script has a variable named "foo", then none of the functions may have a local variable named "foo" defined in them.
-However, if one function has a variable named "foo", then a different function in the same script can also have a "foo" variable.
+In other words, if your script has a variable named "`foo`", then none of the functions may have a local variable named "`foo`" defined in them.
+However, if one function has a variable named "`foo`", then a different function in the same script can also have a "`foo`" variable.
 
-Variables defined inside a block (like an "if" or "while") are local to that block.
+* Variables defined inside a block (like an "`If`" or "`While`") are local to that block.
+* Non-constant variables may not be defined in native or constant scripts (though they can be defined inside functions in these scripts)
+* Only variable definitions in structures may have documentation strings.
 
-Non-const variables may not be defined in native or const scripts (though they can be defined inside functions in these scripts)
-
-Only variable definitions in structs may have documentation strings.
-
-### Examples
+##### Examples
 ```papyrus
 ; Defines a variable named "foo" that is an integer
 int foo
@@ -209,22 +209,22 @@ endIf
 foo = 10 ; fails to compile!
 ```
 
-## Value Variables
-Variables that are of type int, float, bool, or string are referred to as "value variables".
+### Value Variables
+Variables that are of type `int`, `float`, `bool`, or `string` are referred to as "value variables".
 These variables simply store a value, and when you assign them to each other, or pass them off to a function, they copy their value.
 
-### Examples
+##### Examples
 ```papyrus
 x = 5
 y = x ; Copies the value of x and puts it into y
 y = 6 ; Changes the value of y to 6, but doesn't touch x, which is still 5
 ```
 
-## Reference Values
-Variables that are objects, arrays, or structs are referred to as "reference variables".
+### Reference Values
+Variables that are objects, arrays, or structures are referred to as "reference variables".
 These variables point at a value instead of storing it, so if you assign one variable to another, both point at the same value and changes made to one will reflect in the other.
 
-### Examples
+##### Examples
 ```papyrus
 x = MyObject
 x.SetCoolValue(5) ; Sets the cool value of the object pointed to by x to 5
@@ -234,11 +234,11 @@ a = x.GetCoolValue() ; Returns 10!
 b = y.GetCoolValue() ; Also returns 10!
 ```
 
-## Var Variables
+### Var Variables
 Variables of type "var" can hold any value, and remember the type of the object they are holding.
 You can't do anything with a var variable except ask it what type it is or cast it to a type.
 
-### Examples
+##### Examples
 ```papyrus
 var x = 1 ; x is now an int and contains 1
 x = 1.5 ; x is now a float and contains 1.5
@@ -255,13 +255,13 @@ endIf
 
 
 # Properties
-A property is a pair of [[Function Reference|functions]] (or, sometimes, only one function) that looks and behaves kind of like a [[Variable|Papyrus-Types#variables]].
+A property is a pair of [[Functions|Papyrus-Scripts#functions]] (or, sometimes, only one function) that looks and behaves kind of like a [[Variable|Papyrus-Types#variables]].
 You can read a value from it, or assign a new one, just like a variable, assuming that it's allowed.
 There are three kinds of property, the full property, the auto property, and the auto read-only property.
 All three of them appear the same to an external script.
 You can kind of think of them as public variables, but where the owning script can control how they are used.
 
-## Full Property
+### Full Property
 ```
 <property> ::= <type> 'Property' <identifier> <flags>*
                  <function>
@@ -269,16 +269,21 @@ You can kind of think of them as public variables, but where the owning script c
                'endProperty'
 ```
 The full property gives you full control over exactly what the property does and what it does or does not allow.
-The functions inside the property definition are normal functions, with the exception that they must be either a "Get" function
-(which returns the same type as the property and takes no parameters), or a "Set" function (which returns nothing and takes a single parameter of the same type as the property).
+The functions inside the property definition are normal functions.
+
+The exception being that they must be either a "`Get`" function or a "`Set`" function
+A "`Get`" function returns the same type as the property and takes no parameters.
+A "`Set`" function returns nothing and takes a single parameter of the same type as the property.
+
 You may omit either one of them, but at least one must exist.
 
 When someone assigns a value to the property, it will call the set function, passing in the desired value.
 When someone tries to get the value a property holds, it will call the get function and take the result.
-If the set function does not exist, then no one can write to the property. If the get function does not exist, then no one can read from it.
+If the set function does not exist, then no one can write to the property.
+If the get function does not exist, then no one can read from it.
 
-If you want the property to show up in the editor, it should at least have a set function, and not have the hidden [[Flag Reference|flag]].
-### Examples
+If you want the property to show up in the editor, it should at least have a set function, and not have the hidden [[Flag|Papyrus-Scripts#flags]].
+##### Examples
 ```papyrus
 int myValue = 0 ; Private, like all variables
 int Property ValueProperty ; Publicly accessible, but won't let you set a value less then 0
@@ -301,7 +306,7 @@ int Property ReadOnlyValue ; Publicly accessible, but this one won't let anyone 
 EndProperty
 ```
 
-## Auto Property
+### Auto Property
 ```
 <auto property> ::= <type> 'Property' <identifier> ['=' <constant>] 'Auto' <flags>*
 ```
@@ -314,20 +319,20 @@ Auto properties may not be defined in native scripts.
 
 An auto property is made immutable by adding "Const" to the end of the definition line.
 The value of a "Const" property can only be set in the editor, so any value recorded in a save game will be ignored, allowing changes to the master file to override save game data.
-### Examples
+##### Examples
 ```papyrus
 ; Make an auto property that exposes a float value, and initialize it with 1.0
 float Property MyProperty = 1.0 Auto
 ```
 
-## Auto Read-Only Property
+### Auto Read-Only Property
 ```
 <auto read-only property> ::= <type> 'Property' <identifier> '=' <constant> 'AutoReadOnly' <flags>*
 ```
 An auto read-only property is simply a publicly accessible value that cannot be changed.
 For obvious reasons, it must be assigned a value when declared.
 There are also internal optimizations that make these properties more efficient than other properties.
-### Examples
+##### Examples
 ```papyrus
 ; Make an auto read-only property that exposes a string and cannot be changed
 string Property Hello = "Hello world!" AutoReadOnly
@@ -336,10 +341,11 @@ string Property Hello = "Hello world!" AutoReadOnly
 
 
 # Property Groups
-A group is a collection of [[Property Reference|properties]] that show up in the editor and in-game collectively for organizational purposes.
-They have no effect on how the script is written or behaves. Groups and properties in groups are the only time order of items in the source code is preserved in Papyrus.
+A group is a collection of [[Properties|Papyrus-Types#properties]] that show up in the [[Creation Kit]] and [[in-game|Game]] collectively for organizational purposes.
+They have no effect on how the script is written or behaves.
+Groups and properties in groups are the only time order of items in the source code is preserved in Papyrus.
 
-## Group Definition
+### Group Definition
 ```
  <group> ::= 'Group' <identifier> <flags>
                   (<property>)+
@@ -349,7 +355,7 @@ A group must contain at least one property, and its name must be unique in the s
 If its name matches a group in a parent script, then the contents of the two groups will be merged.
 The order of groups in the source file is preserved when displayed in the editor and game, as well as the order of properties inside the groups.
 
-### Examples
+##### Examples
 ```papyrus
 Group MyGroup
 	{A group containing properties}
@@ -365,36 +371,36 @@ Group MyOtherGroup CollapsedOnRef
 EndGroup
 ```
 
-## Ordering
+### Ordering
 The order of groups in the source file will be preserved, as will the order of properties inside the group.
 Any properties outside a group will not have their order preserved (and are implicitly in the "ungrouped group" with no name).
-By default, the game and editor will sort groups appearing in the parent script first, then in the child script.
+By default, the [[Game]] and [[Creation Kit]] will sort groups appearing in the parent script first, then in the child script.
 And if two groups are merged (due to having the same name), again the parent properties will appear first.
 
-## Flags
+### Flags
 Flags control behavior of groups in the properties window of the editor.
-*See: [[Flag_Reference#Group_Flags|Flag Reference]]
+* See also the [[Group Flag|Papyrus-Scripts#group-flags]].
 
-### Examples
+##### Examples
 ```papyrus
 Scriptname ParentScript
 Group ParentGroup
-	int Property ParentProperty auto
+	int Property ParentProperty Auto
 EndGroup
 ```
 ```papyrus
 Scriptname ChildScript extends ParentScript
 Group ChildGroup
-	int Property ChildProperty auto
-	float Property AProperty auto
+	int Property ChildProperty Auto
+	float Property AProperty Auto
 EndGroup
 
 Group ParentGroup
-	int Property ChildProperty1 auto
+	int Property ChildProperty1 Auto
 EndGroup
 ```
 
-In the editor and game, they will appear as follows (sorting parent first).
+In the [[Creation Kit]] and [[Game]], they will appear sorted by parent first.
 ```
 ParentGroup
 	ParentProperty
@@ -407,57 +413,59 @@ ChildGroup
 
 
 # Structures
-Structs are basically mini-objects that can hold several variables of different types, but cannot contain functions or events, and cannot extend any objects or other structs.
-However, like objects (and unlike structs in other languages) they are passed and held onto by reference, not by value. Structs may be used in arrays.
+Structures are basically mini-objects that can hold several variables of different types, but cannot contain functions or events, and cannot extend any objects or other structures.
+However, like objects (and unlike structures in other languages) they are passed and held onto by reference, not by value.
+Structures may be used in [[Arrays|Papyrus-Types#arrays]].
 
-## Defining a Struct
+### Defining a Struct
 ```
-<struct> ::= 'struct' <identifier>
+<Struct> ::= 'Struct' <identifier>
              <variable definition>+
-             'endstruct'
+             'Endstruct'
 ```
-A struct is defined by having its name on the line with the struct, followed by the list of variables the struct contains, and terminated with 'endStruct'.
-The variables inside a struct can be anything except another struct, an array, or a var. Struct variables also may not be defined as const.
-Unlike object variables, struct variables may have documentation strings attached.
+A structure is defined by having its name on the line with the structure, followed by the list of variables the structure contains, and terminated with '`EndStruct`'.
+The variables inside a structure can be anything except another structure, an [[Array|Papyrus-Types#arrays]], or a `var`.
+Structure variables also may not be defined as constant.
+Unlike object variables, structure variables may have documentation strings attached.
 
-### Examples
+##### Examples
 ```papyrus
-; A struct containing two floats
-struct Point
+; A structure containing two floats.
+Struct Point
   float X
   float Y
-endStruct
+EndStruct
 ```
 ```papyrus
-; A struct containing a quest and a stage to set
-struct QuestStage
+; A structure containing a quest and a stage to set.
+Struct QuestStage
   Quest QuestToSet
   {The quest whose stage is to be set}
   int StageToSet
   {The stage to set on the quest}
-endStruct
+EndStruct
 ```
 ```papyrus
-; A struct that will FAIL to compile
-struct BadStruct
-  Var MyVariable ; BAD - cannot contain var type variables
+; A structure that will FAIL to compile.
+Struct BadStruct
+  var MyVariable ; BAD - cannot contain var type variables
   int[] MyArray ; BAD - cannot contain arrays
-  Point MyPoint ; BAD - cannot contain other structs
+  Point MyPoint ; BAD - cannot contain other structures
   float MyFloat const ; BAD - cannot have const variables
-endStruct
+EndStruct
 ```
 
-## Struct Creation
+### Struct Creation
 ```
 <struct creation> ::= 'new' <struct type>
 ```
-To create a struct, use the "new" keyword, followed by the type.
-The initial value of each variable in the struct will be the default value specified for each member in the struct definition.
+To create a structure, use the "`new`" keyword, followed by the type.
+The initial value of each variable in the structure will be the default value specified for each member in the structure definition.
 
-If you make a struct property, then the [[Creation Kit]] will create and set up the struct for you if the CK user gives it a value.
+If you make a structure property, then the [[Creation Kit]] will create and set up the structure for you if the Creation Kit user gives it a value.
 Note that this cannot appear in the script outside of a function.
 
-### Examples
+##### Examples
 ```papyrus
 ; Create a new point structure.
 Point myPoint = new Point
@@ -472,32 +480,32 @@ array[3] = new Point
 array[4] = new Point
 ```
 
-## Accessing Struct Types in Other Scripts
+### Accessing Struct Types in Other Scripts
 ```
 <struct type> ::= <script name> ':' <struct name>
 ```
-You can access a struct type defined in another script by prefixing the name of the struct with the name of the script containing the struct, separating them with a colon.
-If you don't want to type in the script name all the type, you can use [[Script File Structure#Imports|Import]], just like with global functions.
+You can access a structure type defined in another script by prefixing the name of the structure with the name of the script containing the structure, separating them with a colon.
+If you don't want to type in the script name all the type, you can use [[Import|Papyrus-Scripts#imports]], just like with global functions.
 
-### Examples
+##### Examples
 ```papyrus
-; Assume Point struct is defined in MyScript
+; Assume Point structure is defined in MyScript
 MyScript:Point myPoint = new MyScript:Point
 ```
 
-## Struct Members
+### Struct Members
 ```
 <struct access> ::= <expression> '.' <member name>
 ```
-To get a specific struct member, put its name after a dot, just like accessing a property on a script.
+To get a specific structure member, put its name after a dot, just like accessing a property on a script.
 
-### Examples
+##### Examples
 ```papyrus
 ; get X element of a point
 x = myPoint.X
 ```
 ```papyrus
-; Set the quest stage contained in the "questStage" struct defined above
+; Set the quest stage contained in the "questStage" structure defined above
 myQuestStage.QuestToSet.SetStage(myQuestStage.StageToSet)
 ```
 
@@ -505,16 +513,16 @@ myQuestStage.QuestToSet.SetStage(myQuestStage.StageToSet)
 
 # Arrays
 Arrays are values that contain several other values, indexed by a 0-based number.
-(0 is the first element, 1 in the second, and so on).
+For example index zero is the first element, index one in the second, and so on.
 
-## Array Type
+### Array Type
 ```
 <array type> ::= <element type> '[' ']'
 ```
 An array type is denoted by adding a pair of empty brackets after the type of the elements.
-The element type may only be a non-array type, so multi-dimentional arrays are not allowed.
-These types can be used anywhere else other types are used - as parameter, return, [[Variable|Papyrus-Types#variables]], and [[Property Reference|property]] types.
-### Examples
+The element type may only be a non-array type, so multi-dimensional arrays are not allowed.
+These types can be used anywhere else other types are used - as parameter, return, [[Variable|Papyrus-Types#variables]], and [[Property|Papyrus-Types#properties]] types.
+##### Examples
 ```papyrus
 ; An array of integers
 int[]
@@ -524,32 +532,33 @@ int[]
 MyObject[]
 ```
 
-## Array Creation
+### Array Creation
 ```
 <array creation> ::= 'new' <element type> '[' <expression> ']'
 ```
-To create an array, use the "new" keyword, followed by the type and size. The Size is denoted by the integer between the two square brackets, but that number may come from an expression or variable.
-The initial value of each element will be the [[Default Value Reference|default value]] for the type.
+To create an array, use the "`new`" keyword, followed by the type and size.
+The *Size* is denoted by the integer between the two square brackets, but that number may come from an expression or variable.
+The initial value of each element will be the [[Default Value|Papyrus-Types#default-values]] for the type.
 If you make an array property, then the [[Creation Kit]] will determine the size of the array by how many elements are put into it.
 Note that this cannot appear in the script outside of a function.
-### Examples
+##### Examples
 ```papyrus
 ; Create an array of 20 floats
 float[] x = new float[20]
 ```
 ```papyrus
-; Create an array of 5*count MyScripts
+; Create an array size of (5*count) MyScripts
 MyScript[] x = new MyScript[5 * count]
 ```
 
-## Array Length
+### Array Length
 ```
 <array length> ::= <expression> '.' 'Length'
 ```
 To get the length of an array, you can access the read-only length property on the [[Variable|Papyrus-Types#variables]] holding the array.
-If the variable is None, the length will still succeed, but return 0.
-Note that the last valid index in an array is the length of the array, minus 1.
-### Examples
+If the variable is `none`, the length will still succeed, but return 0.
+Note that the last valid index in an array is the length of the array, minus one.
+##### Examples
 ```papyrus
 ; Get the length of our array
 int[] myArray = new int[10]
@@ -561,14 +570,14 @@ float[] myArray
 x = myArray.Length ; x will get 0
 ```
 
-## Array Elements
+### Array Elements
 ```
 <array access> ::= <expression> '[' <expression> ']'
 ```
 To get a specific array element, just put the index of the element you want between two square brackets.
-This value can also come from an [[Expression Reference|expression]], or a return value of a [[Function Reference|function]], or something else.
-The valid elements in an array are from 0 to the length minus 1.
-### Examples
+This value can also come from an [[Expression|Papyrus#expressions]], or a return value of a [[Function|Papyrus-Scripts#functions]], or something else.
+The valid elements in an array are from zero to the length minus one.
+##### Examples
 ```papyrus
 ; get the first element in the array
 x = myArray[0]
@@ -578,8 +587,8 @@ x = myArray[0]
 x = myArray[myArray.Length - 1]
 ```
 
-## Array Functions (FO4)
-Several additional functions are available for arrays, listed below:
+### Array Functions (FO4)
+Several additional functions are available for arrays, listed below.
 * [Add - Array](https://www.creationkit.com/fallout4/index.php?title=Add_-_Array)
 * [Clear - Array](https://www.creationkit.com/fallout4/index.php?title=Clear_-_Array)
 * [Find - Array](https://www.creationkit.com/fallout4/index.php?title=Find_-_Array)
@@ -597,27 +606,30 @@ Several additional functions are available for arrays, listed below:
 <cast> ::= <expression> 'as' <type>
 <type check> ::= <expression> 'is' <type>
 ```
-Casting an expression from one type to another allows you to perform additional manipulations on the object, or hand it off to a function or property that expects a different type.
-The "is" operator checks to see if the expression to the left is the type requested.
-The check is strict for base types (bool, int, etc) but loose for object types (Form, Alias, etc). The various types of casts are listed below:
+Casting an expression from one type to another allows you to perform additional manipulations on the object.
+This includes handing it off to a function or property that expects a different type.
 
-## Cast to Boolean
+The "`is`" operator checks to see if the expression to the left is the type requested.
+The check is strict for base types (`bool`, `int`, etc) but loose for object types (`Form`, `Alias`, etc).
+The various types of casts are listed below.
+
+### Cast to Boolean
 * **Compiler auto-cast from:** Anything
 
 Anything in Papyrus can be cast to a boolean.
 The result that you get depends on the type of object that you are casting from, according to the following table.
 
-| Expression type | Resulting boolean                                              |
-| --------------- | -------------------------------------------------------------- |
-| Int             | True if the integer is non-zero                                |
-| Float           | True if the float is non-zero (accounting for a small epsilon) |
-| String          | True if the string isn't empty                                 |
-| Objects         | True if the object isn't None                                  |
-| Arrays          | True if the array is 1 element or longer in size               |
-| Structs         | True if the struct isn't None                                  |
-| Var             | Whatever the contents of the variable would cast to            |
+| Expression Type | Resulting Boolean                                               |
+| --------------- | --------------------------------------------------------------- |
+| Int             | True if the integer is non-zero.                                |
+| Float           | True if the float is non-zero (accounting for a small epsilon). |
+| String          | True if the string isn't empty.                                 |
+| Objects         | True if the object isn't None.                                  |
+| Arrays          | True if the array is 1 element or longer in size.               |
+| Structs         | True if the structure isn't None.                               |
+| Var             | Whatever the contents of the variable would cast to.            |
 
-### Examples
+##### Examples
 ```papyrus
 ; x gets true
 x = 1 as bool
@@ -631,13 +643,13 @@ x = "" as bool
 x = new int[5] as bool
 ```
 
-## Cast to Int
+### Cast to Int
 * **Compiler auto-cast from:** Nothing
 
 Floats, strings, and vars can be cast to integers.
 Floating point values will be truncated, and strings will convert to their integer representation, if it has one (otherwise 0).
 Vars will convert to whatever their contents would convert to, or 0 if their contents cannot be cast.
-### Examples
+##### Examples
 ```papyrus
 ; x gets 10
 x = 10.5 as int
@@ -647,13 +659,13 @@ x = 10.5 as int
 x = "5 little dwarves!" as int
 ```
 
-## Cast to Float
+### Cast to Float
 * **Compiler auto-cast from:** Int
 
 Integers, strings and vars can be cast to floats.
 Integers will simply be their floating point equivalents, and strings will convert to their float representation, if it has one (otherwise 0.0).
 Vars will cast to whatever their contents would have cast to, or 0.0 if their contents won't cast to floats.
-### Examples
+##### Examples
 ```papyrus
 ; x gets 15.0
 x = 15 as float
@@ -663,7 +675,7 @@ x = 15 as float
 x = "10.34" as float
 ```
 
-## Cast to String
+### Cast to String
 * **Compiler auto-cast from:** Anything
 
 Anything can be cast to strings.
@@ -679,7 +691,7 @@ The result that you get depends on the type of object that you are casting from,
 | Structs         | A list of the values in the struct separated by commas, and possibly truncated with a "..." if too long for the internal string buffer.                  |
 | Var             | Whatever the contents of the var would cast to                                                                                                           |
 
-### Examples
+##### Examples
 ```papyrus
 ; x gets "15"
 x = 15 as string
@@ -689,24 +701,25 @@ x = 15 as string
 x = new int[3] as string
 ```
 
-## Cast to Object
+### Cast to Object
 * **Compiler auto-cast from:** Child object
 
 Only other objects or vars can be cast to objects, and only if that object is a direct child or parent of the one being cast.
-If you are casting from the parent object to the child one, the cast may fail if it isn't actually an instance of the child object, in which case the result will be None.
-If you attempt to cast a non-object var to an object, the result will also be None.
+If you are casting from the parent object to the child one, the cast may fail if it isn't actually an instance of the child object, in which case the result will be `none`.
+If you attempt to cast a non-object `var` to an object, the result will also be `none`.
 
-### Examples
+##### Examples
 ```papyrus
-; x gets the parent object
+; x gets the parent object.
 x = ChildVariable as ParentObject
 ```
 ```papyrus
-; x gets the child object if it is one, otherwise None
+; x gets the child object if it is one, otherwise None.
 x = ParentVariable as ChildObject
 ```
 ```papyrus
-; If the alias is an actual actor, you can cast the alias to actor to with functions like [[StartCombat()]]. (Functions that expect actors to be called on them.)
+; If the alias is an actual actor, you can cast the alias to actor to with functions like StartCombat().
+; Functions that expect actors to be called on them.
 MyAlias.GetReference() as Actor
 ```
 ```papyrus
@@ -721,29 +734,29 @@ GetOwningQuest() as MyQuestScript
 ; When calling them, they must be placed in parenthesis.
 ```
 
-## Cast to Array
+### Cast to Array
 * **Compiler auto-cast from:** Nothing
 
-Arrays can cast to other arrays, but only explicitly, and only if their elements could be cast.
-Casting arrays makes a copy of the array, and elements that fail to cast will end up as None, 0, or equivalent.
+[[Arrays|Papyrus-Types#arrays]] can cast to other arrays, but only explicitly, and only if their elements could be cast.
+Casting arrays makes a copy of the array, and elements that fail to cast will end up as `none`, 0, or equivalent.
 
-### Examples
+##### Examples
 ```papyrus
 ; x gets a copy of myArray cast as an array of forms - elements that don't cast are converted to None
 x = myArray as Form[]
 ```
 
-## Cast to Struct
+### Cast to Struct
 * **Compiler auto-cast from:** Nothing
 
-Nothing can be cast to a struct.
+Nothing can be cast to a structure.
 
-## Cast to Var
+### Cast to Var
 * **Compiler auto-cast from:** Everything but arrays
 
-Everything except arrays can be cast to the var type.
+Everything except arrays can be cast to the `var` type.
 The variable will then internally hold that value and remember what type it is.
-### Examples
+##### Examples
 ```papyrus
 ; x gets the value of myInt, and will return that value when cast back to an int
 x = myInt as var
