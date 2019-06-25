@@ -5,6 +5,7 @@ A *command line interface (CLI)* is a means of interacting with a computer progr
 Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common CLI.
 Read more about [Command Line Interfaces on Wikipedia](https://en.wikipedia.org/wiki/Command-line_interface).
 
+
 ### Language Server Protocol (LSP)
 The *Language Server Protocol (LSP)* is an open, JSON-RPC-based protocol for use between source code editors
 or [integrated development environments (IDEs)|Glossary#command-line-interface-cli] and servers that provide programming language-specific features.
@@ -28,7 +29,11 @@ The *import root* is the directory where namespaces will resolve their paths.
 ### **Installation**
 The *installation*, or *installation directory* refers to where the [[Game]], [[Creation Kit]], or any software is installed.
 Typically this is the directory where executables (.exe) are located.
-The term *Installation* may also refer to the act of performing an installation.
+###### Example
+```
+...\<INSTALL>\*.exe
+```
+The term *installation* may also refer to the act of performing an installation of software.
 
 ### **Mod Manager**
 A *mod manager* is used to download, install, and verify the integrity of mod files.
@@ -53,9 +58,14 @@ The *Script Extender* project is graciously hosted by SilverLock, visit the offi
 
 Visit this [page](https://www.creationkit.com/fallout4/index.php?title=Category:F4SE) for an overview of F4SE features.
 
+# Creation Engine
+The Creation Engine is a 3D video game engine created by Bethesda Game Studios **based on** the *Gamebryo Engine*.
+The Creation Engine has been used to create role-playing video games such as Skyrim, Fallout 4, and Fallout 76.
+Read more about the [Creation Engine on Wikipedia](https://en.wikipedia.org/wiki/Creation_Engine).
 
-# Creation Kit
-These are terms which are related to the [[Creation Kit]].
+Elements of the *Creation Engine* can be manipulated with the [[Creation Kit]].
+The *Creation Engine* covers many terms and topics, some of which are listed below.
+
 
 ### Actor
 An *Actor* is a type of Creation Engine [[Game Object|Glossary#game-object]].
