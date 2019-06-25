@@ -37,11 +37,15 @@
 * * [[Logging]]
 * * [[Assembly View]]
 
-**Tools**
+**Creation Engine**
 * [[Creation Kit]]
+* * [[Installation|Creation-Kit#installation]]
+* * [[Settings|Creation Kit#settings]]
+* * [[Directories|Creation Kit#directories]]
 * [[Papyrus Compiler]]
 * * [[Command Line|Papyrus-Compiler#command-line]]
 * * [[Errors|Papyrus-Compiler#errors]]
+* * [[Papyrus Project]]
 
 **Language**
 * [[Papyrus]]
@@ -66,9 +70,6 @@
 * * [[Structures|Papyrus-Types#structures]]
 * * [[Arrays|Papyrus-Types#arrays]]
 * * [[Casting|Papyrus-Types#casting]]
-* [[Papyrus Project]]
-* * [[Specification|Papyrus-Project#specification]]
-* * [[Examples|Papyrus-Project#examples]]
 
 **Help**
 * [[Glossary]]
