@@ -5,12 +5,12 @@ A *command line interface (CLI)* is a means of interacting with a computer progr
 Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common CLI.
 Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Command-line_interface).
 
-### Creation Kit
-*TODO: Remove uses of this anchor link in favor of the new [[Creation Kit]] page.*
-
-
 ### Language Server Protocol (LSP)
+The *Language Server Protocol (LSP)* is an open, JSON-RPC-based protocol for use between source code editors
+or [integrated development environments (IDEs)|Glossary#command-line-interface-cli] and servers that provide programming language-specific features.
+The goal of the protocol is to allow programming language support to be implemented and distributed independently of any given editor or IDE.
 
+Read more about [Language Server Protocol on Wikipedia](https://en.wikipedia.org/wiki/Language_Server_Protocol).
 
 ### **Integrated Development Environment (IDE)**
 An *integrated development environment (IDE)* is a software application that provides comprehensive facilities to computer programmers for software development.
@@ -30,6 +30,7 @@ The *import root* is the directory where namespaces will resolve their paths.
 The *installation* refers to where the game is installed.
 
 ### **Mod Manager**
+A *mod manager* is used to download, install, and verify the integrity of mod files.
 
 ### **Namespace**
 This is a part of your script's "type".
@@ -57,23 +58,30 @@ These are terms which are related to the [[Creation Kit]].
 
 ### Actor
 An *Actor* is a type of Creation Engine [[Game Object|Glossary#game-object]].
+* [Skyrim - Actor](https://www.creationkit.com/index.php?title=Actor) & [Skyrim - Actor Script](https://www.creationkit.com/index.php?title=Actor_Script)
+* [Fallout 4 - Actor](https://www.creationkit.com/fallout4/index.php?title=Actor) & [Fallout 4 - Actor Script](https://www.creationkit.com/fallout4/index.php?title=Actor_Script)
 
 ### Armor
 An *Armor* is a type of Creation Engine [[Game Object|Glossary#game-object]].
+* [Skyrim - Armor](https://www.creationkit.com/index.php?title=Armor) & [Skyrim - Armor Script](https://www.creationkit.com/index.php?title=Armor_Script)
+* [Fallout 4 - Armor](https://www.creationkit.com/fallout4/index.php?title=Armor) & [Fallout 4 - Armor Script](https://www.creationkit.com/fallout4/index.php?title=Armor_Script_(Papyrus))
 
 ### Base Script
 A *base script* or *base import* refers to scripts included with the [[Creation Kit]].
 
 ### Game Object
 A *game object* is a type used by the Creation Engine.
-These types can be edited or created with the [[Creation Kit]].
+These types can be edited and created with the [[Creation Kit]].
 
 ### Weapon
 A *Weapon* is a type of Creation Engine [[Game Object|Glossary#game-object]].
+* [Skyrim - Weapon](https://www.creationkit.com/index.php?title=Weapon) & [Skyrim - Weapon Script](https://www.creationkit.com/index.php?title=Weapon_Script)
+* [Fallout 4 - Weapon](https://www.creationkit.com/fallout4/index.php?title=Weapon) & [Fallout 4 - Weapon Script](https://www.creationkit.com/fallout4/index.php?title=Weapon_Script)
 
 ### Quest
 A *Quest* is a type of Creation Engine [[Game Object|Glossary#game-object]].
-
+* [Skyrim - Quest](https://www.creationkit.com/index.php?title=Quest) & [Skyrim - Quest Script](https://www.creationkit.com/index.php?title=Quest_Script)
+* [Fallout 4 - Quest](https://www.creationkit.com/fallout4/index.php?title=Quest) & [Fallout 4 - Quest Script](https://www.creationkit.com/fallout4/index.php?title=Quest_Script)
 
 # VS Code
 Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.

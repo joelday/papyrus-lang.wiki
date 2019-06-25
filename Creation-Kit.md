@@ -1,7 +1,7 @@
 <img src="media/creation-kit-logo.png" height="100" align="left">
 
 The Creation Kit is the official tooling by Bethesda Game Studios for working with [[Data File]]s.
-This editor was the same tool used by Bethesda Game Studios to create Fallout 4 and its DLC.
+This editor was the same tool used by Bethesda Game Studios to create Skyrim, Fallout 4, and their respective downloadable content.
 
 Due to the Creation Engine's modular nature, mod authors may take advantage to create their own content.
 Such content as new [[Quest]]s, [[Actor]]s, [[Weapon]]s, [[Armor]]s, and everything else a [[Data File]] contains.
