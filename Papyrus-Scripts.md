@@ -199,7 +199,7 @@ The flags may change how something compiles and provide additional information t
 * **Native:** Flags this script as native. Native scripts may not contain data or states. Non-native scripts may not define new events or native functions.
 * **Default:** Flags this script as a "default" script. Has no effect other then to be classified as such in the [[Creation Kit|Glossary#creation-kit]]'s add script window for ease of finding it.
 ## Property Flags
-* **Conditional:** (Auto properties only) Flags the hidden variable of an auto property to be visible to the condition system. The script must also have the conditional flag.
+* **Conditional:** (Auto properties only) Flags the hidden variable of an auto property to be visible to the condition system. The script must also have the conditional flag. The reason property names are mangled in the [[Creation Kit]] is because the Condition System is looking at the hidden variable of an auto property. These backing fields can be viewed in Papyrus Assembly.
 * **Const:** (Auto properties only) Flags this property's value as const. The property's value can only be changed in the editor and will not be loaded from save games (so the editor-given value will always be used, even if saved with a different one)
 * **Hidden:** Hides this property from the property window. Usually used for values you don't want the [[Creation Kit|Glossary#creation-kit]] to change, but which you want other scripts to view.
 * **Mandatory:** Causes the editor to issue a warning if this property isn't filled. Will also show unfilled mandatory properties as red in the property window, and warn the user if they attempt to close the property window without filling said properties.
