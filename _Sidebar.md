@@ -38,6 +38,9 @@
 * * [[Assembly View]]
 
 **Creation Engine**
+* [[Game]]
+* * [[Settings|Game#settings]]
+* * [[Developer Console|Game#developer-console]]
 * [[Creation Kit]]
 * * [[Installation|Creation-Kit#installation]]
 * * [[Settings|Creation Kit#settings]]
