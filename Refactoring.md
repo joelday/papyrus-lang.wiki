@@ -14,7 +14,7 @@ Expand the *Search* widget to display the *Replace* text box.
 Read more about [VS Code Search and Replace](https://code.visualstudio.com/docs/editor/codebasics#_search-and-replace).
 
 
-# Change All Occurrences (selection)
+# Change All Occurrences
 The *Change All Occurrences* command will rename the current selection within a single file.
 Refactoring with *Change All Occurrences* is ideal for local refactoring.
 Use this to find and replace all occurrences in the open file and change them as you type.

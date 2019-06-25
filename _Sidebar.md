@@ -26,6 +26,7 @@
 * * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
 * [[Intellisense]]
 * [[Refactoring]]
+* * [[Search and Replace|Refactoring#search-and-replace]]
 * * [[Rename Symbol|Refactoring#rename-symbol]]
 * * [[Change All Occurrences|Refactoring#change-all-occurrences]]
 * [[Compilation]]
