@@ -96,9 +96,10 @@ A *Quest* is a type of Creation Engine [[Game Object|Glossary#game-object]].
 
 # VS Code
 Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.
-To get the most out of Visual Studio Code, start by reviewing a few introductory topics.
+To get the most out of Visual Studio Code, start by reviewing a few introductory topics in the [VS Code Documentation](https://code.visualstudio.com/docs).
 
 ### VS Code - Getting Started
+* **[VS Code Documentation](https://code.visualstudio.com/docs)**
 * **[VS Code Setup](https://code.visualstudio.com/docs/setup/setup-overview)**
 * **[VS Code on Windows](https://code.visualstudio.com/docs/setup/windows)**
 * **[VS Code Settings](https://code.visualstudio.com/docs/getstarted/settings)**
