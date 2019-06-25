@@ -1,10 +1,11 @@
 You can now write mods for Skyrim and Fallout 4 with the aid of modern code editing features such as intellisense, jump to definition, symbol search, and live updated diagnostics.
 
+New to VS Code? 
+To get the most out of [[Visual Studio Code|Glossary#visual-studio-code-vs-code]], start by reviewing a few introductory topics in the [VS Code Documentation](https://code.visualstudio.com/docs).
+Do you already use another [[IDE|Glossary#integrated-development-environment-ide]] for Papyrus development? 
+Read about [[what VS Code has to offer|Questions#what-does-vs-code-offer-out-of-the-box]] to see why the switch is worth it.
+
 If your question is not covered here then consider visiting the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or join us on [Discord](https://discord.gg/E4dWujQ).
-
-New to VS Code? To get the most out of [[Visual Studio Code|Glossary#visual-studio-code-vs-code]], start by reviewing a few introductory topics in the [VS Code Documentation](https://code.visualstudio.com/docs).
-
-Already have an [[IDE|Glossary#integrated-development-environment-ide]]? Check out the [[Questions|Questions#does-the-papyrus-language-extension-support-other-modern-ides]] page.
 
 # Quick Start
 A quick start for the *Papyrus Language* extension covering requirements, installation, and [[configuration|Configurations]].
