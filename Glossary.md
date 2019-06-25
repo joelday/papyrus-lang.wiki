@@ -26,7 +26,9 @@ An *import folder* is a directory of Papyrus source files and namespaces.
 The *import root* is the directory where namespaces will resolve their paths.
 
 ### **Installation**
-The *installation* refers to where the game is installed.
+The *installation*, or *installation directory* refers to where the [[Game]], [[Creation Kit]], or any software is installed.
+Typically this is the directory where executables (.exe) are located.
+The term *Installation* may also refer to the act of performing an installation.
 
 ### **Mod Manager**
 A *mod manager* is used to download, install, and verify the integrity of mod files.
