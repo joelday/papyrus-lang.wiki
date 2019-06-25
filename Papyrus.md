@@ -223,30 +223,39 @@ In order to meet that goal, negative values must be handled specially.
 
 **Example**
 ```papyrus
-int Function getLow3Bytes(int i)
-{Set the high 8 bits of i to zero, and return the low 24 bits intact.
- Equivalent to "i & 0x00FFFFFF" in C, Java, etc.}
-    if i < 0
-        ; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
-        i += 0x80000000
-    endIf
-    return i % 0x01000000
+;/
+  Set the high 8 bits of `integer` to zero, and return the low 24 bits intact.
+  Equivalent to "integer & 0x00FFFFFF" in C, Java, etc.
+/;
+
+
+int Function GetLow3Bytes(int integer)
+{Set the high 8 bits of `integer` to zero, and return the low 24 bits intact.}
+    If (integer < 0)
+        ; Force `integer` to be a positive number, by changing its high bit (bit 32) from 1 to 0.
+        integer += 0x80000000
+    EndIf
+    return integer % 0x01000000
 EndFunction
 ```
 
 Such emulation of bit-wise operations using mathematical operations is a little more complicated when the high bit must be preserved:
 
 ```papyrus
-int Function getHighByteAsLowByte(int i)
-{Return the high byte of i as a value between 0 and 255 (0x00-0xFF), inclusive.
- Equivalent to "i >> 24 & 0xFF" in C, Java, etc.}
-    if i < 0
-        ; Force i to be a positive number, by changing its high bit (bit 32) from 1 to 0.
-        ; Then divide by 0x01000000 (16,777,216), which is now equivalent to a right shift of 24 bits.
-        ; Finally, restore the value of the high bit we cleared, now that it is bit 8 and cannot affect the sign.
-        return (i + 0x80000000) / 0x01000000 + 0x80
-    endIf
-    return i / 0x01000000
+;/
+  Return the high byte of `integer` as a value between 0 and 255 (0x00-0xFF), inclusive.
+  Equivalent to `integer >> 24 & 0xFF` in C, Java, etc.
+/;
+
+int Function GetHighByteAsLowByte(int integer)
+{Return the high byte of `integer`.}
+  If (integer < 0)
+    ; Force `integer` to be a positive number, by changing its high bit (bit 32) from 1 to 0.
+    ; Then divide by 0x01000000 (16,777,216), which is now equivalent to a right shift of 24 bits.
+    ; Finally, restore the value of the high bit we cleared, now that it is bit 8 and cannot affect the sign.
+    return (integer + 0x80000000) / 0x01000000 + 0x80
+  EndIf
+  return integer / 0x01000000
 EndFunction
 ```
 
@@ -365,8 +374,8 @@ i = a as float
 is
 ```
 The [[Casting|Papyrus-Types#casting]] operator checks to see if the value from the left [[Expression|Papyrus#expressions]] is the type specified to the right of it, and returns true or false.
-If the type is a base type, like int, bool, or float, the check is strict and will only return true if the type exactly matches (a float is not an int, for example).
-If the type is an object type, then the check is loose and will return true if the object would be successfully cast to the type (an ObjectReference is a Form).
+If the type is a base type, like `int`, `bool`, or `float`, the check is strict and will only return true if the type exactly matches (a `float` is not an `int`, for example).
+If the type is an object type, then the check is loose and will return true if the object would be successfully cast to the type (an `ObjectReference` is a `Form`).
 
 ###### Examples:
 ```papyrus
@@ -433,78 +442,78 @@ MyObject.MyProperty += CoolFunction() * 10
 The return statement immediately stops running the function, calculates the result of the expression (if it exists), and returns it to the caller.
 The type the expression resolves to must match the return type of the function.
 If the function has no return type, then just use a return statement with no expression.
-If a function with a return type exits without a return statement, then None will be return
-(and a warning printed by the game if None is not allowed to be assigned to the return type)
+If a function with a return type exits without a return statement, then `none` will be return.
+A warning will also be printed by the game if `none` is not allowed to be assigned to the return type.
 
 ###### Examples
 ```papyrus
 ; Assuming the return type is int, return the value to the caller
-Return 5
+return 5
 ```
 ```papyrus
 ; Return immediately, returning nothing
-Return
+return
 x = 5 ; This never runs, because execution has exited this function
 ```
 
 ### If Statement
 ```
-<if statement> ::= 'if' <expression>
+<if statement> ::= 'If' <expression>
                      <statement>*
-                   ['elseif' <expression>
+                   ['ElseIf' <expression>
                      <statement>*]*
-                   ['else'
+                   ['Else'
                      <statement>*]
-                   'endIf'
+                   'EndIf'
 ```
 
-The if statement calculates its expression and, if the result is true, runs the statements underneath it until it runs into
-an "elseif", "else", or "endif". If the expression's result is false, then it jumps down the if, checking each "elseif" as well until
-it hits an "else" (which then runs its statements) or an "endif". At each "elseif" encountered, it will check the expression and, if true,
-run the statements under it and if false, will jump to the next "elseif", "else", or "endIf".
+The if statement calculates its expression and, if the result is `true`, runs the statements underneath it until it runs into an "`ElseIf`", "`Else`", or "`EndIf`".
+If the expression's result is `false`, then it jumps down the if, checking each "`ElseIf`" as well until it hits an "`Else`" (which then runs its statements) or an "`EndIf`".
+At each "`ElseIf`" encountered, it will check the expression and, if `true`, run the statements under it and if false, will jump to the next "`ElseIf`", "`Else`", or "`EndIf`".
 
 ###### Examples
 ```papyrus
-; If value is true, will set x to 1, otherwise it will do nothing
-if value
+; If value is true, will set x to 1, otherwise it will do nothing.
+If value
   x = 1
-endIf
+EndIf
 ```
 ```papyrus
-; If myCoolValue is 20, will set x to 5, otherwise it will set it to 10
-if myCoolValue == 20
+; If myCoolValue is 20, will set x to 5, otherwise it will set it to 10.
+If myCoolValue == 20
   x = 5
-else
+Else
   x = 10
-endIf
+EndIf
 ```
 ```papyrus
-; If the value is above 10 it will set x to 1, if it is below 10 it will set x to -1, otherwise it will set x to 0
-if value > 10
+; If the value is above 10 it will set x to 1,
+; if it is below 10 it will set x to -1, otherwise it will set x to 0.
+If value > 10
   x = 1
-elseif value < 10
+ElseIf value < 10
   x = -1
-else
+Else
   x = 0
-endIf
+EndIf
 ```
 
 ### While Statement
 ```
-'while' <expression>
+'While' <expression>
   <statement>*
-'endWhile'
+'EndWhile'
 ```
 The while statement is a loop and will repeatedly execute the statements inside it until the expression is false.
 
 ###### Examples
 ```papyrus
-; Loop until x is 10
+; Loop until x is 10.
 x = 0
 while x < 10
   DoCoolStuff()
   x += 1
-endWhile
+EndWhile
 ```
 
 
@@ -524,37 +533,36 @@ endWhile
 <array func or id> ::= <func or id> ['[' <expression> ']']
 <func or id>       ::= <function call> | <scriptType> | 'length'
 ```
-The basic expression is an arrangement of [[Operators|Papyrus#operators]], [[Function|Papyrus-Scripts#functions]] calls, and [[Variables|Papyrus-Types#variables]]
- chained together in such a way to do some work.
+The basic expression is an arrangement of [[Operators|Papyrus#operators]], [[Function|Papyrus-Scripts#functions]] calls, and [[Variables|Papyrus-Types#variables]] chained together in such a way to do some work.
 These operations follow the [[Rules of Precedence|Papyrus#operator-precedence]] to determine which gets executed first.
 
 ##### Examples
 ```papyrus
-; Add 2 to the value of 4 times 10 (result is 42)
+; Add 2 to the value of 4 times 10 (result is 42).
 2 + 4 * 10
 ```
 ```papyrus
-; Add 2 to 4, and multiply by 10 (result is 60)
+; Add 2 to 4, and multiply by 10 (result is 60).
 (2 + 4) * 10
 ```
 ```papyrus
-; Call a function and get a property from the results
+; Call a function and get a property from the results.
 MyFunction().MyProperty
 ```
 ```papyrus
-; Get the first element in the array returned by the function after a cast
+; Get the first element in the array returned by the function after a cast.
 (MyVariable as MyObject).MyFunction()[0]
 ```
 
 
 
 # Namespaces
-A script can now be put into a "namespace" which lets you organize scripts into subfolders.
-Namespaces are designated by separating a series of identifiers with ':' characters.
+A script can now be put into a "namespace" which lets you organize scripts into sub-folders.
+Namespaces are designated by separating a series of identifiers with '`:`' characters.
 The namespace must match the path to the script file, relative to the root script folder.
 
 For example, the script `Scripts/Traps/Triggers/Tripwire.psc` would be named `Traps:Triggers:Tripwire`.
-If the identifier refers to a script, it may have namespaces, separated by colons as follows:
+If the identifier refers to a script, it may have namespaces, separated by colons as follows.
 ```
 <full script name> ::= <identifier> (':' <identifier>)*
 ```
