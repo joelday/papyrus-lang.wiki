@@ -96,20 +96,26 @@ A *Quest* is a type of Creation Engine [[Game Object|Glossary#game-object]].
 
 # VS Code
 Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.
-###### [VS Code Basic Editing](https://code.visualstudio.com/docs/editor/codebasics)
-###### [VS Code Setup](https://code.visualstudio.com/docs/setup/setup-overview)
-###### [VS Code on Windows](https://code.visualstudio.com/docs/setup/windows)
-###### [VS Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
-###### [VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)
-###### [VS Code Settings](https://code.visualstudio.com/docs/getstarted/settings)
-###### [VS Code Configuration](https://code.visualstudio.com/docs/getstarted/userinterface#_configuring-the-editor)
-###### [VS Code Keybindings](https://code.visualstudio.com/docs/getstarted/keybindings)
-###### [VS Code Themes](https://code.visualstudio.com/docs/getstarted/themes)
-###### [VS Code Workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces)
-###### [VS Code Creating Snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
-###### [VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette)
-###### [VS Code Extensions](https://code.visualstudio.com/docs/editor/extension-gallery)
-###### [VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks)
-###### [VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal)
-###### [VS Code Debugging](https://code.visualstudio.com/docs/editor/debugging)
-###### [VS Code Version Control](https://code.visualstudio.com/docs/editor/versioncontrol)
+To get the most out of Visual Studio Code, start by reviewing a few introductory topics.
+
+### VS Code - Getting Started
+* **[VS Code Setup](https://code.visualstudio.com/docs/setup/setup-overview)**
+* **[VS Code on Windows](https://code.visualstudio.com/docs/setup/windows)**
+* **[VS Code Settings](https://code.visualstudio.com/docs/getstarted/settings)**
+* **[VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)**
+* **[VS Code Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette)**
+* **[VS Code Configuration](https://code.visualstudio.com/docs/getstarted/userinterface#_configuring-the-editor)**
+* **[VS Code Keybindings](https://code.visualstudio.com/docs/getstarted/keybindings)**
+* **[VS Code Themes](https://code.visualstudio.com/docs/getstarted/themes)**
+* **[VS Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)**
+
+### VS Code - Editor
+* **[VS Code Extensions](https://code.visualstudio.com/docs/editor/extension-gallery)**
+* **[VS Code Basic Editing](https://code.visualstudio.com/docs/editor/codebasics)**
+* **[VS Code Search and Replace](https://code.visualstudio.com/docs/editor/codebasics#_search-and-replace)**
+* **[VS Code Workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces)**
+* **[VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks)**
+* **[VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal)**
+* **[VS Code Creating Snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)**
+* **[VS Code Version Control](https://code.visualstudio.com/docs/editor/versioncontrol)**
+* **[VS Code Debugging](https://code.visualstudio.com/docs/editor/debugging)**
