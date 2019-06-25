@@ -9,9 +9,9 @@
 # File
 ```
 <header line>
-(<import>|<variable definition>|<struct definition>|<custom event definition>|<
-  property definition>|<group definition>|<state definition>|
-  <function definition>|<event definition>)*
+(<import>|<variable definition>|<struct definition>|<custom event definition>
+  |<property definition>|<group definition>|<state definition>
+  |<function definition>|<event definition>)*
 ```
 A Papyrus script is a text file with the extension "`.psc`" that consists of a header line at the beginning of the file, followed by
 a collection of imports, [[Variables|Papyrus-Types#variables]], [[Structs|Papyrus-Types#structures]], [[Properties|Papyrus-Types#properties]],
