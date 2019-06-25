@@ -28,7 +28,7 @@ These notations are listed here:
 There doesn't appear to be any conformity to conventions with regard to local and script variables.
 However some conventions are used more than others.
 
-## Hungarian Notation:
+### Hungarian Notation:
 * `a` --> function argument
 * `k` --> object
 * `b` --> boolean
@@ -38,7 +38,7 @@ However some conventions are used more than others.
 * `p` --> pointer (carryover from internal code, inconsistency, should not be used)
 * `r` --> reference (carryover from internal code, inconsistency, should not be used)
 
-#### Example
+##### Example
 In this case the notation `ak` from `akActionRef` indicates the variable is a "Function Argument Object".
 ```papyrus
  Function MyFunction(int myNum, Form akActionRef)
@@ -78,7 +78,7 @@ An identifier is simply a name in Papyrus that refers to a [[Variable|Papyrus-Ty
 [[Script|Papyrus-Scripts#specification]], or [[Property|Papyrus-Types#properties]].
 A valid identifier consists of a letter or underscore, optionally followed by several other letters, digits, or underscores.
 
-#### Examples
+###### Examples
 ```papyrus
 ; Valid identifiers
 HelloWorld
@@ -102,7 +102,7 @@ If the identifier refers to a script, it may have namespaces, separated by colon
 The last identifier specifies the name of the script, and the identifiers in front of it are the namespaces.
 The namespaces are the folders that the script will be found in.
 For example, if you have a script in `MyCoolStuff\Quests\MyQuest.psc` the name of the script will be `MyCoolStuff:Quests:MyQuest`.
-##### Examples
+###### Examples
 ```papyrus
 MyQuestScript
 CivilWar:MainQuestScript
@@ -145,7 +145,7 @@ Operator precedence is listed in the following table, from highest to lowest.
 ```
 Parenthesis, when surrounding an [[Expression|Papyrus#expressions]], will cause that expression to be evaluated before any operators outside of the parenthesis.
 When following a [[Function|Papyrus-Scripts#functions]] name, they denote the parameter list for the function.
-##### Examples:
+###### Examples:
 ```papyrus
 ; i will get the value of 9
 i = (1 + 2) * 3
@@ -163,7 +163,7 @@ MyFunction(10)
 ```
 Square brackets are used for [[Array|Papyrus-Types#arrays]].
 Either for accessing a specific array element, denoting the size of an array for a new one, or for denoting that a type is an array type.
-##### Examples:
+###### Examples:
 ```papyrus
 ; i whatever is in element 0 of the array
 i = myArray[0]
@@ -180,7 +180,7 @@ int[] myArray = new int[10]
 ,
 ```
 The comma operator separates parameters in a [[Function|Papyrus-Scripts#functions]] definition, or a function call.
-##### Examples:
+###### Examples:
 ```papyrus
 ; call the function MyFunction with a parameter of 10 and 20
 MyFunction(10, 20)
@@ -196,7 +196,7 @@ Math operators perform some sort of operation on the two [[Expressions|Papyrus#e
 Papyrus supports assignment, addition, subtraction, multiplication, division, and integer modulus.
 The minus sign is also used for negation. Also known as unary minus.
 The addition operator can also be used to concatenate ('paste together') strings.
-##### Examples:
+###### Examples:
 ```papyrus
 ; i will get the value of 7
 i = 1 + 2 * 3
@@ -258,7 +258,7 @@ EndFunction
 ```
 The dot operator goes after a variable name to let you call [[Functions|Papyrus-Scripts#functions]] on it,
 or to access [[Properties|Papyrus-Types#properties]] or [[Struct Members|Papyrus-Types#struct-members]].
-##### Examples:
+###### Examples:
 ```papyrus
 ; Call the function on the variable
 myVariable.MyFunction()
@@ -275,7 +275,7 @@ myVariable.MyProperty = 10
 ""
 ```
 Double quotes surround a [[string literal|Papyrus-Types#string-literals]].
-##### Examples:
+###### Examples:
 ```papyrus
 ; A basic hello world string
 hello = "Hello World!"
@@ -291,7 +291,7 @@ Logical operators evaluate to true or false values, based on their [[Expressions
 * The NOT operator (`!`) will be true if its single expression (to the left of the operator) is false, and false if it is true.
 * The OR operator (`||`) will be true if one of the expressions to its left and right are true, and will short-circuit if the left expression is true (it will not evaluate the right expression at all).
 * The AND operator (`&&`) will be true if both of the expressions to its left and right are true, and will short-circuit if the left expression is false (it will not evaluate the right expression at all).
-##### Examples:
+###### Examples:
 ```papyrus
 ; i gets true if both a and b are true
 i = a && b
@@ -316,7 +316,7 @@ If string variables are being compared, the comparison is case-insensitive.
 * Greater-than (`>`) returns true if the right expression's value is larger then the left expression's value.
 * Less-than or equal to (`<=`) returns true if the right expression's value is smaller than or equal to the left expression's value.
 * Greater-than or equal to (`>=`) returns true if the right expression's value is larger than or equal to the left expression's value.
-##### Examples:
+###### Examples:
 ```papyrus
 ; i will get true if a is greater then b
 i = a > b
@@ -335,7 +335,7 @@ i = a == b
 Assignment operators assign the value from the right [[[Expression|Papyrus#expressions]] to the [[Variable|Papyrus-Types#variables]] (or [[Property|Papyrus-Types#properties]]) from the left expression.
 If the equal sign starts with one of the math operators, then the right expression's value will be added to the current value of the left expression, and then assigned to the left expression.
 Note that if the left expression is a property, then both the property's get and set functions will be called.
-##### Examples:
+###### Examples:
 ```papyrus
 ; assign 10 to i
 i = 10
@@ -352,7 +352,7 @@ i += 1
 as
 ```
 The [[Casting|Papyrus-Types#casting]] operator attempts to cast the value from the left [[Expression|Papyrus#expressions]] to the type to the right of it, and returns the resulting value.
-##### Examples:
+###### Examples:
 ```papyrus
 ; cast a to a float and assign it to i
 i = a as float
@@ -368,7 +368,7 @@ The [[Casting|Papyrus-Types#casting]] operator checks to see if the value from t
 If the type is a base type, like int, bool, or float, the check is strict and will only return true if the type exactly matches (a float is not an int, for example).
 If the type is an object type, then the check is loose and will return true if the object would be successfully cast to the type (an ObjectReference is a Form).
 
-##### Examples:
+###### Examples:
 ```papyrus
 ; check to see if myObject is an ObjectReference
 if myObject is ObjectReference
@@ -392,7 +392,7 @@ If a value is not given to it, it starts with the standard [[Default Value|Papyr
 A variable defined inside a function does not conflict with a variable defined in another function.
 A variable defined in an if or while block will not conflict with a variable defined in another if or while block that is not a child or a parent of the block that defined it.
 
-##### Examples
+###### Examples
 ```papyrus
 ; Create an integer variable named var that starts with the default value of 0
 int var
@@ -416,7 +416,7 @@ float seconds = CurrentTimeInMinutes() * 60.0f
 An assignment statement calculates the results of the expression to the left of the assignment operator, and variable referred to by the l-value,
 and either assigns the result to the l-value, or modifies the l-value by the result.
 
-##### Examples
+###### Examples
 ```papyrus
 ; Assign 5 to x
 x = 5
@@ -436,7 +436,7 @@ If the function has no return type, then just use a return statement with no exp
 If a function with a return type exits without a return statement, then None will be return
 (and a warning printed by the game if None is not allowed to be assigned to the return type)
 
-##### Examples
+###### Examples
 ```papyrus
 ; Assuming the return type is int, return the value to the caller
 Return 5
@@ -463,7 +463,7 @@ an "elseif", "else", or "endif". If the expression's result is false, then it ju
 it hits an "else" (which then runs its statements) or an "endif". At each "elseif" encountered, it will check the expression and, if true,
 run the statements under it and if false, will jump to the next "elseif", "else", or "endIf".
 
-##### Examples
+###### Examples
 ```papyrus
 ; If value is true, will set x to 1, otherwise it will do nothing
 if value
@@ -497,7 +497,7 @@ endIf
 ```
 The while statement is a loop and will repeatedly execute the statements inside it until the expression is false.
 
-##### Examples
+###### Examples
 ```papyrus
 ; Loop until x is 10
 x = 0
@@ -528,7 +528,7 @@ The basic expression is an arrangement of [[Operators|Papyrus#operators]], [[Fun
  chained together in such a way to do some work.
 These operations follow the [[Rules of Precedence|Papyrus#operator-precedence]] to determine which gets executed first.
 
-#### Examples
+##### Examples
 ```papyrus
 ; Add 2 to the value of 4 times 10 (result is 42)
 2 + 4 * 10
