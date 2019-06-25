@@ -73,14 +73,14 @@ See [[what VS Code has to offer|Questions#what-does-vs-code-offer-out-of-the-box
 
 # What do I need to have in order to use this?
 1. Have a supported game installed.
-2. Have the [[Creation Kit|Glossary#creation-kit]] installed and `Base` scripts extracted.
+2. Have the [[Creation Kit]] installed and `Base` scripts extracted.
 3. Have VS Code and the *Papyrus Language* extension installed.
 4. **Optionally** have xSE installed for debugger support.
 
 
 # How do I get set up with the Papyrus Language extension?
 Once the prerequisites are installed all configurations will attempt to setup automatically.
-The `[Papyrus]` section of the [[Creation Kit|Glossary#creation-kit]] `*.ini` contain some common configurations.
+The `[Papyrus]` section of the [[Creation Kit]] `*.ini` contain some common configurations.
 
 
 # How do I report an issue with the Papyrus Language extension?

@@ -454,7 +454,7 @@ endStruct
 To create a struct, use the "new" keyword, followed by the type.
 The initial value of each variable in the struct will be the default value specified for each member in the struct definition.
 
-If you make a struct property, then the [[Creation Kit|Glossary#creation-kit]] will create and set up the struct for you if the CK user gives it a value.
+If you make a struct property, then the [[Creation Kit]] will create and set up the struct for you if the CK user gives it a value.
 Note that this cannot appear in the script outside of a function.
 
 ### Examples
@@ -530,7 +530,7 @@ MyObject[]
 ```
 To create an array, use the "new" keyword, followed by the type and size. The Size is denoted by the integer between the two square brackets, but that number may come from an expression or variable.
 The initial value of each element will be the [[Default Value Reference|default value]] for the type.
-If you make an array property, then the [[Creation Kit|Glossary#creation-kit]] will determine the size of the array by how many elements are put into it.
+If you make an array property, then the [[Creation Kit]] will determine the size of the array by how many elements are put into it.
 Note that this cannot appear in the script outside of a function.
 ### Examples
 ```papyrus

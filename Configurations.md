@@ -1,10 +1,10 @@
 The extension will attempt to automatically detect your game installation directories by reading the windows registry.
 This may also be changed with the `installPath` setting.
 
-By default, the global Papyrus configurations will be read from the [[Creation Kit|Glossary#creation-kit]]'s initialization file (ini).
-These [[Creation Kit|Glossary#creation-kit]] ini settings will be used unless otherwise provided with a Papyrus Project file (ppj).
+By default, the global Papyrus configurations will be read from the [[Creation Kit]]'s initialization file (ini).
+These [[Creation Kit]] ini settings will be used unless otherwise provided with a Papyrus Project file (ppj).
 
-The extension will use Papyrus configurations added to the [[Creation Kit|Glossary#creation-kit]]'s ini files.
+The extension will use Papyrus configurations added to the [[Creation Kit]]'s ini files.
 Read more about the Papyrus ini settings for [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=INI_Settings_(Papyrus)) and [Skyrim](https://www.creationkit.com/index.php?title=INI_Settings_(Papyrus)) on the Creation Kit website.
 
 The following settings and configurations are supported for each game.
@@ -40,7 +40,7 @@ The Skyrim install directory to use.
 
 ***
 #### `papyrus.skyrim.creationKitIniFiles`
-The [[Creation Kit|Glossary#creation-kit]] initialization files to use.
+The [[Creation Kit]] initialization files to use.
 * **Default:** `SkyrimEditor.ini`
 
 
@@ -71,7 +71,7 @@ The Skyrim SE install directory to use.
 
 ***
 #### `papyrus.skyrimSpecialEdition.creationKitIniFiles`
-The [[Creation Kit|Glossary#creation-kit]] initialization files to use.
+The [[Creation Kit]] initialization files to use.
 * **Default:** `CreationKit.ini`, `CreationKitCustom.ini`
 
 ***
@@ -118,7 +118,7 @@ The Fallout 4 install directory to use.
 
 ***
 ###### `papyrus.fallout4.creationKitIniFiles`
-The [[Creation Kit|Glossary#creation-kit]] initialization files to use.
+The [[Creation Kit]] initialization files to use.
 * **Default:** `CreationKit.ini`, `CreationKitCustom.ini`
 
 ***
