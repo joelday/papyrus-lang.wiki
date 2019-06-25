@@ -1,12 +1,13 @@
 <img src="media/creation-kit-logo.png" height="100" align="left">
 
-The Creation Kit is the official tooling by Bethesda Game Studios for working with [[Data File]]s.
+The Creation Kit is the official tooling by Bethesda Game Studios for working with [[Data File|Game#data-file]]s.
 This editor was the same tool used by Bethesda Game Studios to create Skyrim, Fallout 4, and their respective downloadable content.
 
 Due to the Creation Engine's modular nature, mod authors may take advantage to create their own content.
-Such content as new [[Quests|Glossary#quest]], [[Actors|Glossary#actor]], [[Weapons|Glossary#weapon]], [[Armors|Glossary#armor]], and everything else a [[Data File]] contains.
+Such content as new [[Quests|Glossary#quest]], [[Actors|Glossary#actor]], [[Weapons|Glossary#weapon]], [[Armors|Glossary#armor]], and everything else a [[Data File|Game#data-file]] contains.
 
-The Creation Kit is free to anyone with a PC copy of Fallout 4 and a [Bethesda.net](https://bethesda.net) account.
+The Creation Kit is free to anyone with a [Bethesda.net](https://bethesda.net) account and a PC copy of Skyrim or Fallout 4.
+
 
 #### Table of Contents
 * [[About|Creation Kit#about]]
@@ -99,14 +100,13 @@ Uploading mods to Bethesda.net requires a *Steam-linked* [Bethesda.net account](
 See the [developer post](https://bethesda.net/community/topic/151/uploading-mods-to-bethesda-net-requires-steam-linked-bethesda-net-account) for more details.
 
 
-# Skyrim
 
-###### Defaults
-* `...\steam\steamapps\common\Skyrim\low.ini`
-* `...\steam\steamapps\common\Skyrim\medium.ini`
-* `...\steam\steamapps\common\Skyrim\high.ini`
-* `...\steam\steamapps\common\Skyrim\VeryHigh.ini`
-* `...\steam\steamapps\common\Skyrim\Skyrim_default.ini`
+# Settings
+All application settings for the **Creation Kit**.
+
+
+
+
 
 ###### Used by Skyrim
 On some computers the "My Documents" path may be `...\Documents\My Games\Skyrim\...`.
