@@ -74,8 +74,8 @@ Keywords are *case-insensitive*, and you may not have an [[Identifier|Papyrus#id
 ```
 <identifier> ::= (<letter> | '_') (<letter> | <digit> | '_')*
 ```
-An identifier is simply a name in Papyrus that refers to a [[Variable|Papyrus-Types#variables]], [[Function Reference|function]],
-[[Script File Structure|script]], or [[Property Reference|property]].
+An identifier is simply a name in Papyrus that refers to a [[Variable|Papyrus-Types#variables]], [[Function|Papyrus-Scripts#functions]],
+[[Script|Papyrus-Scripts#file]], or [[Property|Papyrus-Types#properties]].
 A valid identifier consists of a letter or underscore, optionally followed by several other letters, digits, or underscores.
 
 #### Examples
@@ -143,8 +143,8 @@ Operator precedence is listed in the following table, from highest to lowest.
 ```
 ()
 ```
-Parenthesis, when surrounding an [[Expression Reference|expression]], will cause that expression to be evaluated before any operators outside of the parenthesis.
-When following a [[Function Reference|function]] name, they denote the parameter list for the function.
+Parenthesis, when surrounding an [[Expression|Papyrus#expressions]], will cause that expression to be evaluated before any operators outside of the parenthesis.
+When following a [[Function|Papyrus-Scripts#functions]] name, they denote the parameter list for the function.
 ##### Examples:
 ```papyrus
 ; i will get the value of 9
@@ -161,7 +161,8 @@ MyFunction(10)
 ```
 []
 ```
-Square brackets are used for [[Array Reference|arrays]]. Either for accessing a specific array element, denoting the size of an array for a new one, or for denoting that a type is an array type.
+Square brackets are used for [[Array|Papyrus-Types#arrays]].
+Either for accessing a specific array element, denoting the size of an array for a new one, or for denoting that a type is an array type.
 ##### Examples:
 ```papyrus
 ; i whatever is in element 0 of the array
@@ -178,7 +179,7 @@ int[] myArray = new int[10]
 ```
 ,
 ```
-The comma operator separates parameters in a [[Function Reference|function]] definition, or a function call.
+The comma operator separates parameters in a [[Function|Papyrus-Scripts#functions]] definition, or a function call.
 ##### Examples:
 ```papyrus
 ; call the function MyFunction with a parameter of 10 and 20
@@ -191,9 +192,9 @@ MyFunction(10, 20)
 ```
 + - * / %
 ```
-Math operators perform some sort of operation on the two [[Expression Reference|expressions]] it sits between.
+Math operators perform some sort of operation on the two [[Expressions|Papyrus#expressions] it sits between.
 Papyrus supports assignment, addition, subtraction, multiplication, division, and integer modulus.
-The minus sign is also used for negation (also known as unary minus).
+The minus sign is also used for negation. Also known as unary minus.
 The addition operator can also be used to concatenate ('paste together') strings.
 ##### Examples:
 ```papyrus
@@ -213,14 +214,12 @@ i = "Hello " + "World"
 In the past, there was concern about the correctness of the [modulo](https://en.wikipedia.org/wiki/Modulo_operation) (`%`) operator when applied to negative integers such as -2,147,483,647 (`0x80000001`).
 Those concerns were unfounded.
 
-''The modulo operator produces correct results in all cases'', but it must be understood that the result will have the sign of
-the dividend in Papyrus (as in Java and many other languages), therefore `3 % 2 == 1` and `-3 % 2 == -1`.
+*The modulo operator produces correct results in all cases*, but it must be understood that the result will have the sign of the dividend in Papyrus (as in Java and many other languages), therefore `3 % 2 == 1` and `-3 % 2 == -1`.
 
-A specific case of concern was the calculation necessary to isolate the low-order 3 bytes (6 nibbles, or 24 bits) of an integer,
-which requires a modulo operation with a divisor of 2^24 (AKA `0x01000000` or 16,777,216). When that modulo operation is applied to dividends in
-the range -2,147,483,647 (`0x80000001`) to -1 (`0xFFFFFFFF`), inclusive, the results correctly range from -16,777,215 (`0xFF000001`) to -1 (`0xFFFFFFFF`).
-However, the goal of isolating the low-order 3 bytes of the integer (performing an operation equivalent to a bit-wise AND with `0x00FFFFFF`) is ''not'' met
-in those cases. In order to meet that goal, negative values must be handled specially.
+A specific case of concern was the calculation necessary to isolate the low-order 3 bytes (6 nibbles, or 24 bits) of an integer, which requires a modulo operation with a divisor of 2^24 (AKA `0x01000000` or 16,777,216).
+When that modulo operation is applied to dividends in the range -2,147,483,647 (`0x80000001`) to -1 (`0xFFFFFFFF`), inclusive, the results correctly range from -16,777,215 (`0xFF000001`) to -1 (`0xFFFFFFFF`).
+However, the goal of isolating the low-order 3 bytes of the integer (performing an operation equivalent to a bit-wise AND with `0x00FFFFFF`) is **not** met in those cases.
+In order to meet that goal, negative values must be handled specially.
 
 **Example**
 ```papyrus
@@ -257,8 +256,8 @@ EndFunction
 ```
 .
 ```
-The dot operator goes after a variable name to let you call [[Function Reference|functions]] on it,
-or to access [[Property Reference|properties]] or [[Struct Reference#Struct Members|struct members]].
+The dot operator goes after a variable name to let you call [[Functions|Papyrus-Scripts#functions]] on it,
+or to access [[Properties|Papyrus-Types#properties]] or [[Struct Members|Papyrus-Types#struct-members]].
 ##### Examples:
 ```papyrus
 ; Call the function on the variable
@@ -275,7 +274,7 @@ myVariable.MyProperty = 10
 ```
 ""
 ```
-Double quotes surround a [[Literals Reference#String Literals|string literal]].
+Double quotes surround a [[string literal|Papyrus-Types#string-literals]].
 ##### Examples:
 ```papyrus
 ; A basic hello world string
@@ -288,7 +287,7 @@ hello = "Hello World!"
 ```
 ! || &&
 ```
-Logical operators evaluate to true or false values, based on their [[Expression Reference|expressions]].
+Logical operators evaluate to true or false values, based on their [[Expressions|Papyrus#expressions]].
 * The NOT operator (`!`) will be true if its single expression (to the left of the operator) is false, and false if it is true.
 * The OR operator (`||`) will be true if one of the expressions to its left and right are true, and will short-circuit if the left expression is true (it will not evaluate the right expression at all).
 * The AND operator (`&&`) will be true if both of the expressions to its left and right are true, and will short-circuit if the left expression is false (it will not evaluate the right expression at all).
@@ -308,7 +307,7 @@ i = !a
 ```
 == != < > <= >=
 ```
-The comparison operators compare both [[Expression Reference|expressions]] to their left and right, and return a boolean value based on the operator used.
+The comparison operators compare both [[Expressions|Papyrus#expressions]] to their left and right, and return a boolean value based on the operator used.
 If floating-point values are being compared, a tiny epsilon value is accounted for to counteract floating-point error.
 If string variables are being compared, the comparison is case-insensitive.
 * Equality (`==`) returns true if both expressions have equal values.
@@ -333,7 +332,7 @@ i = a == b
 ```
 = += -= *= /= %=
 ```
-Assignment operators assign the value from the right [[Expression Reference|expression]] to the [[Variable|Papyrus-Types#variables]] (or [[Property Reference|property]]) from the left expression.
+Assignment operators assign the value from the right [[[Expression|Papyrus#expressions]] to the [[Variable|Papyrus-Types#variables]] (or [[Property|Papyrus-Types#properties]]) from the left expression.
 If the equal sign starts with one of the math operators, then the right expression's value will be added to the current value of the left expression, and then assigned to the left expression.
 Note that if the left expression is a property, then both the property's get and set functions will be called.
 ##### Examples:
@@ -352,7 +351,7 @@ i += 1
 ```
 as
 ```
-The [[Cast Reference|cast]] operator attempts to cast the value from the left [[Expression Reference|expression]] to the type to the right of it, and returns the resulting value.
+The [[Casting|Papyrus-Types#casting]] operator attempts to cast the value from the left [[Expression|Papyrus#expressions]] to the type to the right of it, and returns the resulting value.
 ##### Examples:
 ```papyrus
 ; cast a to a float and assign it to i
@@ -365,7 +364,7 @@ i = a as float
 ```
 is
 ```
-The [[Cast Reference|type check]] operator checks to see if the value from the left [[Expression Reference|expression]] is the type specified to the right of it, and returns true or false.
+The [[Casting|Papyrus-Types#casting]] operator checks to see if the value from the left [[Expression|Papyrus#expressions]] is the type specified to the right of it, and returns true or false.
 If the type is a base type, like int, bool, or float, the check is strict and will only return true if the type exactly matches (a float is not an int, for example).
 If the type is an object type, then the check is loose and will return true if the object would be successfully cast to the type (an ObjectReference is a Form).
 
@@ -380,7 +379,7 @@ endIf
 
 
 # Statements
-A statement is an arrangement of [[Expression Reference|expressions]] used to perform work (and may just be a simple expression).
+A statement is an arrangement of [[Expressions|Papyrus#expressions]] used to perform work (and may just be a simple expression).
 There are also some more complicated statements like "if" and "while".
 
 ### Define Statement
@@ -388,8 +387,8 @@ There are also some more complicated statements like "if" and "while".
 <define statement> ::= <type> <identifier> ['=' <expression>]
 ```
 
-A define statement defines a single [[Variable Reference|variable]] and, optionally, initializes it to a value.
-If a value is not given to it, it starts with the standard [[Default Value Reference|default value]].
+A define statement defines a single [[Variable|Papyrus-Types#variables]] and, optionally, initializes it to a value.
+If a value is not given to it, it starts with the standard [[Default Value|Papyrus-Types#default-values]].
 A variable defined inside a function does not conflict with a variable defined in another function.
 A variable defined in an if or while block will not conflict with a variable defined in another if or while block that is not a child or a parent of the block that defined it.
 
@@ -525,8 +524,9 @@ endWhile
 <array func or id> ::= <func or id> ['[' <expression> ']']
 <func or id>       ::= <function call> | <scriptType> | 'length'
 ```
-The basic expression is an arrangement of [[Operator Reference|operators]], [[Function Reference|function calls]], and [[Variable Reference|variables]] chained together in such a way to do some work.
-These operations follow the [[Operator Reference#Operator Precedence|rules of precedence]] to determine which gets executed first.
+The basic expression is an arrangement of [[Operators|Papyrus#operators]], [[Function|Papyrus-Scripts#functions]] calls, and [[Variables|Papyrus-Types#variables]]
+ chained together in such a way to do some work.
+These operations follow the [[Rules of Precedence|Papyrus#operator-precedence]] to determine which gets executed first.
 
 #### Examples
 ```papyrus
