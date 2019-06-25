@@ -75,7 +75,7 @@ Keywords are *case-insensitive*, and you may not have an [[Identifier|Papyrus#id
 <identifier> ::= (<letter> | '_') (<letter> | <digit> | '_')*
 ```
 An identifier is simply a name in Papyrus that refers to a [[Variable|Papyrus-Types#variables]], [[Function|Papyrus-Scripts#functions]],
-[[Script Specification|Papyrus-Scripts#specification]], or [[Property|Papyrus-Types#properties]].
+[[Script|Papyrus-Scripts#specification]], or [[Property|Papyrus-Types#properties]].
 A valid identifier consists of a letter or underscore, optionally followed by several other letters, digits, or underscores.
 
 #### Examples
