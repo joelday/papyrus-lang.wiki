@@ -1,7 +1,7 @@
 ##### Table of Contents
 * [[Reference Notation|Papyrus#reference-notation]]
 * [[Naming Conventions|Papyrus#naming-conventions]]
-* [[Keywords|Papyrus#keywords]]
+* [[Keywords|Papyrus#language-keywords]]
 * [[Identifiers|Papyrus#identifiers]]
 * [[Operators|Papyrus#operators]]
 * [[Statements|Papyrus#statements]]
@@ -52,7 +52,7 @@ In this case the notation `ak` from `akActionRef` indicates the variable is a "F
 * Read-only properties are usually ALL_CAPS_WITH_UNDERSCORE.
 
 
-# Keywords
+# Language Keywords
 The following words are Papyrus keywords.
 Keywords are *case-insensitive*, and you may not have an [[Identifier|Papyrus#identifiers]] that matches them.
 
@@ -75,7 +75,7 @@ Keywords are *case-insensitive*, and you may not have an [[Identifier|Papyrus#id
 <identifier> ::= (<letter> | '_') (<letter> | <digit> | '_')*
 ```
 An identifier is simply a name in Papyrus that refers to a [[Variable|Papyrus-Types#variables]], [[Function|Papyrus-Scripts#functions]],
-[[Script|Papyrus-Scripts#file]], or [[Property|Papyrus-Types#properties]].
+[[Script Specification|Papyrus-Scripts#specification]], or [[Property|Papyrus-Types#properties]].
 A valid identifier consists of a letter or underscore, optionally followed by several other letters, digits, or underscores.
 
 #### Examples

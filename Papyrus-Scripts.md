@@ -1,5 +1,5 @@
 ##### Table of Contents
-* [[File|Papyrus-Scripts#file]]
+* [[Specification|Papyrus-Scripts#specification]]
 * [[Flags|Papyrus-Scripts#flags]]
 * [[Functions|Papyrus-Scripts#functions]]
 * [[Events|Papyrus-Scripts#events]]
@@ -13,10 +13,10 @@
   property definition>|<group definition>|<state definition>|
   <function definition>|<event definition>)*
 ```
-A Papyrus script is a text file with the extension ".psc" that consists of a header line at the beginning of the file, followed by
-a collection of imports, [[Variables|Papyrus-Types#variables]], [[Struct Reference|structs]], [[Property Reference|properties]],
-[[Group Reference|groups]], [[State Reference|states]], [[Function Reference|functions]], [[Events Reference|events]], and
-[[Events Reference#Creating a Custom Event|custom event definitions]].
+A Papyrus script is a text file with the extension "`.psc`" that consists of a header line at the beginning of the file, followed by
+a collection of imports, [[Variables|Papyrus-Types#variables]], [[Structs|Papyrus-Types#structures]], [[Properties|Papyrus-Types#properties]],
+[[Property Groups|Papyrus-Types#property-groups]], [[States|Papyrus-Scripts#states]], [[Functions|Papyrus-Scripts#functions]], [[Events|Papyrus-Scripts#events]], and
+[[Custom Event|Papyrus-Scripts#custom-event-header]] definitions.
 The order of these elements is not important as long as the header line is the first non-comment line in the file.
 
 ## Header Line
@@ -24,20 +24,22 @@ The order of these elements is not important as long as the header line is the f
 <Header Line> ::= 'ScriptName' <identifier> ['extends' <identifier>] ['Native'] (<flags>)*
 ```
 
-The header line of the script consists of the [[Keyword Reference|keyword]] "ScriptName" followed by the [[Identifier|Papyrus#identifiers]] of the script (which must match the name of the file).
+The header line of the script consists of the [[Language Keyword|Papyrus#language-keywords]] `ScriptName` followed by the [[Identifier|Papyrus#identifiers]] of the script.
+The `ScriptName` identifier must match the name of the script file.
 
-If the script extends another script, then the name of the script is followed by the "Extends" [[Keyword Reference|keyword]] and the name of the script it extends.
-And finally, by any [[Flag Reference|flags]].
+If the script extends another script, then the name of the script is followed by the `Extends` [[Language Keyword|Papyrus#language-keywords]] and the name of the script it extends.
+And finally, by any [[Flags|Papyrus-Scripts#flags]].
 
-Scripts can be specified as 'native' by adding the "Native" keyword to the scriptname line.
+Scripts can be specified as *native* by adding the `Native` keyword to the script name line.
 This signals that the object is defined as a native object in game, allows the script to define new events, define native functions, and does not allow it to contain any variables or auto properties.
 
-Scripts can be specified as 'const' by adding the "Const" keyword to the scriptname line.
-This signals that the object does not contain any data and the game can throw it away at will. Const scripts may not contain any non-const auto properties, states, or any variables.
+Scripts can be specified as *constant* by adding the `Const` keyword to the script name line.
+This signals that the object does not contain any data and the game can throw it away at will.
+`Const` scripts may not contain any non-constant auto properties, states, or any variables.
 They may also not be stored in object-level variables.
 
-Scripts can be specified as 'debug only' by adding the "DebugOnly" keyword to the scriptname
-line. This signals that all functions defined by this script are only for use in debug scripts and they will be removed from release scripts.
+Scripts can be specified as *debug only* by adding the `DebugOnly` keyword to the script name line.
+This signals that all functions defined by this script are only for use in debug scripts and they will be removed from release scripts.
 
 ### Script Extension
 Extending another script will let you override its functions and events to do something different, or add additional functionality while keeping the functionality of the older script.
@@ -54,8 +56,8 @@ ScriptName HiddenScript Extends ParentScript Hidden
 
 ## Contents
 The rest of the file, after the header, consists of imports, [[Variables|Papyrus-Types#variables]],
-[[Events Reference#Creating a Custom Event|custom event definitions]], [[Property Reference|properties]], [[Group Reference|groups]],
-[[State Reference|states]], [[Function Reference|functions]], and [[Events Reference|events]] in any order.
+[[Custom Events|Papyrus-Scripts#custom-event-header]], [[Properties|Papyrus-Types#properties]], [[Property Groups|Papyrus-Types#property-groups]],
+[[States|Papyrus-Scripts#states]], [[Functions|Papyrus-Scripts#functions]], and [[Event|Papyrus-Scripts#events]] in any order.
 You do not have to define script variables, custom events, properties, functions, states, and events before you use them in the script.
 Variables in functions and events, however, must be defined before use.
 
@@ -103,8 +105,8 @@ MyStruct Property MyProp Auto
 
 ## Whitespace
 Whitespace in Papyrus is unimportant, with the exception of line terminators which are explained below.
-Whitespace may be inserted anywhere as long as it doesn't split up a [[Keyword Reference|keyword]],
-[[Operator Reference|operator]], [[Literals Reference|literal]] or similar.
+Whitespace may be inserted anywhere as long as it doesn't split up a [[Language Keyword|Papyrus#language-keywords]],
+[[Operator|Papyrus#operators]], [[Literal|Papyrus-Types#literals]] or similar.
 ### Examples
 ```papyrus
 ; Valid use of white space (if perhaps not as readable)
@@ -121,7 +123,7 @@ x = = 1
 
 ## Line Terminators
 Papyrus scripts are delineated into lines which determine where one statement ends and another begins.
-However, if you have a particularly long statement that you want to put on multiple lines, then you can add a "\" character to the end of the line and continue it on the next line.
+However, if you have a particularly long statement that you want to put on multiple lines, then you can add a "`\`" character to the end of the line and continue it on the next line.
 Slash characters inside comments are ignored (because everything in a comment is ignored), but you can put a comment after the slash if you wish
 ### Examples
 ```papyrus
@@ -188,7 +190,7 @@ int Property MyProperty Auto
 
 
 # Flags
-Flags are words that can be applied to a [[Script File Structure|script]] itself, [[Property Reference|properties]], [[Variables|Papyrus-Types#variables]], or [[Function Reference|functions]].
+Flags are words that can be applied to a [[Script Specification|Papyrus-Scripts#specification]] itself, [[Properties|Papyrus-Types#properties]], [[Variables|Papyrus-Types#variables]], or [[[Functions|Papyrus-Scripts#functions]].
 The flags may change how something compiles and provide additional information to the game or [[Creation Kit]].
 ## Script Flags
 * **Conditional:** Flags this script as viewable by the condition system. The [[Creation Kit]] will not let you attach more then one conditional script to the same object.
@@ -226,7 +228,7 @@ Functions are units of work that are larger then a single expression, and may ta
                [<function block>
                'endFunction']
 ```
-Function headers must always be followed by a block and an "EndFunction" [[Keyword Reference|keyword]], unless they are native functions (which are exposed by the game).
+Function headers must always be followed by a block and an "`EndFunction`" [[Language Keyword|Papyrus#language-keywords]], unless they are native functions (which are exposed by the game).
 
 ### Function Header
 ```
@@ -238,14 +240,14 @@ The [[Identifier|Papyrus#identifiers]] used to name the function cannot conflict
 If the identifier matches a function in the parent script, then the return type and parameters much match
 the parent script's version of the function - and the function will override the parent's function.
 
-The "Global" flag indicates a function that does not actually run on an in-game object, and has no "Self" variable.
-The "Native" flag indicates a function that does not have a function body, because the function is implemented by the game itself.
+The "`Global`" flag indicates a function that does not actually run on an in-game object, and has no "`Self`" variable.
+The "`Native`" flag indicates a function that does not have a function body, because the function is implemented by the game itself.
 If you add the native flag to a function the game does not expose, the compiler won't complain, but the game will error at you.
 The same flag cannot be specified more then once.
 
 * Native functions may not be defined in non-native scripts
-* Debug-only functions may be defined by adding "DebugOnly" to the end of the function definition line. Any calls to these functions will be removed in release script builds.
-* Beta-only functions may be defined by adding "BetaOnly" to the end of the function definition line. Any calls to these functions will be removed in final script builds.
+* Debug-only functions may be defined by adding "`DebugOnly`" to the end of the function definition line. Any calls to these functions will be removed in release script builds.
+* Beta-only functions may be defined by adding "`BetaOnly`" to the end of the function definition line. Any calls to these functions will be removed in final script builds.
 
 ### Parameters
 ```
@@ -269,7 +271,7 @@ The compiler will then check the value against some part of the type passed as t
 ```
 <function block> ::= <statement>*
 ```
-The function block contains zero or more [[Statement Reference|statements]].
+The function block contains zero or more [[Statements|Papyrus#statements]].
 This performs the actual work of the function.
 
 ### Examples
@@ -349,8 +351,8 @@ MyMod:Utility.MyGlobal()
 
 
 # Events
-Events are special [[Function Reference|functions]] that the game will call when something happens.
-Note that simply defining an event won't make the game call it, you must follow the name and argument list of an event that the game [[Category:Events|already sends you]]
+Events are special [[Functions|Papyrus-Scripts#functions]] that the game will call when something happens.
+Note that simply defining an event won't make the game call it, you must follow the name and argument list of an event that the game [Category:Events|already sends you](x)
 
 New events may not be defined in non-native objects to avoid typos being recognized as new events.
 
@@ -360,13 +362,13 @@ New events may not be defined in non-native objects to avoid typos being recogni
             [<function block>
             'endEvent']
 ```
-Function headers must always be followed by a standard [[Function Reference#Function Block|function block]] and "EndEvent", unless they are native (which are handled by the game).
+Function headers must always be followed by a standard [[Function Block|Papyrus-Scripts#function-block]] and "`EndEvent`", unless they are native (which are handled by the game).
 
 ### Event Header
 ```
 <event header> ::= 'Event' <identifier> '(' [<parameters>] ')' ['Native'] <flags>*
 ```
-The event header is identical to the [[Function Reference#Function Header|function header]], but does not allow for return types or allow for the "Global" flag.
+The event header is identical to the [[Function Header|Papyrus-Scripts#function-header]], but does not allow for return types or allow for the "`Global`" flag.
 
 ### Remote Event Header
 ```
@@ -380,15 +382,15 @@ In other words, the object type must be the least-derived type that contains the
 ```
 <custom event header> ::= 'Event' <object type> '.' <identifier> '(' <sender parameter> ',' <args parameter> ')' ['Native'] <flags>*
 ```
-The sender parameter must be the same type as the type specified in the event name, and must be followed by an arguments parameter of type "Var[]".
+The sender parameter must be the same type as the type specified in the event name, and must be followed by an arguments parameter of type "`var[]`".
 The [[Identifier|Papyrus#identifiers]] must be the name of the custom event defined in the object type.
 
 ### Parameters
-The parameters are identical to the [[Function Reference#Parameters|function parameter list]], but should match the data that the game will send to the event.
+The parameters are identical to the [[function parameter list|Papyrus-Scripts#parameters]], but should match the data that the game will send to the event.
 
 ### Examples
+A simple activate event handler
 ```papyrus
-; A simple activate event handler
 Event OnActivate(ObjectReference akActivator)
   PlayAnimation("CoolStuff")
 endEvent
@@ -426,13 +428,13 @@ CustomEvent MyCustomEvent
 Event special variables are identical to a non-global [[Function Reference#Special Variables|function's]].
 
 ## Calling Events
-Calling events is identical to calling a [[Function Reference#Calling Functions|function]].
+Calling events is identical to calling a [[Function|Papyrus-Scripts#functions]].
 Remote and custom events may not be directly called. Directly calling an event will not trigger remote events on other scripts.
 
 
 
 # States
-A "state" is a mode that a script can be put in which will cause different versions of [[Function Reference|functions]] or [[Events Reference|events]] to be called.
+A "state" is a mode that a script can be put in which will cause different versions of [[Functions|Papyrus-Scripts#functions]] or [[Events|Papyrus-Scripts#events]] to be called.
 
 ## State Definition
 ```
@@ -440,11 +442,11 @@ A "state" is a mode that a script can be put in which will cause different versi
               <function or event>*
             'EndState'
 ```
-A state is defined by using the "State" [[Keyword Reference|keyword]] (optionally prefixed with "Auto"), followed by the [[Identifier|Papyrus#identifiers]] that represents the state.
-It then contains zero or more functions or events, and ends with the "EndState" keyword.
+A state is defined by using the "`State`" [[Language Keyword|Papyrus#language-keywords]] (optionally prefixed with "`Auto`"), followed by the [[Identifier|Papyrus#identifiers]] that represents the state.
+It then contains zero or more functions or events, and ends with the "`EndState`" keyword.
 
 ## Auto States
-By prefixing the state with "Auto" the script will start in that state (And no [[OnBeginState]] will be sent).
+By prefixing the state with "`Auto`" the script will start in that state (And no [[OnBeginState]] will be sent).
 Only one state may be auto in a script.
 A child script's auto state takes precedence over a parent's, but if the child has no auto state, the parent's will be used.
 
@@ -460,14 +462,15 @@ The state does not have to exist on the destination script.
 To switch to the empty state, pass in the empty string.
 
 ## Getting Current State
-To get the current state, call [[GetState - All Scripts|GetState]]. It will return the current state name as a string.
+To get the current state, call [[GetState - All Scripts|GetState]].
+It will return the current state name as a string.
 
 ## How States Affect Functions And Events
-The function or event that is picked to run is determined by the following algorithm:
-* Check current script's state for the function
-* Check parent script's state for the function
-* Check current script's empty state for the function
-* Check parent script's state for the function
+The function or event that is picked to run is determined by the following algorithm.
+* Check current script's state for the function.
+* Check parent script's state for the function.
+* Check current script's empty state for the function.
+* Check parent script's state for the function.
 
 ## Examples
 ```papyrus
