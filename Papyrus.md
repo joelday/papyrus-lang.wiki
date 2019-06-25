@@ -327,11 +327,11 @@ If string variables are being compared, the comparison is case-insensitive.
 * Greater-than or equal to (`>=`) returns true if the right expression's value is larger than or equal to the left expression's value.
 ###### Examples:
 ```papyrus
-; i will get true if a is greater then b
+; `i` will get true if a is greater then `b`.
 i = a > b
 ```
 ```papyrus
-; i will get true if a is equal to b
+; `i` will get true if a is equal to `b`.
 i = a == b
 ```
 
@@ -346,11 +346,11 @@ If the equal sign starts with one of the math operators, then the right expressi
 Note that if the left expression is a property, then both the property's get and set functions will be called.
 ###### Examples:
 ```papyrus
-; assign 10 to i
+; Assign 10 to `i`.
 i = 10
 ```
 ```papyrus
-; add 1 to the current value of i, and assign it to i
+; Add 1 to the current value of `i`, and assign it to `i`.
 i += 1
 ```
 
@@ -363,7 +363,7 @@ as
 The [[Casting|Papyrus-Types#casting]] operator attempts to cast the value from the left [[Expression|Papyrus#expressions]] to the type to the right of it, and returns the resulting value.
 ###### Examples:
 ```papyrus
-; cast a to a float and assign it to i
+; Cast a to a float and assign it to `i`.
 i = a as float
 ```
 
@@ -389,7 +389,7 @@ endIf
 
 # Statements
 A statement is an arrangement of [[Expressions|Papyrus#expressions]] used to perform work (and may just be a simple expression).
-There are also some more complicated statements like "`if`" and "`while`".
+There are also some more complicated statements like "`If`" and "`While`".
 
 ### Define Statement
 ```
@@ -447,13 +447,13 @@ A warning will also be printed by the game if `none` is not allowed to be assign
 
 ###### Examples
 ```papyrus
-; Assuming the return type is int, return the value to the caller
+; Assuming the return type is int, return the value to the caller.
 return 5
 ```
 ```papyrus
 ; Return immediately, returning nothing
 return
-x = 5 ; This never runs, because execution has exited this function
+x = 5 ; This never runs, because execution has exited this function.
 ```
 
 ### If Statement
@@ -467,19 +467,19 @@ x = 5 ; This never runs, because execution has exited this function
                    'EndIf'
 ```
 
-The if statement calculates its expression and, if the result is `true`, runs the statements underneath it until it runs into an "`ElseIf`", "`Else`", or "`EndIf`".
+The `If` statement calculates its expression and, if the result is `true`, runs the statements underneath it until it runs into an "`ElseIf`", "`Else`", or "`EndIf`".
 If the expression's result is `false`, then it jumps down the if, checking each "`ElseIf`" as well until it hits an "`Else`" (which then runs its statements) or an "`EndIf`".
 At each "`ElseIf`" encountered, it will check the expression and, if `true`, run the statements under it and if false, will jump to the next "`ElseIf`", "`Else`", or "`EndIf`".
 
 ###### Examples
 ```papyrus
-; If value is true, will set x to 1, otherwise it will do nothing.
+; If `value` is true, will set x to 1, otherwise it will do nothing.
 If (value)
   x = 1
 EndIf
 ```
 ```papyrus
-; If myCoolValue is 20, will set x to 5, otherwise it will set it to 10.
+; If `myCoolValue` is 20, will set x to 5, otherwise it will set it to 10.
 If (myCoolValue == 20)
   x = 5
 Else
@@ -487,8 +487,8 @@ Else
 EndIf
 ```
 ```papyrus
-; If the value is above 10 it will set x to 1,
-; if it is below 10 it will set x to -1, otherwise it will set x to 0.
+; If the `value` is above 10 it will set x to 1,
+; if it is below 10 it will set `x` to -1, otherwise it will set `x` to 0.
 If (value > 10)
   x = 1
 ElseIf (value < 10)
@@ -508,7 +508,7 @@ The while statement is a loop and will repeatedly execute the statements inside 
 
 ###### Examples
 ```papyrus
-; Loop until x is 10.
+; Loop until `x` is 10.
 x = 0
 While (x < 10)
   DoCoolStuff()
