@@ -4,6 +4,20 @@ If your question is not covered here then consider visiting the [Issue Tracker](
 
 See also the [frequently asked questions](https://code.visualstudio.com/docs/supporting/FAQ) page for VS Code.
 
+#### Table of Contents
+* [[Is VS Code free?|Questions#is-the-vs-code-editor-free]]
+* [[Is the extension free?|Questions#is-the-papyrus-language-extension-free]]
+* [[What are the benefits for users?|Questions#what-are-the-benefits-for-users]]
+* [[What are the benefits for mod authors?|Questions#what-are-the-benefits-for-mod-authors]]
+* [[How can this help me learn?|Questions#how-can-this-help-new-authors-learn-to-script]]
+* [[New to VS Code?|Questions#what-does-vs-code-offer-out-of-the-box]]
+* [[Already have an IDE?|Questions#i-already-have-an-ide-why-should-i-use-vs-code-with-the-papyrus-language-extension]]
+* [[What do I need to use this?|Questions#what-do-i-need-to-have-in-order-to-use-this]]
+* [[How do I get set up?|Questions#how-do-i-get-set-up-with-the-papyrus-language-extension]]
+* [[Reporting Issues?|Questions#how-do-i-report-an-issue-with-the-papyrus-language-extension]]
+* [[Requesting Features?|Questions#how-can-i-make-a-feature-request-or-ask-questions-about-the-papyrus-language-extension]]
+* [[Other Editors?|Questions#does-the-papyrus-language-extension-support-other-modern-ides]]
+
 
 # Is the VS Code editor free?
 Yes, VS Code is free for private or commercial use. See the [product license](https://code.visualstudio.com/license) for details.
