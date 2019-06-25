@@ -3,19 +3,18 @@ A glossary of terms used in these documents.
 ### **Command Line Interface (CLI)**
 A *command line interface (CLI)* is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines).
 Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common CLI.
-Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Command-line_interface).
+Read more about [Command Line Interfaces on Wikipedia](https://en.wikipedia.org/wiki/Command-line_interface).
 
 ### Language Server Protocol (LSP)
 The *Language Server Protocol (LSP)* is an open, JSON-RPC-based protocol for use between source code editors
 or [integrated development environments (IDEs)|Glossary#command-line-interface-cli] and servers that provide programming language-specific features.
 The goal of the protocol is to allow programming language support to be implemented and distributed independently of any given editor or IDE.
-
 Read more about [Language Server Protocol on Wikipedia](https://en.wikipedia.org/wiki/Language_Server_Protocol).
 
 ### **Integrated Development Environment (IDE)**
 An *integrated development environment (IDE)* is a software application that provides comprehensive facilities to computer programmers for software development.
 An IDE normally consists of at least a source code editor, build automation tools, and a debugger.
-Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Integrated_development_environment).
+Read more about [Integrated Development Environments on Wikipedia](https://en.wikipedia.org/wiki/Integrated_development_environment).
 
 ### **User Folder**
 The *user folder* is the default import for user created scripts.
