@@ -58,15 +58,15 @@ Keywords are *case-insensitive*, and you may not have an [[Identifier|Papyrus#id
 
 | Keywords      |                 |                   |             |            |
 | ------------- | --------------- | ----------------- | ----------- | ---------- |
-| `As`          | `Auto`          | `AutoReadOnly`    | `BetaOnly`  | `Bool`     |
+| `as`          | `Auto`          | `AutoReadOnly`    | `BetaOnly`  | `bool`     |
 | `Const`       | `CustomEvent`   | `CustomEventName` | `DebugOnly` | `Else`     |
 | `ElseIf`      | `EndEvent`      | `EndFunction`     | `EndGroup`  | `EndIf`    |
 | `EndProperty` | `EndState`      | `EndStruct`       | `EndWhile`  | `Event`    |
-| `Extends`     | `False`         | `Float`           | `Function`  | `Global`   |
-| `Group`       | `If`            | `Import`          | `Is`        | `Int`      |
-| `Length`      | `Native`        | `New`             | `None`      | `Property` |
-| `Return`      | `ScriptName`    | `ScriptEventName` | `State`     | `String`   |
-| `Struct`      | `StructVarName` | `True`            | `Var`       | `While`    |
+| `Extends`     | `False`         | `float`           | `Function`  | `Global`   |
+| `Group`       | `If`            | `Import`          | `is`        | `int`      |
+| `Length`      | `Native`        | `new`             | `none`      | `Property` |
+| `return`      | `ScriptName`    | `ScriptEventName` | `State`     | `string`   |
+| `Struct`      | `StructVarName` | `true`            | `var`       | `While`    |
 
 
 
