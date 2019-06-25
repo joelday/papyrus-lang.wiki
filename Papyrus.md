@@ -332,7 +332,7 @@ i = a == b
 ```
 = += -= *= /= %=
 ```
-Assignment operators assign the value from the right [[[Expression|Papyrus#expressions]] to the [[Variable|Papyrus-Types#variables]] (or [[Property|Papyrus-Types#properties]]) from the left expression.
+Assignment operators assign the value from the right [[Expression|Papyrus#expressions]] to the [[Variable|Papyrus-Types#variables]] (or [[Property|Papyrus-Types#properties]]) from the left expression.
 If the equal sign starts with one of the math operators, then the right expression's value will be added to the current value of the left expression, and then assigned to the left expression.
 Note that if the left expression is a property, then both the property's get and set functions will be called.
 ###### Examples:
