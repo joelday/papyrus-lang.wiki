@@ -221,7 +221,7 @@ When that modulo operation is applied to dividends in the range -2,147,483,647 (
 However, the goal of isolating the low-order 3 bytes of the integer (performing an operation equivalent to a bit-wise AND with `0x00FFFFFF`) is **not** met in those cases.
 In order to meet that goal, negative values must be handled specially.
 
-**Example**
+###### Example
 ```papyrus
 ;/
   Set the high 8 bits of `integer` to zero, and return the low 24 bits intact.
