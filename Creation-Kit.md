@@ -39,7 +39,7 @@ Visit [CreationKit.com](https://www.creationkit.com) for specific usage document
 
 <img src="media/creation-kit-editor-fo4.png" height="400"  align="center">
 
-##### Skyrim Technologies
+###### Skyrim Technologies
 * Uses Havok™. © Copyright 1999-2011. Havok.com Inc. (or its licensors). All Rights Reserved. See www.havok.com for details.
 * Uses Scaleform GFx ©2009 Scaleform Corporation. All rights reserved.
 * Uses Bink Video. Copyright © 1997-2011 by RAD Game Tools, Inc.
@@ -48,7 +48,7 @@ Visit [CreationKit.com](https://www.creationkit.com) for specific usage document
 * Uses the Sentry Spelling-Checker Engine. Copyright © 1994-2003 Wintertree Software Inc.
 * Uses ANTLR 3. Copyright © 2010 Terence Parr. All Rights Reserved.
 
-##### Skyrim SE Technologies
+###### Skyrim SE Technologies
 * Uses Havok(TM). © Copyright 1999-2011. Havok.com Inc. (or its licensors). All Rights Reserved. See www.havok.com for details.
 * Uses Scaleform GFx ©2009 Scaleform Corporation. All rights reserved.
 * Uses Bink Video. Copyright ©1997-2016 by RAD Game Tools, Inc.
@@ -57,7 +57,7 @@ Visit [CreationKit.com](https://www.creationkit.com) for specific usage document
 * Uses the Sentry Spelling-Checker Engine. Copyright ©1994-2003 Wintertree Software Inc.
 * Uses ANTLR 3. Copyright ©2010 Terence Parr. All Rights Reserved.
 
-##### Fallout 4 Technologies
+###### Fallout 4 Technologies
 * Uses Havok (TM): ©1999-2016. Havok.com, Inc. (and its Licensors). All Rights Reserved. See www.havok.com for details. All rights reserved
 * Uses Bink Video. Copyright 2007-2016 by RAD Game Tools, Inc.
 * Uses Autodesk® Scaleform® copyright ©2011, Autodesk, Inc. All rights reserved.
@@ -95,17 +95,56 @@ For the smoothest experience, consider some configurations such as [[Enable Loos
 [[Sharing Mods]] on Xbox and Playstation will require [[Bethesda Login Window|signing into your Bethesda.net account]] with the Creation Kit.
 
 #### Notes
-Uploading mods to Bethesda.net requires a *Steam-linked* Bethesda.net account.
+Uploading mods to Bethesda.net requires a *Steam-linked* [Bethesda.net account](https://account.bethesda.net/en/login).
 See the [developer post](https://bethesda.net/community/topic/151/uploading-mods-to-bethesda-net-requires-steam-linked-bethesda-net-account) for more details.
 
 
-# Settings
-##### Skyrim Settings
-##### Skyrim SE Settings
-##### Fallout 4 Settings
+# Skyrim
+
+###### Defaults
+* `...\steam\steamapps\common\Skyrim\low.ini`
+* `...\steam\steamapps\common\Skyrim\medium.ini`
+* `...\steam\steamapps\common\Skyrim\high.ini`
+* `...\steam\steamapps\common\Skyrim\VeryHigh.ini`
+* `...\steam\steamapps\common\Skyrim\Skyrim_default.ini`
+
+###### Used by Skyrim
+On some computers the "My Documents" path may be `...\Documents\My Games\Skyrim\...`.
+* `...\My Documents\My Games\Skyrim\Skyrim.ini`
+* `...\My Documents\My Games\Skyrim\SkyrimPrefs.ini`
+
+###### Used by the [[Creation Kit]]
+* `...\steam\steamapps\common\Skyrim\SkyrimEditor.ini`
+* `...\steam\steamapps\common\Skyrim\SkyrimEditorPrefs.ini`
+
+### User Defined
+Changes to automatically created (.ini) files are reverted by Steam when validating the local game cache.
+User defined (.ini) files can be used to prevent this.
+Settings defined in a user defined (.ini) file override settings in a regular (.ini) file.
+
+###### Used by Skyrim
+* `...\steam\steamapps\common\Skyrim\SkyrimCustom.ini` overrides `Skyrim.ini`
+
+###### Used by the [[Creation Kit]]
+* `...\steam\steamapps\common\Skyrim\SkyrimEditorCustom.ini` overrides `SkyrimEditor.ini`
 
 
-# Directories
-##### Skyrim Directories
-##### Skyrim SE Directories
-##### Fallout 4 Directories
+## Mod Defined (ini fragments)
+Mods can define (.ini) files to override settings from `Skyrim.ini`.
+Mod defined (.ini) files should have the same name as the plugin file and are only applied if the plugin is loaded by the game.
+
+Mod defined (.ini) files are automatically uploaded to *Steam Workshop*.
+
+###### Files
+```
+ ...\steam\steamapps\common\Skyrim\Data\screenshots.esp
+ ...\steam\steamapps\common\Skyrim\Data\screenshots.ini
+```
+###### Contents of `screenhots.ini`
+```ini
+ [Display]
+ bAllowScreenshot=1
+```
+
+# Skyrim SE
+# Fallout 4
