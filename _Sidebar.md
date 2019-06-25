@@ -34,7 +34,7 @@
 * * [[Using VS Code Tasks|Compilation#using-vs-code-tasks]]
 * [[Debugging]]
 * * [[Debug View|Debugging#debug-view]]
-* * [[Logging]]
+* * [[Debug Console]]
 * * [[Assembly View]]
 
 **Creation Engine**
