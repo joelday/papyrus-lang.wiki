@@ -17,9 +17,6 @@ An *integrated development environment (IDE)* is a software application that pro
 An IDE normally consists of at least a source code editor, build automation tools, and a debugger.
 Read more about this topic on [wikipedia](https://en.wikipedia.org/wiki/Integrated_development_environment).
 
-### Base Script
-A *base script* or *base import* refers to scripts included with the [[Creation Kit]].
-
 ### **User Folder**
 The *user folder* is the default import for user created scripts.
 
@@ -53,6 +50,29 @@ Although some elements of the *Script Extender* source code has been carried fro
 The *Script Extender* project is graciously hosted by SilverLock, visit the official websites for [SKSE](https://skse.silverlock.org/) and [F4SE](https://f4se.silverlock.org/).
 
 Visit this [page](https://www.creationkit.com/fallout4/index.php?title=Category:F4SE) for an overview of F4SE features.
+
+
+# Creation Kit
+These are terms which are related to the [[Creation Kit]].
+
+### Actor
+An *Actor* is a type of Creation Engine [[Game Object|Glossary#game-object]].
+
+### Armor
+An *Armor* is a type of Creation Engine [[Game Object|Glossary#game-object]].
+
+### Base Script
+A *base script* or *base import* refers to scripts included with the [[Creation Kit]].
+
+### Game Object
+A *game object* is a type used by the Creation Engine.
+These types can be edited or created with the [[Creation Kit]].
+
+### Weapon
+A *Weapon* is a type of Creation Engine [[Game Object|Glossary#game-object]].
+
+### Quest
+A *Quest* is a type of Creation Engine [[Game Object|Glossary#game-object]].
 
 
 # VS Code
