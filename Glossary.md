@@ -1,5 +1,10 @@
 A glossary of terms used in these documents.
 
+
+### Base Script
+A *base script* or *base import* refers to scripts included with the [[Creation Kit]].
+
+
 ### **Command Line Interface (CLI)**
 A *command line interface (CLI)* is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines).
 Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common CLI.
@@ -77,9 +82,6 @@ An *Armor* is a type of Creation Engine [[Game Object|Glossary#game-object]].
 * [Skyrim - Armor](https://www.creationkit.com/index.php?title=Armor) & [Skyrim - Armor Script](https://www.creationkit.com/index.php?title=Armor_Script)
 * [Fallout 4 - Armor](https://www.creationkit.com/fallout4/index.php?title=Armor) & [Fallout 4 - Armor Script](https://www.creationkit.com/fallout4/index.php?title=Armor_Script_(Papyrus))
 
-### Base Script
-A *base script* or *base import* refers to scripts included with the [[Creation Kit]].
-
 ### Game Object
 A *game object* is a type used by the Creation Engine.
 These types can be edited and created with the [[Creation Kit]].
@@ -94,7 +96,7 @@ A *Quest* is a type of Creation Engine [[Game Object|Glossary#game-object]].
 * [Skyrim - Quest](https://www.creationkit.com/index.php?title=Quest) & [Skyrim - Quest Script](https://www.creationkit.com/index.php?title=Quest_Script)
 * [Fallout 4 - Quest](https://www.creationkit.com/fallout4/index.php?title=Quest) & [Fallout 4 - Quest Script](https://www.creationkit.com/fallout4/index.php?title=Quest_Script)
 
-# VS Code
+# Visual Studio Code (VS Code)
 Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.
 To get the most out of Visual Studio Code, start by reviewing a few introductory topics in the [VS Code Documentation](https://code.visualstudio.com/docs).
 

@@ -2,6 +2,7 @@ You can now write mods for Skyrim and Fallout 4 with the aid of modern code edit
 
 If your question is not covered here then consider visiting the [Issue Tracker](https://github.com/joelday/papyrus-lang/issues) or join us on [Discord](https://discord.gg/E4dWujQ).
 
+New to VS Code? To get the most out of [[Visual Studio Code|Glossary#visual-studio-code-vs-code]], start by reviewing a few introductory topics in the [VS Code Documentation](https://code.visualstudio.com/docs).
 
 # Quick Start
 A quick start for the *Papyrus Language* extension covering requirements, installation, and [[configuration|Configurations]].
@@ -10,16 +11,19 @@ A quick start for the *Papyrus Language* extension covering requirements, instal
 The *Papyrus Language* extension has flexible requirements.
 If you have ever modded the game before then you likely already meet these requirements.
 See also the [[Questions|Questions#what-do-i-need-to-have-in-order-to-use-this]] page.
-1. Have a supported game installed such as Skyrim or Fallout 4.
-2. Have the [[Creation Kit]] installed and included `Base` scripts extracted. The *Creation Kit* requires a supported game to also be installed.
-3. **Optionally** have [[xSE|Glossary#script-extender-xse-skse-f4se]] installed for debugger support.
+
+1. Have a supported [[game installed|Game#installation]] such as Skyrim or Fallout 4.
+2. Have the [[Creation Kit installed|Creation Kit#installation]] and included [[base scripts|Glossary#base-script]] extracted. The *Creation Kit* requires a supported game to also be installed.
+3. **Optionally** have [[xSE|Glossary#script-extender-xse-skse-f4se]] installed for [[Debugging]] support.
 
 #### Installation
 The *Papyrus Language* extension installs with ease.
+
+**Click Here:** [vscode:extension/joelday.papyrus-lang-vscode](vscode:extension/joelday.papyrus-lang-vscode)
+
 1. Meet the [[requirements|Home#requirements]] for this extension.
-2. Install the *Papyrus Language* extension through the [VS Code Extensions View](https://code.visualstudio.com/docs/editor/extension-gallery) by searching for **Joel Day's** "Papyrus".
-3. Open your Papyrus source files and begin coding.
-4. Optionally, customize [[Configurations]] for the *Papyrus Language* extension. After installation, the extension will automatically detect your game directories by reading the windows registry.
+2. To install the *Papyrus Language* extension, open the [VS Code Extensions View](https://code.visualstudio.com/docs/editor/extension-gallery) and search for **Joel Day's** `Papyrus`.
+3. **Open your Papyrus source files and begin coding.** Optionally, customize [[Configurations]] for the *Papyrus Language* extension. After installation, the extension will automatically detect your game directories by reading the windows registry.
 
 
 # Features
