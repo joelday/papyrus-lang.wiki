@@ -74,7 +74,7 @@ Keywords are *case-insensitive*, and you may not have an [[Identifier|Papyrus#id
 ```
 <identifier> ::= (<letter> | '_') (<letter> | <digit> | '_')*
 ```
-An identifier is simply a name in Papyrus that refers to a [[Variable Reference|variable]], [[Function Reference|function]],
+An identifier is simply a name in Papyrus that refers to a [[Variable|Papyrus-Types#variables]], [[Function Reference|function]],
 [[Script File Structure|script]], or [[Property Reference|property]].
 A valid identifier consists of a letter or underscore, optionally followed by several other letters, digits, or underscores.
 
@@ -333,7 +333,7 @@ i = a == b
 ```
 = += -= *= /= %=
 ```
-Assignment operators assign the value from the right [[Expression Reference|expression]] to the [[Variable Reference|variable]] (or [[Property Reference|property]]) from the left expression.
+Assignment operators assign the value from the right [[Expression Reference|expression]] to the [[Variable|Papyrus-Types#variables]] (or [[Property Reference|property]]) from the left expression.
 If the equal sign starts with one of the math operators, then the right expression's value will be added to the current value of the left expression, and then assigned to the left expression.
 Note that if the left expression is a property, then both the property's get and set functions will be called.
 ##### Examples:

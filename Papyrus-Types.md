@@ -255,7 +255,7 @@ endIf
 
 
 # Properties
-A property is a pair of [[Function Reference|functions]] (or, sometimes, only one function) that looks and behaves kind of like a [[Variable Reference|variable]].
+A property is a pair of [[Function Reference|functions]] (or, sometimes, only one function) that looks and behaves kind of like a [[Variable|Papyrus-Types#variables]].
 You can read a value from it, or assign a new one, just like a variable, assuming that it's allowed.
 There are three kinds of property, the full property, the auto property, and the auto read-only property.
 All three of them appear the same to an external script.
@@ -513,7 +513,7 @@ Arrays are values that contain several other values, indexed by a 0-based number
 ```
 An array type is denoted by adding a pair of empty brackets after the type of the elements.
 The element type may only be a non-array type, so multi-dimentional arrays are not allowed.
-These types can be used anywhere else other types are used - as parameter, return, [[Variable Reference|variable]], and [[Property Reference|property]] types.
+These types can be used anywhere else other types are used - as parameter, return, [[Variable|Papyrus-Types#variables]], and [[Property Reference|property]] types.
 ### Examples
 ```papyrus
 ; An array of integers
@@ -546,7 +546,7 @@ MyScript[] x = new MyScript[5 * count]
 ```
 <array length> ::= <expression> '.' 'Length'
 ```
-To get the length of an array, you can access the read-only length property on the [[Variable Reference|variable]] holding the array.
+To get the length of an array, you can access the read-only length property on the [[Variable|Papyrus-Types#variables]] holding the array.
 If the variable is None, the length will still succeed, but return 0.
 Note that the last valid index in an array is the length of the array, minus 1.
 ### Examples

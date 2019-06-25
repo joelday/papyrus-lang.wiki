@@ -14,7 +14,7 @@
   <function definition>|<event definition>)*
 ```
 A Papyrus script is a text file with the extension ".psc" that consists of a header line at the beginning of the file, followed by
-a collection of imports, [[Variable Reference|variables]], [[Struct Reference|structs]], [[Property Reference|properties]],
+a collection of imports, [[Variables|Papyrus-Types#variables]], [[Struct Reference|structs]], [[Property Reference|properties]],
 [[Group Reference|groups]], [[State Reference|states]], [[Function Reference|functions]], [[Events Reference|events]], and
 [[Events Reference#Creating a Custom Event|custom event definitions]].
 The order of these elements is not important as long as the header line is the first non-comment line in the file.
@@ -53,7 +53,7 @@ ScriptName HiddenScript Extends ParentScript Hidden
 ```
 
 ## Contents
-The rest of the file, after the header, consists of imports, [[Variable Reference#Variable Definition|variable definitions]],
+The rest of the file, after the header, consists of imports, [[Variables|Papyrus-Types#variables]],
 [[Events Reference#Creating a Custom Event|custom event definitions]], [[Property Reference|properties]], [[Group Reference|groups]],
 [[State Reference|states]], [[Function Reference|functions]], and [[Events Reference|events]] in any order.
 You do not have to define script variables, custom events, properties, functions, states, and events before you use them in the script.
@@ -188,7 +188,7 @@ int Property MyProperty Auto
 
 
 # Flags
-Flags are words that can be applied to a [[Script File Structure|script]] itself, [[Property Reference|properties]], [[Variable Reference|variables]], or [[Function Reference|functions]].
+Flags are words that can be applied to a [[Script File Structure|script]] itself, [[Property Reference|properties]], [[Variables|Papyrus-Types#variables]], or [[Function Reference|functions]].
 The flags may change how something compiles and provide additional information to the game or [[Creation Kit]].
 ## Script Flags
 * **Conditional:** Flags this script as viewable by the condition system. The [[Creation Kit]] will not let you attach more then one conditional script to the same object.
@@ -256,7 +256,7 @@ The parameter list is a comma-separated list of types and identifiers that indic
 Each parameter may be optionally followed by an equals sign and a constant, which indicates that the parameter has a default value.
 If a parameter has a default value, every parameter after it must also have a default value.
 
-Parameters are essentially [[Variable Reference|variables]] the function has access to that the caller gives initial values to.
+Parameters are essentially [[Variables|Papyrus-Types#variables]] the function has access to that the caller gives initial values to.
 
 #### Special Parameter Types
 All three of these "types" will only accept raw string literals and no variables.
