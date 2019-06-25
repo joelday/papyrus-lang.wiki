@@ -4,8 +4,8 @@ Source code refactoring can improve the quality and maintainability of your proj
 
 #### Table of Contents
 * [[Search and Replace|Refactoring#search-and-replace]]
-* [[Rename Symbol|Refactoring#rename-symbol]]
 * [[Change All Occurrences|Refactoring#change-all-occurrences]]
+* [[Rename Symbol|Refactoring#rename-symbol]]
 
 
 # Search and Replace
