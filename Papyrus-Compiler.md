@@ -72,7 +72,7 @@ If you run the compiler without any command line parameters, or with erroneous o
 The very first thing you pass to the compiler is the name of the script (or folder, if you're using the `-all` flag) to compile.
 
 #### Compiling with a Papyrus Project (PPJ)
-You may also pass a [[Papyrus Project]] if you specify the (.ppj) extension, for more information, check out the page on [[Papyrus Projects|projects]].
+You may also pass a [[Papyrus Project]] if you specify the (.ppj) extension, for more information, check out the page on [[Papyrus Projects|Papyrus Project]].
 Any command line arguments override any project settings.
 
 To build with a project, use the following syntax:
@@ -124,7 +124,7 @@ You'll almost always want this to be your game's `Data/Scripts` folder.
  -flags="<file>"
  -f="<file>"
 ```
-This parameter specifies the flag (.flg) file to use for processing [[Flag Reference|flags]] in the scripts.
+This parameter specifies the flag (.flg) file to use for processing [[Flag Reference|Papyrus-Scripts#flags]] in the scripts.
 You'll almost always want this to be `Institute_Papyrus_Flags.flg`
 
 ---
