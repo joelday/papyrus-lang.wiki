@@ -54,7 +54,7 @@ In this case the notation `ak` from `akActionRef` indicates the variable is a "F
 
 # Keywords
 The following words are Papyrus keywords.
-Keywords are *case-insensitive*, and you may not have an [[Identifier Reference|identifier]] that matches them.
+Keywords are *case-insensitive*, and you may not have an [[Identifier|Papyrus#identifiers]] that matches them.
 
 | Keywords      |                 |                   |             |            |
 | ------------- | --------------- | ----------------- | ----------- | ---------- |

@@ -24,7 +24,7 @@ The order of these elements is not important as long as the header line is the f
 <Header Line> ::= 'ScriptName' <identifier> ['extends' <identifier>] ['Native'] (<flags>)*
 ```
 
-The header line of the script consists of the [[Keyword Reference|keyword]] "ScriptName" followed by the [[Identifier Reference|identifier]] of the script (which must match the name of the file).
+The header line of the script consists of the [[Keyword Reference|keyword]] "ScriptName" followed by the [[Identifier|Papyrus#identifiers]] of the script (which must match the name of the file).
 
 If the script extends another script, then the name of the script is followed by the "Extends" [[Keyword Reference|keyword]] and the name of the script it extends.
 And finally, by any [[Flag Reference|flags]].
@@ -234,7 +234,7 @@ Function headers must always be followed by a block and an "EndFunction" [[Keywo
 ```
 A function header starts (optionally) with the return type of the function, and is then followed by the name of the function, its parameters (if any), and any modifiers and flags.
 
-The [[Identifier Reference|identifier]] used to name the function cannot conflict with any other function in the current script.
+The [[Identifier|Papyrus#identifiers]] used to name the function cannot conflict with any other function in the current script.
 If the identifier matches a function in the parent script, then the return type and parameters much match
 the parent script's version of the function - and the function will override the parent's function.
 
@@ -308,7 +308,7 @@ Parent.DoStuff()
 * Global function: `[<scriptType> '.'] <identifier> '(' [<parameters>] ')'`
 * Non-global function: `[<expression> '.'] <identifier> '(' [<parameters>] ')'`
 
-Calling a function simply involves using the function's [[Identifier Reference|identifier]], followed by parenthesis, and any parameters that the function takes.
+Calling a function simply involves using the function's [[Identifier|Papyrus#identifiers]], followed by parenthesis, and any parameters that the function takes.
 The return value of the function is the result of the function call and can be assigned to a variable, or used to call another function or property.
 
 If you are calling a global function and the function's owning script isn't the current script or isn't [[Script File Structure#Imports|imported]],
@@ -373,7 +373,7 @@ The event header is identical to the [[Function Reference#Function Header|functi
 <remote event header> ::= 'Event' <object type> '.' <identifier> '(' <sender parameter> [',' <parameters>] ')' ['Native'] <flags>*
 ```
 The sender parameter must be the same type as the type specified in the event name, and it is followed by the parameters that the event on the remote object sends.
-The identifier must be the name of an event defined on the object type, and it must not be defined in a parent object type.
+The [[Identifier|Papyrus#identifiers]] must be the name of an event defined on the object type, and it must not be defined in a parent object type.
 In other words, the object type must be the least-derived type that contains the event.
 
 ### Custom Event Header
@@ -381,7 +381,7 @@ In other words, the object type must be the least-derived type that contains the
 <custom event header> ::= 'Event' <object type> '.' <identifier> '(' <sender parameter> ',' <args parameter> ')' ['Native'] <flags>*
 ```
 The sender parameter must be the same type as the type specified in the event name, and must be followed by an arguments parameter of type "Var[]".
-The identifier must be the name of the custom event defined in the object type.
+The [[Identifier|Papyrus#identifiers]] must be the name of the custom event defined in the object type.
 
 ### Parameters
 The parameters are identical to the [[Function Reference#Parameters|function parameter list]], but should match the data that the game will send to the event.
@@ -440,7 +440,7 @@ A "state" is a mode that a script can be put in which will cause different versi
               <function or event>*
             'EndState'
 ```
-A state is defined by using the "State" [[Keyword Reference|keyword]] (optionally prefixed with "Auto"), followed by the [[Identifier Reference|identifier]] that represents the state.
+A state is defined by using the "State" [[Keyword Reference|keyword]] (optionally prefixed with "Auto"), followed by the [[Identifier|Papyrus#identifiers]] that represents the state.
 It then contains zero or more functions or events, and ends with the "EndState" keyword.
 
 ## Auto States

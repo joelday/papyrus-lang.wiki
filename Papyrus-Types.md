@@ -172,7 +172,7 @@ Variables may be defined in the [[Script File Structure|script]], or inside a sp
 * In struct: `<variable definition> ::= <type> <identifier> ['=' <constant>] (<flags>)* (<terminator> <docstring>)?`
 * In function: `<variable definition> ::= <type> <identifier> ['=' <expression>]`
 
-Variables are defined simply by writing the type, followed by the [[Identifier Reference|identifier]] to use for the variable.
+Variables are defined simply by writing the type, followed by the [[Identifier|Papyrus#identifiers]] to use for the variable.
 
 You may optionally follow the variable with an equals sign and an expression (in a function) or value (in a script) to initialize the variable with that value on the same line.
 If you do not give it an initial value, then it will start with a [[Default Value Reference|default value]].
