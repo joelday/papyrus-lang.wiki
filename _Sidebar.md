@@ -1,4 +1,4 @@
-<img src="https://joelday.gallerycdn.vsassets.io/extensions/joelday/papyrus-lang-vscode/2.10.0/1560760738679/Microsoft.VisualStudio.Services.Icons.Default" height="128" align="center">
+<img src="media/icon-small.png" height="128" align="center">
 
 **Extension**
 * [[Overview|Home]]
