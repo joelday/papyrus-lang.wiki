@@ -4,6 +4,8 @@ If your question is not covered here then consider visiting the [Issue Tracker](
 
 New to VS Code? To get the most out of [[Visual Studio Code|Glossary#visual-studio-code-vs-code]], start by reviewing a few introductory topics in the [VS Code Documentation](https://code.visualstudio.com/docs).
 
+Already have an [[IDE|Glossary#integrated-development-environment-ide]]? Check out the [[Questions|Questions#does-the-papyrus-language-extension-support-other-modern-ides]] page.
+
 # Quick Start
 A quick start for the *Papyrus Language* extension covering requirements, installation, and [[configuration|Configurations]].
 
