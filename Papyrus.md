@@ -389,7 +389,7 @@ endIf
 
 # Statements
 A statement is an arrangement of [[Expressions|Papyrus#expressions]] used to perform work (and may just be a simple expression).
-There are also some more complicated statements like "if" and "while".
+There are also some more complicated statements like "`if`" and "`while`".
 
 ### Define Statement
 ```
@@ -403,11 +403,11 @@ A variable defined in an if or while block will not conflict with a variable def
 
 ###### Examples
 ```papyrus
-; Create an integer variable named var that starts with the default value of 0
+; Create an integer variable named var that starts with the default value of 0.
 int var
 ```
 ```papyrus
-; Create a float variable name seconds that starts with a default value
+; Create a float variable name seconds that starts with a default value.
 float seconds = CurrentTimeInMinutes() * 60.0f
 ```
 
@@ -474,13 +474,13 @@ At each "`ElseIf`" encountered, it will check the expression and, if `true`, run
 ###### Examples
 ```papyrus
 ; If value is true, will set x to 1, otherwise it will do nothing.
-If value
+If (value)
   x = 1
 EndIf
 ```
 ```papyrus
 ; If myCoolValue is 20, will set x to 5, otherwise it will set it to 10.
-If myCoolValue == 20
+If (myCoolValue == 20)
   x = 5
 Else
   x = 10
@@ -489,9 +489,9 @@ EndIf
 ```papyrus
 ; If the value is above 10 it will set x to 1,
 ; if it is below 10 it will set x to -1, otherwise it will set x to 0.
-If value > 10
+If (value > 10)
   x = 1
-ElseIf value < 10
+ElseIf (value < 10)
   x = -1
 Else
   x = 0
@@ -510,7 +510,7 @@ The while statement is a loop and will repeatedly execute the statements inside 
 ```papyrus
 ; Loop until x is 10.
 x = 0
-while x < 10
+While (x < 10)
   DoCoolStuff()
   x += 1
 EndWhile
