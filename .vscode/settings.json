@@ -1,6 +1,8 @@
 {
 	"editor.wordWrap": "off",
 	"cSpell.ignoreWords": [
+		"colorpalette",
+		"enumitem",
 		"steamapps",
 		"struct"
 	]
