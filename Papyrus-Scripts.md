@@ -1,5 +1,5 @@
 ##### Table of Contents
-* [[Specification|Papyrus-Scripts#specification]]
+* [[Specification|Papyrus-Scripts#file]]
 * [[Flags|Papyrus-Scripts#flags]]
 * [[Functions|Papyrus-Scripts#functions]]
 * [[Events|Papyrus-Scripts#events]]
