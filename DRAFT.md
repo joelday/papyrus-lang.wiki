@@ -52,10 +52,10 @@ EndFunction
   * Online: Yes
   * Offline: No
 * ![Link](./media/intellisense-misc-16x.svg)
-  * Online: No
+  * Online: Yes
   * Offline: Yes
 * ![Link](./media/xse_logo_fo4.png)
-  * Online: No
+  * Online: Yes
   * Offline: Yes
 
 
@@ -78,5 +78,5 @@ EndFunction
 | -------------- | ------------------------------------------ | ------ | ------- |
 | Wiki URL - SVG | [[media/intellisense-misc-16x.svg]]        | Yes    | No      |
 | Wiki URL - PNG | [[media/xse_logo_fo4.png]]                 | Yes    | No      |
-| File URL - SVG | ![Link](./media/intellisense-misc-16x.svg) | No     | Yes     |
-| File URL - PNG | ![Link](./media/xse_logo_fo4.png)          | No     | Yes     |
+| File URL - SVG | ![Link](./media/intellisense-misc-16x.svg) | Yes    | Yes     |
+| File URL - PNG | ![Link](./media/xse_logo_fo4.png)          | Yes    | Yes     |
