@@ -1,4 +1,4 @@
-You can now write mods for Skyrim and Fallout 4 with the aid of modern code editing features such as intellisense, jump to definition, symbol search, and live updated diagnostics.
+You can now write mods for Skyrim and Fallout 4 with the aid of modern code editing features such as Intellisense, Jump to Definition, Symbol Search, and live updated diagnostics.
 
 New to VS Code? 
 To get the most out of [[Visual Studio Code|Glossary#visual-studio-code-vs-code]], start by reviewing a few introductory topics in the [VS Code Documentation](https://code.visualstudio.com/docs).
