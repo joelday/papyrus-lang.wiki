@@ -13,9 +13,9 @@ While the game is paused you may inspect loaded scripts, navigate the call stack
 
 #### Table of Contents
 * [[Installation|Debugging#installation]]
-* * [[Updating|Debugging#updating]]
+  * [[Updating|Debugging#updating]]
 * [[Usage|Debugging#usage]]
-* * [[Breakpoint|Debugging#updating]]
+  * [[Breakpoints|Debugging#breakpoints]]
 * [[Debug View|Debugging#debug-view]]
 * [[Commands|Debugging#commands]]
 * [[See Also|Debugging#see-also]]
@@ -36,7 +36,7 @@ Optionally you may run the `installDebuggerSupport` command to replace the xSE p
    * Open the VS Code Debug sidebar and click `Start Debugging`.
    * Press `Control` + `Shift` + `P` to bring up the command palate and execute `papyrus.fallout4.attachDebugger`.
 
-### Breakpoint
+### Breakpoints
 Once the debugger is attached to the game's process you will immediately be able to view any loaded scripts and all currently executing stacks.
 
 # Debug View
