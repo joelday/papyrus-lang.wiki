@@ -1,10 +1,9 @@
-The extension will attempt to automatically detect your game installation directories by reading the windows registry.
-This may also be changed with the `installPath` setting.
+The extension will first look for your games in their default install directories. If not found, it will then attempt to find installation directories by reading the Windows registry.
+You can manually specify a custom install directory using the `installPath` setting.
 
 By default, the global Papyrus configurations will be read from the [[Creation Kit]]'s initialization file (ini).
 These [[Creation Kit]] ini settings will be used unless otherwise provided with a Papyrus Project file (ppj).
 
-The extension will use Papyrus configurations added to the [[Creation Kit]]'s ini files.
 Read more about the Papyrus ini settings for [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=INI_Settings_(Papyrus)) and [Skyrim](https://www.creationkit.com/index.php?title=INI_Settings_(Papyrus)) on the Creation Kit website.
 
 The following settings and configurations are supported for each game.
