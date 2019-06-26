@@ -52,7 +52,7 @@ A *project* refers to the modification your working on.
 
 ### Release (REL, RELz)
 A *release*, *REL*, or *RELz* is a [[Project|Glossary#project]] which provides a **stable**, publicly available distribution.
-Read more about why [[WIPz & RELz|Glossary#release-rel-relz]] has a "`z`" character suffix.
+Read more about why [[WIPz & RELz|Glossary#work-in-progress-wip-wipz]] has a "`z`" character suffix.
 
 ### **Script Extender (xSE, SKSE, F4SE)**
 The *Script Extender* family of projects have existed for many years with support for titles reaching back to Morrowind and beyond.
