@@ -131,6 +131,7 @@ To get the most out of Visual Studio Code, start by reviewing a few introductory
 ### VS Code - Editor
 * **[VS Code Extensions](https://code.visualstudio.com/docs/editor/extension-gallery)**
 * **[VS Code Basic Editing](https://code.visualstudio.com/docs/editor/codebasics)**
+* **[VS Code IntelliSense](https://code.visualstudio.com/docs/editor/intellisense)**
 * **[VS Code Search and Replace](https://code.visualstudio.com/docs/editor/codebasics#_search-and-replace)**
 * **[VS Code Workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces)**
 * **[VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks)**
