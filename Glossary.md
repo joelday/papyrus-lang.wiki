@@ -50,6 +50,10 @@ This is typically in the context of a [[Mod Manager|Glossary#mod-manager]].
 ### **Project**
 A *project* refers to the modification your working on.
 
+### Release (REL, RELz)
+A *release*, *REL*, or *RELz* is a [[Project|Glossary#project]] which provides a **stable**, publicly available distribution.
+Read more about why [[WIPz & RELz|Glossary#release-rel-relz]] has a "`z`" character suffix.
+
 ### **Script Extender (xSE, SKSE, F4SE)**
 The *Script Extender* family of projects have existed for many years with support for titles reaching back to Morrowind and beyond.
 Because of this, each *Script Extender* has adopted a naming scheme of the game's prefix followed by `SE`.
@@ -59,6 +63,19 @@ Although some elements of the *Script Extender* source code has been carried fro
 The *Script Extender* project is graciously hosted by SilverLock, visit the official websites for [SKSE](https://skse.silverlock.org/) and [F4SE](https://f4se.silverlock.org/).
 * See also an [Overview of SKSE](https://www.creationkit.com/index.php?title=Category:SKSE).
 * See also an [Overview of F4SE](https://www.creationkit.com/fallout4/index.php?title=Category:F4SE).
+
+### Work In Progress (WIP, WIPz)
+A *work in progress*, *WIP*, or *WIPz* is a [[Project|Glossary#project]] which is in active development.
+As a natural part of the development cycle, some features may not exist, or do not work as intended.
+When a project is completed it will graduate to a [[released|Glossary#release-rel-relz]] project.
+
+So why the "`z`" character at the end of "`WIPz`" you may be asking?
+
+Some time ago, it was popular to post *work in progress* and *release* projects on forums popular within the community.
+The forum software back then was also older.
+A forum thread naming scheme emerged because the forum search would not allow a search phrase of less than four characters in length.
+So it became common place for authors to post project threads with a "`z`" on the end of "`REL`" and "`WIP`" in order to make their threads searchable.
+At some point most communities upgraded their forum software to support searches of less than three characters, yet the tradition remained.
 
 
 # Creation Engine
