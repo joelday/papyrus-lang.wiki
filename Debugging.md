@@ -36,6 +36,8 @@ Optionally you may run the `installDebuggerSupport` command to replace the xSE p
    * Open the VS Code Debug sidebar and click `Start Debugging`.
    * Press `Control` + `Shift` + `P` to bring up the command palate and execute `papyrus.fallout4.attachDebugger`.
 
+If you are debugging scripts that are compiled as part of a .ppj, you will need to add a debugging configuration (`launch.json`) and specify `projectPath` as the path to the .ppj file.
+
 ### Breakpoints
 Once the debugger is attached to the game's process you will immediately be able to view any loaded scripts and all currently executing stacks.
 
