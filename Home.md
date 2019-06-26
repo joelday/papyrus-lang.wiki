@@ -22,7 +22,7 @@ See also the [[Questions|Questions#what-do-i-need-to-have-in-order-to-use-this]]
 #### Installation
 The *Papyrus Language* extension installs with ease.
 
-**Click Here:** [vscode:extension/joelday.papyrus-lang-vscode](vscode:extension/joelday.papyrus-lang-vscode)
+**Click Here:** [https://marketplace.visualstudio.com/items?itemName=joelday.papyrus-lang-vscode](https://marketplace.visualstudio.com/items?itemName=joelday.papyrus-lang-vscode)
 
 1. Meet the [[requirements|Home#requirements]] for this extension.
 2. To install the *Papyrus Language* extension, open the [VS Code Extensions View](https://code.visualstudio.com/docs/editor/extension-gallery) and search for **Joel Day's** `Papyrus`.
