@@ -21,7 +21,7 @@
   * [[Snippets & Brackets|Language Definition#snippets--bracket-completion]]
 * [[Static Analysis]]
   * [[Code Navigation|Static Analysis#code-navigation]]
-  * [[Linting & Corrections|Static Analysis#linting--corrections]]
+  * [[Diagnostics & Errors|Static-Analysis#diagnostics--errors]]
   * [[Symbol Outlining|Static Analysis#symbol-outlining]]
   * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
 * [[IntelliSense]]

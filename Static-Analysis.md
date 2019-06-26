@@ -2,7 +2,7 @@ The *Papyrus Language* extension provides features related to a static analysis 
 
 #### Table of Contents
 * [[Code Navigation|Static Analysis#code-navigation]]
-* [[Linting & Corrections|Static Analysis#linting--corrections]]
+* [[Diagnostics & Errors|Static-Analysis#diagnostics--errors]]
 * [[Symbol Outlining|Static Analysis#symbol-outlining]]
 * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
 * [[See Also|Static Analysis#see-also]]
