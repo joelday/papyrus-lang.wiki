@@ -32,4 +32,5 @@ string Function Hello(string argument)
 EndFunction
 ```
 
-
+# Images
+* [[media/intellisense-class-16x.svg]]
