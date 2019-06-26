@@ -34,3 +34,15 @@ EndFunction
 
 # Images
 * [[media/intellisense-class-16x.svg]]
+
+
+
+# Tables
+| [[media/intellisense-misc-16x.svg]] | Table Links                       |
+| ----------------------------------- | --------------------------------- |
+| -                                   | [[Papyrus Scripts]]               |
+| -                                   | [[Papyrus#namespaces]]            |
+| -                                   | [Google](https://www.google.com/) |
+| -                                   |                                   |
+| -                                   |                                   |
+
