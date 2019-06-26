@@ -1,25 +1,22 @@
 A glossary of terms used in these documents.
 
-
 ### Base Script
 A *base script* or *base import* refers to scripts included with the [[Creation Kit]].
 
-
 ### **Command Line Interface (CLI)**
 A *command line interface (CLI)* is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines).
-Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common CLI.
+Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common *CLI*.
 Read more about [Command Line Interfaces on Wikipedia](https://en.wikipedia.org/wiki/Command-line_interface).
 
-
 ### Language Server Protocol (LSP)
-The *Language Server Protocol (LSP)* is an open, JSON-RPC-based protocol for use between source code editors
-or [integrated development environments (IDEs)|Glossary#command-line-interface-cli] and servers that provide programming language-specific features.
-The goal of the protocol is to allow programming language support to be implemented and distributed independently of any given editor or IDE.
+The *Language Server Protocol (LSP)* is an open, JSON-RPC-based protocol for use between [[IDEs|Glossary#integrated-development-environment-ide]] and servers that provide programming language-specific features.
+The goal of the protocol is to allow programming language support to be implemented and distributed independently of any given editor or integrated development environment.
 Read more about [Language Server Protocol on Wikipedia](https://en.wikipedia.org/wiki/Language_Server_Protocol).
 
 ### **Integrated Development Environment (IDE)**
-An *integrated development environment (IDE)* is a software application that provides comprehensive facilities to computer programmers for software development.
-An IDE normally consists of at least a source code editor, build automation tools, and a debugger.
+An *integrated development environment (IDE)* is a software application for editing source code.
+An *IDE* also provides comprehensive facilities to computer programmers for software development.
+An *IDE* normally consists of at least a source code editor, build automation tools, and a debugger.
 Read more about [Integrated Development Environments on Wikipedia](https://en.wikipedia.org/wiki/Integrated_development_environment).
 
 ### **User Folder**
@@ -60,8 +57,9 @@ For example, the *Script Extender* project for Skyrim is called `SKSE`, Fallout 
 
 Although some elements of the *Script Extender* source code has been carried from one game to another, each is essentially a standalone project.
 The *Script Extender* project is graciously hosted by SilverLock, visit the official websites for [SKSE](https://skse.silverlock.org/) and [F4SE](https://f4se.silverlock.org/).
+* See also an [Overview of SKSE](https://www.creationkit.com/index.php?title=Category:SKSE).
+* See also an [Overview of F4SE](https://www.creationkit.com/fallout4/index.php?title=Category:F4SE).
 
-Visit this [page](https://www.creationkit.com/fallout4/index.php?title=Category:F4SE) for an overview of F4SE features.
 
 # Creation Engine
 The Creation Engine is a 3D video game engine created by Bethesda Game Studios **based on** the *Gamebryo Engine*.
@@ -95,6 +93,7 @@ A *Weapon* is a type of Creation Engine [[Game Object|Glossary#game-object]].
 A *Quest* is a type of Creation Engine [[Game Object|Glossary#game-object]].
 * [Skyrim - Quest](https://www.creationkit.com/index.php?title=Quest) & [Skyrim - Quest Script](https://www.creationkit.com/index.php?title=Quest_Script)
 * [Fallout 4 - Quest](https://www.creationkit.com/fallout4/index.php?title=Quest) & [Fallout 4 - Quest Script](https://www.creationkit.com/fallout4/index.php?title=Quest_Script)
+
 
 # Visual Studio Code (VS Code)
 Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop.
