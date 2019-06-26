@@ -24,7 +24,7 @@
   * [[Linting & Corrections|Static Analysis#linting--corrections]]
   * [[Symbol Outlining|Static Analysis#symbol-outlining]]
   * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
-* [[Intellisense]]
+* [[IntelliSense]]
 * [[Refactoring]]
   * [[Search and Replace|Refactoring#search-and-replace]]
   * [[Change All Occurrences|Refactoring#change-all-occurrences]]
