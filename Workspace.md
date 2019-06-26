@@ -3,7 +3,7 @@
 * [[Activity Bar|Workspace#activity-bar]]
 * [[Project Explorer|Workspace#project-explorer]]
 
-# Activity Bar
+# Status Bar
 [[media/statusbar.png]]
 
 
