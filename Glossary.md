@@ -1,7 +1,7 @@
 A glossary of terms used in these documents.
 
 ### Base Script
-A *base script* or *base import* refers to scripts included with the [[Creation Kit]].
+A *base script* or *base import* refers to scripts included with the [Creation Kit](Creation-Kit).
 
 ### **Command Line Interface (CLI)**
 A *command line interface (CLI)* is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines).
@@ -29,7 +29,7 @@ An *import folder* is a directory of Papyrus source files and namespaces.
 The *import root* is the directory where namespaces will resolve their paths.
 
 ### **Installation**
-The *installation*, or *installation directory* refers to where the [[Game]], [[Creation Kit]], or any software is installed.
+The *installation*, or *installation directory* refers to where the [Game](Game), [Creation Kit](Creation-Kit), or any software is installed.
 Typically this is the directory where executables (.exe) are located.
 ###### Example
 ```
@@ -83,7 +83,7 @@ The Creation Engine is a 3D video game engine created by Bethesda Game Studios *
 The Creation Engine has been used to create role-playing video games such as Skyrim, Fallout 4, and Fallout 76.
 Read more about the [Creation Engine on Wikipedia](https://en.wikipedia.org/wiki/Creation_Engine).
 
-Elements of the *Creation Engine* can be manipulated with the [[Creation Kit]].
+Elements of the *Creation Engine* can be manipulated with the [Creation Kit](Creation-Kit).
 The *Creation Engine* covers many terms and topics, some of which are listed below.
 
 
@@ -99,7 +99,7 @@ An *Armor* is a type of Creation Engine [[Game Object|Glossary#game-object]].
 
 ### Game Object
 A *game object* is a type used by the Creation Engine.
-These types can be edited and created with the [[Creation Kit]].
+These types can be edited and created with the [Creation Kit](Creation-Kit).
 
 ### Weapon
 A *Weapon* is a type of Creation Engine [[Game Object|Glossary#game-object]].

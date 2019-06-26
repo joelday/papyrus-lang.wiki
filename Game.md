@@ -1,13 +1,13 @@
-The *game* is what executes and renders data produced by the [[Creation Kit]].
+The *game* is what executes and renders data produced by the [Creation Kit](Creation-Kit).
 For example Skyrim, Skyrim Legendary Edition, Skyrim Special Edition, and Fallout 4.
 These games are powered by the [[Creation Engine|Glossary#creation-engine]].
 
 #### Table of Contents
 * [[About|Game#about]]
-* [[Settings|Game#settings]]
+* [Settings](Game#settings)
 * [[Directories|Game#directories]]
 * [[Files|Game#files]]
-* [[Developer Console|Game#developer-console]]
+* [Developer Console](Game#developer-console)
 
 # About
 These documents will not cover the **games** such as  *Skyrim* or *Fallout 4* in depth.
@@ -44,8 +44,8 @@ With the [[Enable Loose Files]] configuration, the game will also consider sever
 #### Data
 * `...\`<[[INSTALL|Glossary#installation]]>`\Data\`: Loads *Data Files*, *Archive Files*, and *Initialization Files*.
 * `...\`<[[INSTALL|Glossary#installation]]>`\Data\Interface\`: Loads *Interface Files* for the game.
-* `...\`<[[INSTALL|Glossary#installation]]>`\Data\Layouts\`: Loads window presets for the [[Creation Kit]].
-* `...\`<[[INSTALL|Glossary#installation]]>`\Data\LSData\`: Loads *lip-sync data* for the [[Creation Kit]].
+* `...\`<[[INSTALL|Glossary#installation]]>`\Data\Layouts\`: Loads window presets for the [Creation Kit](Creation-Kit).
+* `...\`<[[INSTALL|Glossary#installation]]>`\Data\LSData\`: Loads *lip-sync data* for the [Creation Kit](Creation-Kit).
 * `...\`<[[INSTALL|Glossary#installation]]>`\Data\Materials\`: Loads *Material Files* for the game.
 * `...\`<[[INSTALL|Glossary#installation]]>`\Data\Meshes\`: Loads *Model Files* for the game.
 * `...\`<[[INSTALL|Glossary#installation]]>`\Data\Programs\`: Loads *Interface Files* for [[Holotapes]] which are a *Scaleform Program*.

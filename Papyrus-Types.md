@@ -341,7 +341,7 @@ string Property Hello = "Hello world!" AutoReadOnly
 
 
 # Property Groups
-A group is a collection of [[Properties|Papyrus-Types#properties]] that show up in the [[Creation Kit]] and [[in-game|Game]] collectively for organizational purposes.
+A group is a collection of [[Properties|Papyrus-Types#properties]] that show up in the [Creation Kit](Creation-Kit) and [[in-game|Game]] collectively for organizational purposes.
 They have no effect on how the script is written or behaves.
 Groups and properties in groups are the only time order of items in the source code is preserved in Papyrus.
 
@@ -374,7 +374,7 @@ EndGroup
 ### Ordering
 The order of groups in the source file will be preserved, as will the order of properties inside the group.
 Any properties outside a group will not have their order preserved (and are implicitly in the "ungrouped group" with no name).
-By default, the [[Game]] and [[Creation Kit]] will sort groups appearing in the parent script first, then in the child script.
+By default, the [Game](Game) and [Creation Kit](Creation-Kit) will sort groups appearing in the parent script first, then in the child script.
 And if two groups are merged (due to having the same name), again the parent properties will appear first.
 
 ### Flags
@@ -400,7 +400,7 @@ Group ParentGroup
 EndGroup
 ```
 
-In the [[Creation Kit]] and [[Game]], they will appear sorted by parent first.
+In the [Creation Kit](Creation-Kit) and [Game](Game), they will appear sorted by parent first.
 ```
 ParentGroup
 	ParentProperty
@@ -462,7 +462,7 @@ EndStruct
 To create a structure, use the "`new`" keyword, followed by the type.
 The initial value of each variable in the structure will be the default value specified for each member in the structure definition.
 
-If you make a structure property, then the [[Creation Kit]] will create and set up the structure for you if the Creation Kit user gives it a value.
+If you make a structure property, then the [Creation Kit](Creation-Kit) will create and set up the structure for you if the Creation Kit user gives it a value.
 Note that this cannot appear in the script outside of a function.
 
 ##### Examples
@@ -539,7 +539,7 @@ MyObject[]
 To create an array, use the "`new`" keyword, followed by the type and size.
 The *Size* is denoted by the integer between the two square brackets, but that number may come from an expression or variable.
 The initial value of each element will be the [[Default Value|Papyrus-Types#default-values]] for the type.
-If you make an array property, then the [[Creation Kit]] will determine the size of the array by how many elements are put into it.
+If you make an array property, then the [Creation Kit](Creation-Kit) will determine the size of the array by how many elements are put into it.
 Note that this cannot appear in the script outside of a function.
 ##### Examples
 ```papyrus

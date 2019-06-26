@@ -1,7 +1,7 @@
 
 #### Table of Contents
-* [[Activity Bar|Workspace#activity-bar]]
-* [[Project Explorer|Workspace#project-explorer]]
+* [Status bar](Home#status-bar)
+* [Project Explorer](Home#project-explorer)
 
 # Status Bar
 [[media/statusbar.png]]

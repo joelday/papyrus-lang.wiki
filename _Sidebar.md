@@ -1,58 +1,58 @@
 <img src="media/icon-small.png" height="128" align="center">
 
 **Extension**
-* [[Overview|Home]]
-  * [[Quick Start|Home#quick-start]]
-  * [[Features|Home#features]]
-  * [[Settings|Home#settings]]
-  * [[Commands|Home#commands]]
-* [[Workspace]]
-  * [[Activity Bar|Workspace#activity-bar]]
-  * [[Project Explorer|Workspace#project-explorer]]
-* [[Configurations]]
-  * [[Skyrim|Configurations#skyrim]]
-  * [[Skyrim LE|Configurations#skyrim]]
-  * [[Skyrim SE|Configurations#skyrim-se]]
-  * [[Fallout 4|Configurations#fallout-4]]
+* [Overview](Home)
+  * [Quick Start](Home#quick-start)
+  * [Features](Home#features)
+  * [Settings](Home#settings)
+  * [Commands](Home#commands)
+* [Workspace](Workspace)
+  * [Status bar](Home#status-bar)
+  * [Project Explorer](Home#project-explorer)
+* [Configurations](Configurations)
+  * [Skyrim](Configurations#skyrim)
+  * [Skyrim LE](Configurations#skyrim)
+  * [Skyrim SE](Configurations#skyrim-se)
+  * [Fallout 4](Configurations#fallout-4)
 
 **Features**
-* [[Language Definition]]
-  * [[Syntax Highlighting|Language Definition#syntax-highlighting]]
-  * [[Snippets & Brackets|Language Definition#snippets--bracket-completion]]
-* [[Static Analysis]]
-  * [[Code Navigation|Static Analysis#code-navigation]]
-  * [[Diagnostics & Errors|Static-Analysis#diagnostics--errors]]
-  * [[Symbol Outlining|Static Analysis#symbol-outlining]]
-  * [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
-* [[IntelliSense]]
-* [[Refactoring]]
-  * [[Search and Replace|Refactoring#search-and-replace]]
-  * [[Change All Occurrences|Refactoring#change-all-occurrences]]
-  * [[Rename Symbol|Refactoring#rename-symbol]]
-* [[Compilation]]
-  * [[Using Project Explorer|Compilation#using-the-project-explorer]]
-  * [[Using VS Code Terminal|Compilation#using-the-vs-code-integrated-terminal]]
-  * [[Using VS Code Tasks|Compilation#using-vs-code-tasks]]
-* [[Debugging]]
-  * [[Debug View|Debugging#debug-view]]
+* [Language Definition](Language-Definition)
+  * [Syntax Highlighting](Refactoring#syntax-highlighting)
+  * [Snippets & Brackets](Refactoring#snippets--bracket-completion)
+* [Static Analysis](Static-Analysis)
+  * [Code Navigation](Static-Analysis#code-navigation)
+  * [Diagnostics & Errors](Static-Analysis#diagnostics--errors)
+  * [Symbol Outlining](Static-Analysis#symbol-outlining)
+  * [Search Creation Kit](Static-Analysis#search-creation-kit-wiki)
+* [IntelliSense](IntelliSense)
+* [Refactoring](Refactoring)
+  * [Search and Replace](Refactoring#search-and-replace)
+  * [Change All Occurrences](Refactoring#change-all-occurrences)
+  * [Rename Symbol](Refactoring#rename-symbol)
+* [Compilation](Compilation)
+  * [Using Project Explorer](Compilation#using-the-project-explorer)
+  * [Using VS Code Terminal](Compilation#using-the-vs-code-integrated-terminal)
+  * [Using VS Code Tasks](Compilation#using-vs-code-tasks)
+* [Debugging](Debugging)
+  * [Debug View](Debugging#debug-view)
   * [[Debug Console]]
   * [[Assembly View]]
 
 **Creation Engine**
-* [[Game]]
-  * [[Settings|Game#settings]]
-  * [[Developer Console|Game#developer-console]]
-* [[Creation Kit]]
-  * [[Installation|Creation-Kit#installation]]
-  * [[Settings|Creation Kit#settings]]
-  * [[Directories|Creation Kit#directories]]
-* [[Papyrus Compiler]]
-  * [[Command Line|Papyrus-Compiler#command-line]]
-  * [[Errors|Papyrus-Compiler#errors]]
-  * [[Papyrus Project]]
+* [Game](Game)
+  * [Settings](Game#settings)
+  * [Developer Console](Game#developer-console)
+* [Creation Kit](Creation-Kit)
+  * [Installation](Creation-Kit#installation)
+  * [Settings](Creation-Kit#settings)
+  * [Directories](Creation-Kit#directories)
+* [Papyrus Compiler](Papyrus-Compiler)
+  * [Command Line](Papyrus-Compiler#command-line)
+  * [Errors](Papyrus-Compiler#errors)
+  * [Papyrus Project](Papyrus-Project)
 
 **Language**
-* [[Papyrus]]
+* [Papyrus](Papyrus)
   * [[Keywords|Papyrus#language-keywords]]
   * [[Identifiers|Papyrus#identifiers]]
   * [[Operators|Papyrus#operators]]

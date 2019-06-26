@@ -1,10 +1,10 @@
 The *Papyrus Language* extension provides features related to a static analysis of source code.
 
 #### Table of Contents
-* [[Code Navigation|Static Analysis#code-navigation]]
-* [[Diagnostics & Errors|Static-Analysis#diagnostics--errors]]
-* [[Symbol Outlining|Static Analysis#symbol-outlining]]
-* [[Search Creation Kit|Static Analysis#search-creation-kit-wiki]]
+* [Code Navigation](Static-Analysis#code-navigation)
+* [Diagnostics & Errors](Static-Analysis#diagnostics--errors)
+* [Symbol Outlining](Static-Analysis#symbol-outlining)
+* [Search Creation Kit](Static-Analysis#search-creation-kit-wiki)
 * [[See Also|Static Analysis#see-also]]
 
 
@@ -36,4 +36,4 @@ There are a few ways to start searching the CreationKit.com website with VS Code
 
 
 # See Also
-* Read more about the [[Papyrus Compiler]] and common errors.
+* Read more about the [Papyrus Compiler](Papyrus-Compiler) and common errors.

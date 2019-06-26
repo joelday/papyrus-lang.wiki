@@ -2,7 +2,7 @@ The *Papyrus Language* extension provides features related to source code compil
 
 Do you have a complicated build system, or something simpler? VS Code will accommodate in any case.
 There are many ways to compile Papyrus scripts with VS Code.
-Read more about the [[Papyrus Compiler]].
+Read more about the [Papyrus Compiler](Papyrus-Compiler).
 
 
 #### Table of Contents
@@ -31,7 +31,7 @@ To open the terminal:
 
 The compiler may be executed using the CLI in many ways.
 Some examples are single files, directories, and [[Papyrus Projects]].
-Read more about the [[Papyrus Compiler]] and its arguments.
+Read more about the [Papyrus Compiler](Papyrus-Compiler) and its arguments.
 
 ### CLI for Single Files
 The [[CLI|Glossary#command-line-interface-cli]] commands for single file compilation.
@@ -56,8 +56,8 @@ The [[CLI|Glossary#command-line-interface-cli]] commands for Papyrus Project com
 ```
 <PapyrusCompiler.exe> <ppj>"
 ```
-1. Copy the full file path string to a [[Papyrus Project]] intended for compilation.
-2. Open the [VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal) and set the *current working directory* to the [[Papyrus Compiler]] folder.
+1. Copy the full file path string to a [Papyrus Project](Papyrus-Project) intended for compilation.
+2. Open the [VS Code Integrated Terminal](https://code.visualstudio.com/docs/editor/integrated-terminal) and set the *current working directory* to the [Papyrus Compiler](Papyrus-Compiler) folder.
 3. Execute the "PapyrusCompiler.exe" where the first argument is the file path of a Papyrus Project (*.ppj).
 
 #### Execute

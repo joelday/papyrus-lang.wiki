@@ -3,9 +3,9 @@ The *Papyrus Language* extension provides features related to refactoring source
 Source code refactoring can improve the quality and maintainability of your project by restructuring your code without modifying the runtime behavior.
 
 #### Table of Contents
-* [[Search and Replace|Refactoring#search-and-replace]]
-* [[Change All Occurrences|Refactoring#change-all-occurrences]]
-* [[Rename Symbol|Refactoring#rename-symbol]]
+* [Search and Replace](Refactoring#search-and-replace)
+* [Change All Occurrences](Refactoring#change-all-occurrences)
+* [Rename Symbol](Refactoring#rename-symbol)
 
 
 # Search and Replace

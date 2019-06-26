@@ -1,8 +1,8 @@
 The extension will first look for your games in their default install directories. If not found, it will then attempt to find installation directories by reading the Windows registry.
 You can manually specify a custom install directory using the `installPath` setting.
 
-By default, the global Papyrus configurations will be read from the [[Creation Kit]]'s initialization file (ini).
-These [[Creation Kit]] ini settings will be used unless otherwise provided with a Papyrus Project file (ppj).
+By default, the global Papyrus configurations will be read from the [Creation Kit](Creation-Kit)'s initialization file (ini).
+These [Creation Kit](Creation-Kit) ini settings will be used unless otherwise provided with a Papyrus Project file (ppj).
 
 Read more about the Papyrus ini settings for [Fallout 4](https://www.creationkit.com/fallout4/index.php?title=INI_Settings_(Papyrus)) and [Skyrim](https://www.creationkit.com/index.php?title=INI_Settings_(Papyrus)) on the Creation Kit website.
 
@@ -39,7 +39,7 @@ The Skyrim install directory to use.
 
 ***
 #### `papyrus.skyrim.creationKitIniFiles`
-The [[Creation Kit]] initialization files to use.
+The [Creation Kit](Creation-Kit) initialization files to use.
 * **Default:** `SkyrimEditor.ini`
 
 
@@ -70,7 +70,7 @@ The Skyrim SE install directory to use.
 
 ***
 #### `papyrus.skyrimSpecialEdition.creationKitIniFiles`
-The [[Creation Kit]] initialization files to use.
+The [Creation Kit](Creation-Kit) initialization files to use.
 * **Default:** `CreationKit.ini`, `CreationKitCustom.ini`
 
 ***
@@ -117,7 +117,7 @@ The Fallout 4 install directory to use.
 
 ***
 ###### `papyrus.fallout4.creationKitIniFiles`
-The [[Creation Kit]] initialization files to use.
+The [Creation Kit](Creation-Kit) initialization files to use.
 * **Default:** `CreationKit.ini`, `CreationKitCustom.ini`
 
 ***

@@ -11,9 +11,9 @@ The Creation Kit is free to anyone with a [Bethesda.net](https://bethesda.net) a
 
 #### Table of Contents
 * [[About|Creation Kit#about]]
-* [[Installation|Creation-Kit#installation]]
-* [[Settings|Creation Kit#settings]]
-* [[Directories|Creation Kit#directories]]
+* [Installation](Creation-Kit#installation)
+* [Settings](Creation-Kit#settings)
+* [Directories](Creation-Kit#directories)
 
 
 # About
@@ -113,7 +113,7 @@ On some computers the "My Documents" path may be `...\Documents\My Games\Skyrim\
 * `...\My Documents\My Games\Skyrim\Skyrim.ini`
 * `...\My Documents\My Games\Skyrim\SkyrimPrefs.ini`
 
-###### Used by the [[Creation Kit]]
+###### Used by the [Creation Kit](Creation-Kit)
 * `...\steam\steamapps\common\Skyrim\SkyrimEditor.ini`
 * `...\steam\steamapps\common\Skyrim\SkyrimEditorPrefs.ini`
 
@@ -125,7 +125,7 @@ Settings defined in a user defined (.ini) file override settings in a regular (.
 ###### Used by Skyrim
 * `...\steam\steamapps\common\Skyrim\SkyrimCustom.ini` overrides `Skyrim.ini`
 
-###### Used by the [[Creation Kit]]
+###### Used by the [Creation Kit](Creation-Kit)
 * `...\steam\steamapps\common\Skyrim\SkyrimEditorCustom.ini` overrides `SkyrimEditor.ini`
 
 

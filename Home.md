@@ -17,7 +17,7 @@ See also the [[Questions|Questions#what-do-i-need-to-have-in-order-to-use-this]]
 
 1. Have a supported [[game installed|Game#installation]] such as Skyrim or Fallout 4.
 2. Have the [[Creation Kit installed|Creation Kit#installation]] and included [[base scripts|Glossary#base-script]] extracted. The *Creation Kit* requires a supported game to be installed.
-3. **Optionally** have [[xSE|Glossary#script-extender-xse-skse-f4se]] installed for [[Debugging]] support.
+3. **Optionally** have [[xSE|Glossary#script-extender-xse-skse-f4se]] installed for [Debugging](Debugging) support.
 
 #### Installation
 The *Papyrus Language* extension installs with ease.
@@ -26,7 +26,7 @@ The *Papyrus Language* extension installs with ease.
 
 1. Meet the [[requirements|Home#requirements]] for this extension.
 2. To install the *Papyrus Language* extension, open the [VS Code Extensions View](https://code.visualstudio.com/docs/editor/extension-gallery) and search for **Joel Day's** `Papyrus`.
-3. **Open your Papyrus source files and begin coding.** Optionally, customize [[Configurations]] for the *Papyrus Language* extension. After installation, the extension will automatically detect your game directories by reading the windows registry.
+3. **Open your Papyrus source files and begin coding.** Optionally, customize [Configurations](Configurations) for the *Papyrus Language* extension. After installation, the extension will automatically detect your game directories by reading the windows registry.
 
 
 # Features
@@ -34,12 +34,12 @@ This extension supports several advanced features that developers are accustomed
 
 | Feature                 | Skyrim | Skyrim SE | Fallout 4 |
 | ----------------------- | ------ | --------- | --------- |
-| [[Language Definition]] | Yes    | Yes       | Yes       |
-| [[Static Analysis]]     | Yes    | Yes       | Yes       |
-| [[IntelliSense]]        | Yes    | Yes       | Yes       |
-| [[Refactoring]]         | Yes    | Yes       | Yes       |
-| [[Compilation]]         | No     | No        | No        |
-| [[Debugging]]           | No     | No        | Yes       |
+| [Language Definition](Language-Definition) | Yes    | Yes       | Yes       |
+| [Static Analysis](Static-Analysis)     | Yes    | Yes       | Yes       |
+| [IntelliSense](IntelliSense)        | Yes    | Yes       | Yes       |
+| [Refactoring](Refactoring)         | Yes    | Yes       | Yes       |
+| [Compilation](Compilation)         | No     | No        | No        |
+| [Debugging](Debugging)           | No     | No        | Yes       |
 
 
 # Settings

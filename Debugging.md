@@ -16,7 +16,7 @@ While the game is paused you may inspect loaded scripts, navigate the call stack
   * [[Updating|Debugging#updating]]
 * [[Usage|Debugging#usage]]
   * [[Breakpoints|Debugging#breakpoints]]
-* [[Debug View|Debugging#debug-view]]
+* [Debug View](Debugging#debug-view)
 * [[Commands|Debugging#commands]]
 * [[See Also|Debugging#see-also]]
 
