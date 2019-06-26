@@ -43,8 +43,9 @@ EndFunction
 ```
 
 # Images
-[[media/icon.png]]
-
+* HTML <img src="media/icon.png">
+  * Online: Yes
+  * Offline: Yes
 * [[media/intellisense-misc-16x.svg]]
   * Online: Yes
   * Offline: No
