@@ -214,11 +214,16 @@ i = "Hello " + "World"
 In the past, there was concern about the correctness of the [modulo](Glossary#modulo-operation) (`%`) operator when applied to negative integers such as -2,147,483,647 (`0x80000001`).
 Those concerns were unfounded.
 
-*The modulo operator produces correct results in all cases*, but it must be understood that the result will have the sign of the dividend in Papyrus (as in Java and many other languages), therefore `3 % 2 == 1` and `-3 % 2 == -1`.
+*The modulo operator produces correct results in all cases*, but it must be understood that the result will have the sign of the dividend in Papyrus, therefore `3 % 2 == 1` and `-3 % 2 == -1`.
+This is similar to results in Java and many other languages.
 
-A specific case of concern was the calculation necessary to isolate the low-order 3 bytes (6 nibbles, or 24 bits) of an integer, which requires a modulo operation with a divisor of 2^24 (AKA `0x01000000` or 16,777,216).
-When that modulo operation is applied to dividends in the range -2,147,483,647 (`0x80000001`) to -1 (`0xFFFFFFFF`), inclusive, the results correctly range from -16,777,215 (`0xFF000001`) to -1 (`0xFFFFFFFF`).
-However, the goal of isolating the low-order 3 bytes of the integer (performing an operation equivalent to a bit-wise AND with `0x00FFFFFF`) is **not** met in those cases.
+A specific case of concern was the calculation necessary to isolate the low-order 3 bytes (6 nibbles, or 24 bits) of an integer, which requires a modulo operation with a divisor of 2^24.
+Also known as, `0x01000000` or 16,777,216.
+
+When that *modulo operation* is applied to dividends in the range -2,147,483,647 (`0x80000001`) to -1 (`0xFFFFFFFF`), inclusive, the results correctly range from -16,777,215 (`0xFF000001`) to -1 (`0xFFFFFFFF`).
+
+However, the goal of isolating the low-order 3 bytes of the integer, which is equivalent to performing a bit-wise `AND` with `0x00FFFFFF`, is **not** met in those cases.
+
 In order to meet that goal, negative values must be handled specially.
 
 ###### Example
@@ -252,7 +257,7 @@ int Function GetHighByteAsLowByte(int integer)
   If (integer < 0)
     ; Force `integer` to be a positive number, by changing its high bit (bit 32) from 1 to 0.
     ; Then divide by 0x01000000 (16,777,216), which is now equivalent to a right shift of 24 bits.
-    ; Finally, restore the value of the high bit we cleared, now that it is bit 8 and cannot affect the sign.
+    ; Now that it is bit 8 and cannot affect the sign, restore the value of the high bit we cleared.
     return (integer + 0x80000000) / 0x01000000 + 0x80
   EndIf
   return integer / 0x01000000

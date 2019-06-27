@@ -40,6 +40,11 @@ The term *installation* may also refer to the act of performing an installation 
 ### **Mod Manager**
 A *mod manager* is used to download, install, and verify the integrity of mod files.
 
+### **Modulo Operation**
+In computing, the *modulo operation* finds the remainder after division of one number by another.
+This is called the *modulus* of the operation.
+Read more about [Modulo Operations on Wikipedia](https://en.wikipedia.org/wiki/Modulo_operation).
+
 ### **Namespace**
 This is a part of your script's "type".
 
