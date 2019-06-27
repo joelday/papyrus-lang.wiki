@@ -5,7 +5,10 @@ A *base script* or *base import* refers to scripts included with the [Creation K
 
 ## Code Convention
 A *code convention* is the practice of naming and organizing source code in a conform manner.
-See also the [Microsoft Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines) and [Microsoft Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
+With an online search you will find many topics related to *code conventions* from many points of view.
+A large portion of these *code conventions* are applicable to Papyrus, but some may not apply, or require an approximation.
+
+For example, the [Microsoft Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines) and [Microsoft Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions) may have a positive influence on the scripts you write.
 
 ## Command Line Interface (CLI)
 A *command line interface (CLI)* is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines).
