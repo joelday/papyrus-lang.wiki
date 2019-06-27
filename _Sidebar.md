@@ -17,8 +17,8 @@
 
 **Features**
 * [Language Definition](Language-Definition)
-  * [Syntax Highlighting](Refactoring#syntax-highlighting)
-  * [Snippets & Brackets](Refactoring#snippets--bracket-completion)
+  * [Syntax Highlighting](Language-Definition#syntax-highlighting)
+  * [Snippets & Brackets](Language-Definition#snippets--bracket-completion)
 * [Static Analysis](Static-Analysis)
   * [Code Navigation](Static-Analysis#code-navigation)
   * [Diagnostics & Errors](Static-Analysis#diagnostics--errors)
