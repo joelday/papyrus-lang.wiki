@@ -77,7 +77,7 @@ The *Script Extender* project is graciously hosted by SilverLock, visit the offi
 * See also an [Overview of SKSE](https://www.creationkit.com/index.php?title=Category:SKSE).
 * See also an [Overview of F4SE](https://www.creationkit.com/fallout4/index.php?title=Category:F4SE).
 
-### Work In Progress (WIP, WIPz)
+## Work In Progress (WIP, WIPz)
 A *work in progress*, *WIP*, or *WIPz* is a [[Project|Glossary#project]] which is in active development.
 As a natural part of the development cycle, some features may not exist, or do not work as intended.
 When a project is completed it will graduate to a [[released|Glossary#release-rel-relz]] project.
