@@ -1,16 +1,16 @@
 <img src="media/creation-kit-logo.png" height="100" align="left">
 
-The Creation Kit is the official tooling by Bethesda Game Studios for working with [[Data File|Game#data-file]]s.
+The Creation Kit is the official tooling by Bethesda Game Studios for working with [Data Files](Game#data-file).
 This editor was the same tool used by Bethesda Game Studios to create Skyrim, Fallout 4, and their respective downloadable content.
 
 Due to the Creation Engine's modular nature, mod authors may take advantage to create their own content.
-Such content as new [[Quests|Glossary#quest]], [[Actors|Glossary#actor]], [[Weapons|Glossary#weapon]], [[Armors|Glossary#armor]], and everything else a [[Data File|Game#data-file]] contains.
+Such content as new [Quests](Glossary#quest), [Actors](Glossary#actor), [Weapons](Glossary#weapon), [Armors](Glossary#armor), and everything else a [Data File](Game#data-file) contains.
 
 The Creation Kit is free to anyone with a [Bethesda.net](https://bethesda.net) account and a PC copy of Skyrim or Fallout 4.
 
 
 #### Table of Contents
-* [[About|Creation Kit#about]]
+* [About](Creation Kit#about)
 * [Installation](Creation-Kit#installation)
 * [Settings](Creation-Kit#settings)
 * [Directories](Creation-Kit#directories)
@@ -105,9 +105,6 @@ See the [developer post](https://bethesda.net/community/topic/151/uploading-mods
 All application settings for the **Creation Kit**.
 
 
-
-
-
 ###### Used by Skyrim
 On some computers the "My Documents" path may be `...\Documents\My Games\Skyrim\...`.
 * `...\My Documents\My Games\Skyrim\Skyrim.ini`
@@ -146,5 +143,44 @@ Mod defined (.ini) files are automatically uploaded to *Steam Workshop*.
  bAllowScreenshot=1
 ```
 
-# Skyrim SE
-# Fallout 4
+
+# Papyrus Manager Window
+The *Papyrus Manager Window* is used for working with *Script Files* which includes a search filter, compilation, and other useful scripting activities.
+The window can be found under the *Creation Kit* title bar menu, `Gameplay -> Papyrus Script Manager`.
+
+<img src="media/creation-kit-editor-papyrus-manager-fo4.png">
+
+* **Search Filter:** Searches all script names for the given text. Supports namespaces and wildcard expressions such as `default*onload` and `mynamespace:*`.
+* **Scripts:** A collection of script entries that match the given search filter.
+  * **Script Name:** The name of this *Script File*.
+  * **Compiled:** Indicates if the Creation Kit can locate the executable for this *Script File*.
+  * **Has Source:** Indicates if the Creation Kit can locate the source for this *Script File*.
+
+##### Context Menu
+* **New...:** Creates a new *Script File*.
+* **Open in External Editor:** Opens the *Script File* source in the specified Text Editor.
+* **Copy to Source:**
+* **Compile:**
+* **Rename:** Renames this *Script File*.
+* **Refresh All:**
+* **Use Info:**
+* **Check Out:**
+* **Check In:**
+* **Undo Check Out:**
+* **Add Perforce:**
+* **Mark for Delete:**
+* **Create New Manager Window:** Opens a separate Papyrus Manager Window.
+
+# Papyrus Compile Window
+The *Papyrus Compile Window* is used for batch compilation of *Script Files*.
+The window can be found under the *Creation Kit* title bar menu, `Gameplay -> Compile Papyrus Script...`.
+
+<img src="media/creation-kit-editor-papyrus-compile-fo4.png">
+
+* **Script File:** The name of the *Script File*.
+* **Checkbox:** The *Script File* is selected when checked.
+* **Check All Checked-Out:**
+* **Check All:**
+* **Uncheck All:**
+* **Compile:**
+* **Cancel:**
