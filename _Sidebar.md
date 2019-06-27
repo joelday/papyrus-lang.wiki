@@ -35,8 +35,8 @@
   * [Using VS Code Tasks](Compilation#using-vs-code-tasks)
 * [Debugging](Debugging)
   * [Debug View](Debugging#debug-view)
-  * [[Debug Console]]
-  * [[Assembly View]]
+  * [Debug Console](Debug Console)
+  * [Assembly View](Assembly View)
 
 **Creation Engine**
 * [Game](Game)
@@ -53,35 +53,35 @@
 
 **Language**
 * [Papyrus](Papyrus)
-  * [[Keywords|Papyrus#language-keywords]]
-  * [[Identifiers|Papyrus#identifiers]]
-  * [[Operators|Papyrus#operators]]
-  * [[Statements|Papyrus#statements]]
-  * [[Expressions|Papyrus#expressions]]
-  * [[Namespaces|Papyrus#namespaces]]
-* [[Papyrus Scripts]]
-  * [[Specification|Papyrus-Scripts#specification]]
-  * [[Flags|Papyrus-Scripts#flags]]
-  * [[Functions|Papyrus-Scripts#functions]]
-  * [[Events|Papyrus-Scripts#events]]
-  * [[Remote Events|Papyrus-Scripts#remote-event-header]]
-  * [[Custom Events|Papyrus-Scripts#custom-event-header]]
-  * [[States|Papyrus-Scripts#states]]
-* [[Papyrus Types]]
-  * [[Literals|Papyrus-Types#literals]]
-  * [[Default Values|Papyrus-Types#default-values]]
-  * [[Variables|Papyrus-Types#variables]]
-  * [[Properties|Papyrus-Types#properties]]
-  * [[Property Groups|Papyrus-Types#property-groups]]
-  * [[Structures|Papyrus-Types#structures]]
-  * [[Arrays|Papyrus-Types#arrays]]
-  * [[Casting|Papyrus-Types#casting]]
+  * [Keywords](Papyrus#language-keywords)
+  * [Identifiers](Papyrus#identifiers)
+  * [Operators](Papyrus#operators)
+  * [Statements](Papyrus#statements)
+  * [Expressions](Papyrus#expressions)
+  * [Namespaces](Papyrus#namespaces)
+* [Papyrus Scripts](Papyrus-Scripts)
+  * [Specification](Papyrus-Scripts#specification)
+  * [Flags](Papyrus-Scripts#flags)
+  * [Functions](Papyrus-Scripts#functions)
+  * [Events](Papyrus-Scripts#events)
+  * [Remote Events](Papyrus-Scripts#remote-event-header)
+  * [Custom Events](Papyrus-Scripts#custom-event-header)
+  * [States](Papyrus-Scripts#states)
+* [Papyrus Types](Papyrus-Types)
+  * [Literals](Papyrus-Types#literals)
+  * [Default Values](Papyrus-Types#default-values)
+  * [Variables](Papyrus-Types#variables)
+  * [Properties](Papyrus-Types#properties)
+  * [Property Groups](Papyrus-Types#property-groups)
+  * [Structures](Papyrus-Types#structures)
+  * [Arrays](Papyrus-Types#arrays)
+  * [Casting](Papyrus-Types#casting)
 
 **Help**
-* [[Glossary]]
-* [[Questions]]
-  * [[New to VS Code?|Questions#what-does-vs-code-offer-out-of-the-box]]
-  * [[Already have an IDE?|Questions#i-already-have-an-ide-why-should-i-use-vs-code-with-the-papyrus-language-extension]]
-  * [[Reporting Issues?|Questions#how-do-i-report-an-issue-with-the-papyrus-language-extension]]
-  * [[Requesting Features?|Questions#how-can-i-make-a-feature-request-or-ask-questions-about-the-papyrus-language-extension]]
-  * [[Other Editors?|Questions#does-the-papyrus-language-extension-support-other-modern-ides]]
+* [Glossary](Glossary)
+* [Questions](Questions)
+  * [New to VS Code?](Questions#what-does-vs-code-offer-out-of-the-box)
+  * [Already have an IDE?](Questions#i-already-have-an-ide-why-should-i-use-vs-code-with-the-papyrus-language-extension)
+  * [Reporting Issues?](Questions#how-do-i-report-an-issue-with-the-papyrus-language-extension)
+  * [Requesting Features?](Questions#how-can-i-make-a-feature-request-or-ask-questions-about-the-papyrus-language-extension)
+  * [Other Editors?](Questions#does-the-papyrus-language-extension-support-other-modern-ide)

@@ -1,12 +1,12 @@
 ##### Table of Contents
-* [[Literals|Papyrus-Types#literals]]
-* [[Default Values|Papyrus-Types#default-values]]
-* [[Variables|Papyrus-Types#variables]]
-* [[Properties|Papyrus-Types#properties]]
-* [[Property Groups|Papyrus-Types#property-groups]]
-* [[Structures|Papyrus-Types#structures]]
-* [[Arrays|Papyrus-Types#arrays]]
-* [[Casting|Papyrus-Types#casting]]
+* [Literals](Papyrus-Types#literals)
+* [Default Values](Papyrus-Types#default-values)
+* [Variables](Papyrus-Types#variables)
+* [Properties](Papyrus-Types#properties)
+* [Property Groups](Papyrus-Types#property-groups)
+* [Structures](Papyrus-Types#structures)
+* [Arrays](Papyrus-Types#arrays)
+* [Casting](Papyrus-Types#casting)
 
 
 # Literals
@@ -166,20 +166,20 @@ The default values for each type are listed below:
 # Variables
 A variable is storage for a single value in Papyrus.
 Depending on its type, it may be a value or a reference to a value.
-Variables may be defined in the [[Script|Papyrus-Scripts#specification]], or inside a specific [[Function|Papyrus-Scripts#functions]] or block.
+Variables may be defined in the [Script](Papyrus-Scripts#specification), or inside a specific [Function](Papyrus-Scripts#functions) or block.
 
 ### Defining Variables
 * In script: `<variable definition> ::= <type> <identifier> ['=' <constant>] (<flags>)*`
 * In struct: `<variable definition> ::= <type> <identifier> ['=' <constant>] (<flags>)* (<terminator> <docstring>)?`
 * In function: `<variable definition> ::= <type> <identifier> ['=' <expression>]`
 
-Variables are defined simply by writing the type, followed by the [[Identifier|Papyrus#identifiers]] to use for the variable.
+Variables are defined simply by writing the type, followed by the [Identifier](Papyrus#identifiers) to use for the variable.
 
 You may optionally follow the variable with an equals sign and an expression (in a function) or value (in a script) to initialize the variable with that value on the same line.
-If you do not give it an initial value, then it will start with a [[Default Value|Papyrus-Types#default-values]].
+If you do not give it an initial value, then it will start with a [Default Value](Papyrus-Types#default-values).
 
 Variables in scripts do not have to be defined before use, but variables inside functions do.
-Variables defined in scripts may have [[Flags|Papyrus-Scripts#flags]].
+Variables defined in scripts may have [Flags](Papyrus-Scripts#flags).
 
 The identifier must be unique within the block it is defined.
 In other words, if your script has a variable named "`foo`", then none of the functions may have a local variable named "`foo`" defined in them.
@@ -255,7 +255,7 @@ endIf
 
 
 # Properties
-A property is a pair of [[Functions|Papyrus-Scripts#functions]] (or, sometimes, only one function) that looks and behaves kind of like a [[Variable|Papyrus-Types#variables]].
+A property is a pair of [Functions](Papyrus-Scripts#functions) (or, sometimes, only one function) that looks and behaves kind of like a [Variable](Papyrus-Types#variables).
 You can read a value from it, or assign a new one, just like a variable, assuming that it's allowed.
 There are three kinds of property, the full property, the auto property, and the auto read-only property.
 All three of them appear the same to an external script.
@@ -282,7 +282,7 @@ When someone tries to get the value a property holds, it will call the get funct
 If the set function does not exist, then no one can write to the property.
 If the get function does not exist, then no one can read from it.
 
-If you want the property to show up in the editor, it should at least have a set function, and not have the hidden [[Flag|Papyrus-Scripts#flags]].
+If you want the property to show up in the editor, it should at least have a set function, and not have the hidden [Flag](Papyrus-Scripts#flags).
 ##### Examples
 ```papyrus
 int myValue = 0 ; Private, like all variables
@@ -341,7 +341,7 @@ string Property Hello = "Hello world!" AutoReadOnly
 
 
 # Property Groups
-A group is a collection of [[Properties|Papyrus-Types#properties]] that show up in the [Creation Kit](Creation-Kit) and [[in-game|Game]] collectively for organizational purposes.
+A group is a collection of [Properties](Papyrus-Types#properties) that show up in the [Creation Kit](Creation-Kit) and [[in-game|Game]] collectively for organizational purposes.
 They have no effect on how the script is written or behaves.
 Groups and properties in groups are the only time order of items in the source code is preserved in Papyrus.
 
@@ -415,7 +415,7 @@ ChildGroup
 # Structures
 Structures are basically mini-objects that can hold several variables of different types, but cannot contain functions or events, and cannot extend any objects or other structures.
 However, like objects (and unlike structures in other languages) they are passed and held onto by reference, not by value.
-Structures may be used in [[Arrays|Papyrus-Types#arrays]].
+Structures may be used in [Arrays](Papyrus-Types#arrays).
 
 ### Defining a Struct
 ```
@@ -424,7 +424,7 @@ Structures may be used in [[Arrays|Papyrus-Types#arrays]].
              'Endstruct'
 ```
 A structure is defined by having its name on the line with the structure, followed by the list of variables the structure contains, and terminated with '`EndStruct`'.
-The variables inside a structure can be anything except another structure, an [[Array|Papyrus-Types#arrays]], or a `var`.
+The variables inside a structure can be anything except another structure, an [Array](Papyrus-Types#arrays), or a `var`.
 Structure variables also may not be defined as constant.
 Unlike object variables, structure variables may have documentation strings attached.
 
@@ -521,7 +521,7 @@ For example index zero is the first element, index one in the second, and so on.
 ```
 An array type is denoted by adding a pair of empty brackets after the type of the elements.
 The element type may only be a non-array type, so multi-dimensional arrays are not allowed.
-These types can be used anywhere else other types are used - as parameter, return, [[Variable|Papyrus-Types#variables]], and [[Property|Papyrus-Types#properties]] types.
+These types can be used anywhere else other types are used - as parameter, return, [Variable](Papyrus-Types#variables), and [Property](Papyrus-Types#properties) types.
 ##### Examples
 ```papyrus
 ; An array of integers
@@ -538,7 +538,7 @@ MyObject[]
 ```
 To create an array, use the "`new`" keyword, followed by the type and size.
 The *Size* is denoted by the integer between the two square brackets, but that number may come from an expression or variable.
-The initial value of each element will be the [[Default Value|Papyrus-Types#default-values]] for the type.
+The initial value of each element will be the [Default Value](Papyrus-Types#default-values) for the type.
 If you make an array property, then the [Creation Kit](Creation-Kit) will determine the size of the array by how many elements are put into it.
 Note that this cannot appear in the script outside of a function.
 ##### Examples
@@ -555,7 +555,7 @@ MyScript[] x = new MyScript[5 * count]
 ```
 <array length> ::= <expression> '.' 'Length'
 ```
-To get the length of an array, you can access the read-only length property on the [[Variable|Papyrus-Types#variables]] holding the array.
+To get the length of an array, you can access the read-only length property on the [Variable](Papyrus-Types#variables) holding the array.
 If the variable is `none`, the length will still succeed, but return 0.
 Note that the last valid index in an array is the length of the array, minus one.
 ##### Examples
@@ -575,7 +575,7 @@ x = myArray.Length ; x will get 0
 <array access> ::= <expression> '[' <expression> ']'
 ```
 To get a specific array element, just put the index of the element you want between two square brackets.
-This value can also come from an [[Expression|Papyrus#expressions]], or a return value of a [[Function|Papyrus-Scripts#functions]], or something else.
+This value can also come from an [Expression](Papyrus#expressions), or a return value of a [Function](Papyrus-Scripts#functions), or something else.
 The valid elements in an array are from zero to the length minus one.
 ##### Examples
 ```papyrus
@@ -737,7 +737,7 @@ GetOwningQuest() as MyQuestScript
 ### Cast to Array
 * **Compiler auto-cast from:** Nothing
 
-[[Arrays|Papyrus-Types#arrays]] can cast to other arrays, but only explicitly, and only if their elements could be cast.
+[Arrays](Papyrus-Types#arrays) can cast to other arrays, but only explicitly, and only if their elements could be cast.
 Casting arrays makes a copy of the array, and elements that fail to cast will end up as `none`, 0, or equivalent.
 
 ##### Examples
