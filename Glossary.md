@@ -1,38 +1,38 @@
 A glossary of terms used in these documents.
 
-### Base Script
+## Base Script
 A *base script* or *base import* refers to scripts included with the [Creation Kit](Creation-Kit).
 
-### Code Convention
+## Code Convention
 A *code convention* is the practice of naming and organizing source code in a conform manner.
-* [https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines](Naming Guidelines) and [https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions](Coding Conventions)
+See also the [Microsoft Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines) and [Microsoft Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
 
-### **Command Line Interface (CLI)**
+## Command Line Interface (CLI)
 A *command line interface (CLI)* is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines).
 Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common *CLI*.
 Read more about [Command Line Interfaces on Wikipedia](https://en.wikipedia.org/wiki/Command-line_interface).
 
-### Language Server Protocol (LSP)
+## Language Server Protocol (LSP)
 The *Language Server Protocol (LSP)* is an open, JSON-RPC-based protocol for use between [[IDEs|Glossary#integrated-development-environment-ide]] and servers that provide programming language-specific features.
 The goal of the protocol is to allow programming language support to be implemented and distributed independently of any given editor or integrated development environment.
 Read more about [Language Server Protocol on Wikipedia](https://en.wikipedia.org/wiki/Language_Server_Protocol).
 
-### **Integrated Development Environment (IDE)**
+## Integrated Development Environment (IDE)
 An *integrated development environment (IDE)* is a software application for editing source code.
 An *IDE* also provides comprehensive facilities to computer programmers for software development.
 An *IDE* normally consists of at least a source code editor, build automation tools, and a debugger.
 Read more about [Integrated Development Environments on Wikipedia](https://en.wikipedia.org/wiki/Integrated_development_environment).
 
-### **User Folder**
+## User Folder
 The *user folder* is the default import for user created scripts.
 
-### **Import Folder**
+## Import Folder
 An *import folder* is a directory of Papyrus source files and namespaces.
 
-### **Import Root**
+## Import Root
 The *import root* is the directory where namespaces will resolve their paths.
 
-### **Installation**
+## Installation
 The *installation*, or *installation directory* refers to where the [Game](Game), [Creation Kit](Creation-Kit), or any software is installed.
 Typically this is the directory where executables (.exe) are located.
 ###### Example
@@ -41,29 +41,33 @@ Typically this is the directory where executables (.exe) are located.
 ```
 The term *installation* may also refer to the act of performing an installation of software.
 
-### **Mod Manager**
+## Mod Manager
 A *mod manager* is used to download, install, and verify the integrity of mod files.
 
-### **Modulo Operation**
+## Modulo Operation
 In computing, the *modulo operation* finds the remainder after division of one number by another.
 This is called the *modulus* of the operation.
 Read more about [Modulo Operations on Wikipedia](https://en.wikipedia.org/wiki/Modulo_operation).
 
-### **Namespace**
+## My Documents
+Refers to the Microsoft Windows "My Documents" folder.
+On some versions of windows this may be `Documents\` instead of `My Documents\`.
+
+## Namespace
 This is a part of your script's "type".
 
-### **Package**
+## Package
 A *package* refers to all the files included with a project including non-source.
 This is typically in the context of a [[Mod Manager|Glossary#mod-manager]].
 
-### **Project**
+## Project
 A *project* refers to the modification your working on.
 
-### Release (REL, RELz)
+## Release (REL, RELz)
 A *release*, *REL*, or *RELz* is a [[Project|Glossary#project]] which provides a **stable**, publicly available distribution.
 Read more about why [[WIPz & RELz|Glossary#work-in-progress-wip-wipz]] has a "`z`" character suffix.
 
-### **Script Extender (xSE, SKSE, F4SE)**
+## Script Extender (xSE, SKSE, F4SE)
 The *Script Extender* family of projects have existed for many years with support for titles reaching back to Morrowind and beyond.
 Because of this, each *Script Extender* has adopted a naming scheme of the game's prefix followed by `SE`.
 For example, the *Script Extender* project for Skyrim is called `SKSE`, Fallout 4 is called `F4SE`, or just `xSE` to refer to the project in general.
