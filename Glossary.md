@@ -3,6 +3,10 @@ A glossary of terms used in these documents.
 ### Base Script
 A *base script* or *base import* refers to scripts included with the [Creation Kit](Creation-Kit).
 
+### Code Convention
+A *code convention* is the practice of naming and organizing source code in a conform manner.
+* [https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines](Naming Guidelines) and [https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions](Coding Conventions)
+
 ### **Command Line Interface (CLI)**
 A *command line interface (CLI)* is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines).
 Most people will recognize the [Windows Command Prompt](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cmd) as an example of a common *CLI*.

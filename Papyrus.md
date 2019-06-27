@@ -25,10 +25,14 @@ These notations are listed here:
 
 
 # Naming Conventions
-There doesn't appear to be any conformity to conventions with regard to local and script variables.
-However some conventions are used more than others.
+The flexibility of Papyrus does not require a strict conformity to any particular coding conventions in regards to naming scripts and their members.
+The *native* [base scripts](Glossary#base-script) tend to use *hungarian notation* for [Function](Papyrus-Scripts#functions) parameters.
+The most important point is to remain consistent with naming and conventions.
+The [Microsoft Naming Guidelines and Coding Conventions](Glossary#code-Convention) topic provides an example of conventions that might be used where applicable.
 
-### Hungarian Notation:
+### Hungarian Notation
+When working with [base scripts](Glossary#base-script), a commonly encountered coding is convention called *hungarian notation*.
+When coding with an [IDE], the benefits of using *hungarian notation* become moot.
 * `a` --> function argument
 * `k` --> object
 * `b` --> boolean
