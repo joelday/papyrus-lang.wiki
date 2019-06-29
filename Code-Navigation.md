@@ -1,4 +1,4 @@
-The *Papyrus Language* extension supports a high productivity code editor which gives you the power to navigate source code and files quickly.
+The *Papyrus Language* extension supports a high productivity editor which gives you the power to navigate source code and files quickly.
 
 #### Table of Contents
 * [Quick File Navigation](Code-Navigation#quick-file-navigation)
