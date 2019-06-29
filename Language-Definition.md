@@ -7,8 +7,7 @@ The Papyrus syntax highlighting supports [VS Code Color Themes](https://code.vis
 A color theme lets you modify the colors in Visual Studio Code's user interface to suit your preferences and work environment.
 
 # Snippets & Bracket Completion
-The extension will suggest a variety of snippets for common boiler-plate and Papyrus language constructs.
-The bracket completion will automatically insert closing symbols for appropriate language constructs.
+The extension will suggest a variety of snippets for common boiler-plate and automatically insert closing symbols for appropriate language constructs.
 
 This greatly increases a developers speed and productivity.
 To get started with snippets simply start typing its name.
