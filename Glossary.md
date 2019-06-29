@@ -80,6 +80,13 @@ The *Script Extender* project is graciously hosted by SilverLock, visit the offi
 * See also an [Overview of SKSE](https://www.creationkit.com/index.php?title=Category:SKSE).
 * See also an [Overview of F4SE](https://www.creationkit.com/fallout4/index.php?title=Category:F4SE).
 
+## Symbol
+A symbol in computer programming is a primitive data type whose instances have a unique human-readable form.
+Symbols can be used as identifiers.
+In some programming languages, they are called atoms.
+Uniqueness is enforced by holding them in a symbol table.
+Read more about [Symbols on Wikipedia](https://en.wikipedia.org/wiki/Symbol_(programming)).
+
 ## Work In Progress (WIP, WIPz)
 A *work in progress*, *WIP*, or *WIPz* is a [[Project|Glossary#project]] which is in active development.
 As a natural part of the development cycle, some features may not exist, or do not work as intended.
