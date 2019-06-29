@@ -1,4 +1,10 @@
-The language definition includes syntax highlighting, bracket completion, and snippets.
+The Papyrus language definition includes syntax highlighting, bracket matching, and snippet insertions.
+
+#### Table of Contents
+* [Syntax Highlighting](Language-Definition#syntax-highlighting)
+* [Brackets](Language-Definition#brackets)
+* [Snippets](Language-Definition#snippets)
+
 
 # Syntax Highlighting
 Syntax highlighting will colorize source code symbols such as types, operators, literals, functions, events, comments, and other Papyrus language constructs.

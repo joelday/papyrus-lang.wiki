@@ -18,7 +18,8 @@
 **Features**
 * [Language Definition](Language-Definition)
   * [Syntax Highlighting](Language-Definition#syntax-highlighting)
-  * [Snippets & Brackets](Language-Definition#snippets--bracket-completion)
+  * [Brackets](Language-Definition#brackets)
+  * [Snippets](Language-Definition#snippets)
 * [IntelliSense](IntelliSense)
 * [Code Navigation](Code-Navigation)
   * [Quick File Navigation](Code-Navigation#quick-file-navigation)
