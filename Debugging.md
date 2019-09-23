@@ -1,7 +1,6 @@
-**At this time, only Fallout 4 is supported.**
-The *Papyrus Language* extension provides a runtime debugger which will display live diagnostics on executing scripts and some game information.
+The *Papyrus Language* extension provides a runtime debugger for Skyrim Special Edition and Fallout 4 which will display live diagnostics on executing scripts and some game information.
 
-The runtime Papyrus debugger is capable of pausing the game's execution at user defined **breakpoints** within papyrus source code.
+The runtime Papyrus debugger is capable of pausing the game's execution at user defined **breakpoints** within Papyrus source code.
 
 Within VS Code, these breakpoints are represented as solid red dots that are visible next to lines in source code.
 Breakpoints can be placed in bugged source code to pause the game at a given point.
