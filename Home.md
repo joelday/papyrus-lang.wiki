@@ -39,7 +39,7 @@ This extension supports several advanced features that developers are accustomed
 | [IntelliSense](IntelliSense)               | Yes    | Yes       | Yes       |
 | [Refactoring](Refactoring)                 | Yes    | Yes       | Yes       |
 | [Compilation](Compilation)                 | No     | No        | No        |
-| [Debugging](Debugging)                     | No     | No        | Yes       |
+| [Debugging](Debugging)                     | No     | Yes       | Yes       |
 
 
 # Settings
