@@ -66,3 +66,8 @@ Back in VSCode, open up the **.ppj** file and confirm that everything looks good
 ## Questions
 
 Please join us on [the Discord](https://discord.gg/upNN3TJ) if you have any questions.
+
+## Known Issues
+If you create a new script or compile the new script for the first time in VSCode, then Creation Kit won't see the files until you quit CK and relaunch it from MO2. This is because of how usVFS maps files (it doesn't watch for new ones created outside of the virtualized process). To work around this when you have CK running, create all new scripts in CK before editing and compiling in VSCode. As long as CK (the usVFS virtualized process) creates a file, it will get mapped. In any case if you forget to do this you can just quit CK and relaunch it to get it to "see" the new script(s) you added. (Make sure to compile them in VSCode before you do this so the new .pex file(s) will also be present on launch.)
+
+**There is a usVFS bug in MO2 2.2.1 that can cause CK to fail to create/update/compile scripts.** (This is unrelated to VSCode and affects any running CK under MO2.) It should be fixed in 2.2.2 when it is released. **Until then ask on the [MO2 Discord](https://discord.gg/vfFd2Pg) for a patch or just download the alpha build of 2.2.2 using the link provided there.**
