@@ -1,5 +1,3 @@
-# Using Mod Organizer 2
-
 You can use the VSCode Papyrus extension with Mod Organizer 2 to help keep your files more organized as you develop a mod. This is especially helpful for Skyrim development because Skyrim CK wants to throw all of your scripts into the same directory with the game's scripts.
 
 MO2 will use user space virtual file system (usvfs) to capture the file creation and write calls from the creation kit and store the files to your own mod directory instead of the game's data directory. This makes things much easier if you want to use git for example to version your files.
