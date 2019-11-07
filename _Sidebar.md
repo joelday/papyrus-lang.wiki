@@ -14,6 +14,7 @@
   * [Skyrim LE](Configurations#skyrim)
   * [Skyrim SE](Configurations#skyrim-se)
   * [Fallout 4](Configurations#fallout-4)
+  * [Mod Organizer 2](Using-Mod-Organizer-2)
 
 **Features**
 * [Language Definition](Language-Definition)
