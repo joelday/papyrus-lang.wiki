@@ -12,10 +12,10 @@ Jumbotron:
 
 (Should we say "language tools" or would it be better to do something like this?)
 
-# Papyrus
-## Editing features!
-## Build tools!
-## Debugger!
+# Papyrus for VSCode
+#### Editing features!
+#### Build tools!
+#### Debugger!
 (Subheadings in Fallout 4 style font, Papyrus in fancy letters or something maybe. Use Fallout 4 color scheme?)
 (Or just use the Fallout 4 style terminal screen?)
 
