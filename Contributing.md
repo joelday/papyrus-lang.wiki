@@ -16,7 +16,7 @@ Here's my suggestion for git workflow and managing releases. I'll start from the
 6. `git push -u origin issXXX` to push the branch to your fork.
 7. `git branch issXXX -u origin/issXXX` Change the upstream tracking to origin instead of upstream. **THIS IS VERY IMPORTANT** because tracking will default to upstream/master, and when you push your changes it will try to push them to upstream/master!
 8. Do the work, make changes, check them in etc.
-9 With the `issXXX` branch checked out, `git push`
+9. With the `issXXX` branch checked out, `git push`
 10. Create pull request.
 11. Integration Manager reviews/comments and/or merges if good.
 12. While not ready, iterate: modify, commit, push then repeat previous step.
