@@ -14,11 +14,12 @@ Here's my suggestion for git workflow and managing releases. I'll start from the
 5. Make sure that there's an issue created for the change you want to make even if it seems small.
 5. `git co upstream/master -b issXXX` where XXX is the issue number.
 6. `git push -u origin issXXX` to push the branch to your fork.
-7. `git branch issXXX -u origin/issXXX` **THIS IS VERY IMPORTANT** because upstream will default to upstream/master, and when you push your changes it will try to push them to upstream/master!
+7. `git branch issXXX -u origin/issXXX` Change the upstream tracking to origin instead of upstream. **THIS IS VERY IMPORTANT** because tracking will default to upstream/master, and when you push your changes it will try to push them to upstream/master!
 8. Do the work, make changes, check them in etc.
 9 With the `issXXX` branch checked out, `git push`
 10. Create pull request.
 11. Integration Manager reviews/comments and/or merges if good.
+12. While not ready, iterate: modify, commit, push then repeat previous step.
 
 ## Workflow Proposal 2
 
@@ -30,7 +31,7 @@ This command could be good for generating version numbers for devel preview buil
 
 `git describe --tags --long --abbrev=4`
 
-Which generates versions like this based on the last tag found: `v2.19.1-7-gc182` where `7` is the number of commits since the last tag found and `c182` is the first part of the most recent commit hash.
+Which generates versions like this based on the last tag found: `v2.19.1-7-gc182` where `7` is the number of commits since the last (version) tag found and `c182` is the first part of the most recent commit hash.
 
 ## Other
 To help avoid losing focus, try to only work on one issue at a time. If working on more than one issue, create another branch such as `issYYY` with the other issue number.
