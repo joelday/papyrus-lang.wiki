@@ -37,3 +37,6 @@ Same thing except we use a "devel" branch which allows us to create a "insider p
 11. At some point devel gets merged to master by the Integration Manager.
 
 This is like Gitflow except less formalized and less complicated.
+
+## Other
+To help avoid losing focus, try to only work on one issue at a time. If you need to work on more than one at a time AND you expect to submit them in one pull request, then branch your `issXXX` again and name it `iss-XXX-YYY` where YYY is the second issue. This is only when needed AND you expect to submit both at once. Otherwise repeat the same process of branching master (or devel if we do that) with a new issue (topic) branch.
