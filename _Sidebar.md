@@ -92,3 +92,4 @@
   * [Reporting Issues?](Questions#how-do-i-report-an-issue-with-the-papyrus-language-extension)
   * [Requesting Features?](Questions#how-can-i-make-a-feature-request-or-ask-questions-about-the-papyrus-language-extension)
   * [Other Editors?](Questions#does-the-papyrus-language-extension-support-other-modern-ide)
+* [Contributing](Contributing)
