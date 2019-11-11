@@ -38,7 +38,7 @@ This extension supports several advanced features that developers are accustomed
 | [Static Analysis](Static-Analysis)         | Yes    | Yes       | Yes       |
 | [IntelliSense](IntelliSense)               | Yes    | Yes       | Yes       |
 | [Refactoring](Refactoring)                 | Yes    | Yes       | Yes       |
-| [Compilation](Compilation)                 | No     | No        | No        |
+| [Compilation](Compilation)                 | Yes    | Yes       | yes       |
 | [Debugging](Debugging)                     | No     | Yes       | Yes       |
 
 
