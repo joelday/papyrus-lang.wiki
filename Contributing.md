@@ -35,3 +35,11 @@ Which generates versions like this based on the last tag found: `v2.19.1-7-gc182
 
 ## Other
 To help avoid losing focus, try to only work on one issue at a time. If working on more than one issue, create another branch such as `issYYY` with the other issue number.
+
+# Release Checklist
+
+- [_] Review code in PR
+- [_] Do testing
+- [_] Use `<type>(<scope>): subject` format where type is: feat, fix, docs, style, refactor, perf, test, chore and scope is best guess like: extension, debugger, server, project, build, etc. [See Here](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines) for more info.
+- [_] Add `[skip ci]` to the end of the commit message
+- [_] **Use Squash and Commit** <- don't forget this 
