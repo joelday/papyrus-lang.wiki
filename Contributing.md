@@ -40,6 +40,6 @@ To help avoid losing focus, try to only work on one issue at a time. If working 
 
 - [_] Review code in PR
 - [_] Do testing
-- [_] Use `<type>: subject` format where type is: feat, fix, docs, style, refactor, perf, test, or chore. [See Here](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines) for more info.
-- [_] Add `[skip ci]` to the end of the commit message only if you need to merge without a release
-- [_] **Use Squash and Commit** <- don't forget this 
+- [_] Squash merge with commit message format **`type: subject`** where type is: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, or `chore`. [See Here](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines) for more info. Example: `fix: kill nasty bug`
+- [_] Add **`[skip ci]`** to the end of the commit message only if you need to merge without a release. Example: `fix: kill nasty bug but not done yet [skip ci]`
+- [_] **Use Squash and Commit** <- don't forget this
